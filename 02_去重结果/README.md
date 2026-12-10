@@ -48,7 +48,7 @@ So all rows sharing one `库间重复组ID` are the full evidence of "the same p
 
 `08_题目关键词初筛_测试与AUS相关.xlsx` draws **137** candidates related to "MT × AUS" out of the 2125, and gives each one:
 
-- `删除原因`: human judgement — 41 rows filled, 96 empty (empty = retained). Reason types include `不是MT` (not MT, 15), `不是AUS` / `对象不是AUS` / `无关AUS` (9), `无法下载` (cannot download, 4), `论文质量差` / `我感觉质量不算好，请师兄判断一下` (poor quality, 4), plus `有正式版本，这是arkiv`, `综述`, `fuzzing`, `进化算法`, `没有蜕变 ME`, `潮汐分析预测软件`, and others;
+- `删除原因`: human judgement — 41 rows filled, 96 empty (empty = retained). Reason types include `不是MT` (not MT, 15), `不是AUS` / `对象不是AUS` / `无关AUS` (9), `无法下载` (cannot download, 4), `论文质量差` / `质量不好` (poor quality, 4), plus `有正式版本，这是arkiv`, `综述`, `fuzzing`, `进化算法`, `没有蜕变 ME`, `潮汐分析预测软件`, and others;
 - `标题中文翻译` and `关键词`: Chinese annotations prepared for classification — the translations are the compiler's, not taken from the source;
 - all other columns come from `07`, so any row traces back to a specific database record.
 
