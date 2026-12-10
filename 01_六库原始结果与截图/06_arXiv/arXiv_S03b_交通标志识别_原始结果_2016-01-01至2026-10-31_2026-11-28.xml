@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/oWdxKTmv7QjQg6sbNKxWM5iBZ4g</id>
+  <title>arXiv Query: search_query=(all:metamorphic) AND (all:"autonomous vehicle" OR all:"unmanned system" OR all:"mobile robot") AND (all:"traffic sign recognition" OR all:"traffic-sign recognition" OR all:"traffic light recognition" OR all:"traffic-light recognition") AND submittedDate:"201601010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-28T05:49:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:metamorphic+AND+((all:%22autonomous+vehicle%22+OR+(all:%22unmanned+system%22+OR+all:%22mobile+robot%22))+AND+((all:%22traffic+sign+recognition%22+OR+(all:%22traffic-sign+recognition%22+OR+(all:%22traffic+light+recognition%22+OR+all:%22traffic-light+recognition%22)))+AND+submittedDate:%22201601010000+TO+202610312359%22))&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

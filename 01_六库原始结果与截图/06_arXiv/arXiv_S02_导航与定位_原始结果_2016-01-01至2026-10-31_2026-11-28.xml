@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/KC+24U6wcJ6fXWYUyoHnAPKR4TY</id>
+  <title>arXiv Query: search_query=(all:metamorphic) AND (all:"autonomous vehicle" OR all:"unmanned system" OR all:"mobile robot") AND (all:navigation OR all:SLAM OR all:localization OR all:localisation OR all:"route planning") AND submittedDate:"201601010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-28T05:49:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:metamorphic+AND+((all:%22autonomous+vehicle%22+OR+(all:%22unmanned+system%22+OR+all:%22mobile+robot%22))+AND+((all:navigation+OR+(all:SLAM+OR+(all:localization+OR+(all:localisation+OR+all:%22route+planning%22))))+AND+submittedDate:%22201601010000+TO+202610312359%22))&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.12208v1</id>
+    <title>AI-Augmented Metamorphic Testing for Comprehensive Validation of Autonomous Vehicles</title>
+    <updated>2025-02-16T23:31:59Z</updated>
+    <link href="https://arxiv.org/abs/2502.12208v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12208v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-driving cars have the potential to revolutionize transportation, but ensuring their safety remains a significant challenge. These systems must navigate a variety of unexpected scenarios on the road, and their complexity poses substantial difficulties for thorough testing. Conventional testing methodologies face critical limitations, including the oracle problem determining whether the systems behavior is correct and the inability to exhaustively recreate a range of situations a self-driving car may encounter. While Metamorphic Testing (MT) offers a partial solution to these challenges, its application is often limited by simplistic modifications to test scenarios. In this position paper, we propose enhancing MT by integrating AI-driven image generation tools, such as Stable Diffusion, to improve testing methodologies. These tools can generate nuanced variations of driving scenarios within the operational design domain (ODD)for example, altering weather conditions, modifying environmental elements, or adjusting lane markings while preserving the critical features necessary for system evaluation. This approach enables reproducible testing, efficient reuse of test criteria, and comprehensive evaluation of a self-driving systems performance across diverse scenarios, thereby addressing key gaps in current testing practices.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-16T23:31:59Z</published>
+    <arxiv:comment>4 pages, 2 figures, Accepted to 1st International Workshop on Software Engineering for Autonomous Driving Systems (SE4ADS 2025) in 47th International Conference on Software Engineering (ICSE) 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Tony Zhang</name>
+    </author>
+    <author>
+      <name>Burak Kantarci</name>
+    </author>
+    <author>
+      <name>Umair Siddique</name>
+    </author>
+    <arxiv:doi>10.1109/SE4ADS66461.2025.00007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SE4ADS66461.2025.00007" title="doi"/>
+  </entry>
+</feed>

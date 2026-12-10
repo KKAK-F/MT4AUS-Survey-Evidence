@@ -1,0 +1,623 @@
+TY  - JOUR
+T1  - Efficient autonomous navigation for terrestrial insect-machine hybrid systems
+AU  - Nguyen, H. Duoc
+AU  - Dung, V. Than
+AU  - Sato, Hirotaka
+AU  - Vo-Doan, T. Thang
+JO  - Sensors and Actuators B: Chemical
+VL  - 376
+SP  - 132988
+PY  - 2023
+DA  - 2023/02/01/
+SN  - 0925-4005
+DO  - https://doi.org/10.1016/j.snb.2022.132988
+UR  - https://www.sciencedirect.com/science/article/pii/S0925400522016318
+KW  - Biohybrid systems
+KW  - Insect-machine hybrid systems
+KW  - 
+KW  - Autonomous navigation
+KW  - Feedback control
+KW  - Path-following
+AB  - While bio-inspired and biomimetic systems draw inspiration from living materials, biohybrid systems incorporate them with synthetic devices, allowing the exploitation of both organic and artificial advantages inside a single entity. In the challenging development of centimeter-scaled mobile robots serving unstructured territory navigations, biohybrid systems appear as a potential solution in the forms of terrestrial insect-machine hybrid systems, which are the fusion of living ambulatory insects and miniature electronic devices. Although their maneuver can be deliberately controlled via artificial electrical stimulation, these hybrid systems still inherit the insects’ outstanding locomotory skills, orchestrated by a sophisticated central nervous system and various sensory organs, favoring their maneuvers in complex terrains. However, efficient autonomous navigation of these hybrid systems is challenging. The struggle to optimize the stimulation parameters for individual insects limits the reliability and accuracy of navigation control. This study overcomes this problem by implementing a feedback control system with an insight into tunable navigation control for an insect-machine hybrid system based on a living darkling beetle. Via a thrust controller for acceleration and a proportional controller for turning, the system regulates the stimulation parameters based on the instantaneous status of the hybrid robot. While the system can provide an overall success rate of ∼ 71% for path-following navigations, fine tuning its control parameters could further improve the outcome’s reliability and precision to up to ∼ 94% success rate and ∼ 1/2 body length accuracy, respectively. Such tunable performance of the feedback control system provides flexibility to navigation applications of insect-machine hybrid systems.
+ER  - 
+
+TY  - JOUR
+T1  - Modeling of the in-pipe inspection robot: A comprehensive review
+AU  - Ab Rashid, Mohd Zamzuri
+AU  - Mohd Yakub, Mohd Fitri
+AU  - Zaki bin Shaikh Salim, Sheikh Ahmad
+AU  - Mamat, Normaisharah
+AU  - Syed Mohd Putra, Sharifah Munawwarah
+AU  - Roslan, Shairatul Akma
+JO  - Ocean Engineering
+VL  - 203
+SP  - 107206
+PY  - 2020
+DA  - 2020/05/01/
+SN  - 0029-8018
+DO  - https://doi.org/10.1016/j.oceaneng.2020.107206
+UR  - https://www.sciencedirect.com/science/article/pii/S0029801820302638
+KW  - In-pipe inspection
+KW  - Robot
+KW  - Kinematic
+KW  - Dynamic
+KW  - Modeling
+KW  - Review
+AB  - The in-pipe inspection robotic system is crucial in examining the inside of a pipe without compromising its structural safety. The in-pipe inspection robotic system is a promising alternative to conventional methods of x-ray inspection and visual inspection. Despite the ongoing investigation, the effectiveness of the in-pipe inspection robotic system, particularly regarding the mathematical modeling of the system design, still needs to be improved. The in-pipe inspection robot which is normally equipped with a camera or non-destructive testing (NDT) equipment moves inside the pipeline to conduct a pipe integrity assessment. The main problem during an inspection is the restricted maneuverability of the robot due to geometric changes in the pipe. This can be overcome by designing a proper mathematical model to develop an effective inspection robotic system. Therefore, this paper provides a systematic review of different modeling types of the in-pipe inspection robotic systems, including the assessment of the kinematic and dynamic mathematical models for the system. This review paper covers in-pipe inspection robotic systems with several driving mechanisms such as fluid-driven, wheeled mobile drive (WMD), screw or helical drive, legged and biomimetic drives.
+ER  - 
+
+TY  - JOUR
+T1  - Advances in generalized parallel mechanisms: Coupling, configurable, and articulated designs
+AU  - Xia, Zhihao
+AU  - Xing, Yongheng
+AU  - Tian, Chunxu
+AU  - Zhang, Dan
+JO  - Mechanism and Machine Theory
+VL  - 218
+SP  - 106287
+PY  - 2025
+DA  - 2025/12/15/
+SN  - 0094-114X
+DO  - https://doi.org/10.1016/j.mechmachtheory.2025.106287
+UR  - https://www.sciencedirect.com/science/article/pii/S0094114X25003763
+KW  - Generalized parallel mechanisms
+KW  - Coupling sub-chains
+KW  - Configurable platforms
+KW  - Articulated platforms
+KW  - Performance analysis
+AB  - This paper reviews recent advancements in Generalized Parallel Mechanisms (GPMs), which extend the capabilities of Conventional Parallel Mechanisms (CPMs) through innovative designs featuring coupling sub-chains, configurable platforms, and articulated platforms. Firstly, the in-depth classification of GPMs is emphasized and the design principles, kinematic analysis, and performance evaluation are detailed to enhance their application capabilities. Then, this paper develops into the analysis of characteristics and performance, covering aspects such as reconfiguration characteristics, workspace performance, and singularity analysis, which are crucial for understanding and optimizing the behavior and efficiency of mechanisms. Furthermore, the key challenges in GPMs are emphasized, including the need for systematic type synthesis methods, clearer motion description frameworks, and comprehensive performance analysis tools that incorporate workspace, singularity, motion/force transmissibility, and various performance indicators. It also highlights future research directions to enhance potential of GPMs in automation and robotics. Finally, this paper presents a comprehensive overview of the practical applications across different fields, including grasping, locomotion, and origami mechanisms. It highlights how GPMs leverage their unique design features to enhance performance, adaptability, and efficiency in various engineering and robotic tasks.
+ER  - 
+
+TY  - JOUR
+T1  - Advancing autonomous driving system testing: Demands, challenges, and future directions
+AU  - Liao, Yihan
+AU  - Zhang, Jingyu
+AU  - Keung, Jacky
+AU  - Xiao, Yan
+AU  - Dai, Yurou
+JO  - Information and Software Technology
+VL  - 187
+SP  - 107859
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107859
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925001983
+KW  - Autonomous driving systems
+KW  - Software testing
+KW  - Vehicle-to-Everything
+KW  - Foundation models
+AB  - Context:
+Autonomous driving systems (ADSs) promise enhanced transportation efficiency but face critical challenges in ensuring reliability across complex driving environments. Effective testing is essential to validate ADS performance and mitigate real-world risks.
+Objective:
+This study investigates current ADS testing practices for both modular and end-to-end systems, identifies key demands (needs required by practitioners and researchers), and examines gaps between research and real-world demands. We review critical testing techniques and extend to involve Vehicle-to-Everything (V2X) communication and Foundation Models (FMs), including large language models and vision foundation models, in enhancing ADS testing performance. We provide literature reviews and outline future directions for each demand of industry practitioners and academic researchers.
+Methods:
+A large-scale survey was conducted with 100 participants, including industry practitioners and academic researchers. We first discuss survey questions with professionals, distribute them to industry practitioners and academic researchers, and conduct follow-ups. Quantitative and qualitative analyses uncover key trends and challenges.
+Results:
+Findings reveal that existing ADS testing techniques struggle to evaluate real-world performance comprehensively, including the diversity of corner cases, the gap between simulation and real-world testing, the lack of comprehensive testing criteria, potential attacks, practical deployment for V2X, and the computational costs for FMs. By analyzing participants’ responses and 105 relevant papers, we summarize the future research directions.
+Conclusion:
+Our study highlights critical research gaps in ADS testing and underscores the demands of industry practitioners and academic researchers. We provide future directions for ADS: comprehensive testing criteria, cross-model collaboration in V2X, enhancing cross-modality (e.g., text and image) adaptation in FM testing, and scalable ADS validation frameworks. These insights contribute to advancing software engineering practices for ADS development, ensuring safer and more reliable autonomous systems.
+ER  - 
+
+TY  - JOUR
+T1  - An optional passive/active transformable wheel-legged mobility concept for search and rescue robots
+AU  - Bai, Long
+AU  - Guan, Jian
+AU  - Chen, Xiaohong
+AU  - Hou, Junzhan
+AU  - Duan, Wenbo
+JO  - Robotics and Autonomous Systems
+VL  - 107
+SP  - 145
+EP  - 155
+PY  - 2018
+DA  - 2018/09/01/
+SN  - 0921-8890
+DO  - https://doi.org/10.1016/j.robot.2018.06.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0921889018301891
+KW  - Rescue robot
+KW  - Mobile robot
+KW  - Wheel-legged mobility
+KW  - Transformable wheel
+KW  - Obstacle negotiation
+AB  - A novel transformable wheel-legged robot, namely Land Devil Ray (LDR), is proposed for search and rescue mission in complex terrains. Inspired from spatial folding mechanism and metamorphic mechanism, a multi-four-bar linkage transformable wheel-legged locomotion mechanism is proposed for LDR, which can transform from circle-wheeled mobility to wheel-legged mobility, or vice versa, for adaptability of different terrains. Aimed to minimize the robot actuators, the wheel-legged transformation is designed to be triggered passively when contacting the obstacles, or be actively driven without extra actuator by active triggering mechanism. The parameters of wheel-legged structure are optimized as well for an optimal transformation success rate and better obstacle-negotiation capability. A prototype of LDR robot is conducted, and its experiment results show that the proposed robot integrates the advantages of both wheeled and legged mobility, and has excellent performance in maneuverability, stability, maximum obstacle-negotiation height and mode switch process, such as transformation ratio as 1.88, transformation success rate as 100%, and ability to over obstacles 2.8 times as tall as its wheel radius. Lessons learned from the proposed robotic mobility and its results have general applicability to search / rescue robots, and other types of mobile robots as well.
+ER  - 
+
+TY  - JOUR
+T1  - Research status and development trends of walking wheels
+AU  - Han, Dianlei
+AU  - Ren, Lizhi
+AU  - Li, Changwei
+AU  - Liu, Hairui
+AU  - Hu, Jinrui
+AU  - Zhu, Yongyun
+JO  - Journal of Terramechanics
+VL  - 122
+SP  - 101103
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 0022-4898
+DO  - https://doi.org/10.1016/j.jterra.2025.101103
+UR  - https://www.sciencedirect.com/science/article/pii/S002248982500059X
+KW  - Walking wheel
+KW  - Traction performance
+KW  - Smoothness
+KW  - Bionic technology theory
+AB  - As a new type of walking device for complex terrain that breaks through the limitations of common travel device, the walking wheel has significant application potential in the fields of resource development and agricultural production. It noted the development of the walking wheel from the original exploration to the institutional simulation to the motion simulation. In addition, it outlines relevant theoretical contents related to walking wheels, including traction efficiency, traction force, passability, the mechanical model of wheel-terrain interaction, and analysis of movement mechanisms. The analysis found that the current walking wheel also has problems such as sliding, high impact vibration, inadequate traction performance, poor smoothness and weak carrying capacity, leading to fewer applications in actual production. Based on this, the paper proposes a bionic engineering optimization path: by drawing on the excellent environmental adaptation mechanisms of organisms, and clarifies that future research should focus on three key directions: rigid-flexible coupled assembly, bionic structural design, and bionic material selection. This research provides a clear technical direction and theoretical support for the subsequent research and development of complex terrain walking devices. It provides a theoretical reference for the interaction between walking wheels and complex terrains in the field of terramechanics.
+ER  - 
+
+TY  - JOUR
+T1  - Abstracts
+JO  - Fuel and Energy Abstracts
+VL  - 67
+IS  - 3
+SP  - 210
+EP  - 295
+PY  - 2026
+DA  - 2026/05/01/
+SN  - 0140-6701
+DO  - https://doi.org/10.1016/j.fueleneab.2026.05.002
+UR  - https://www.sciencedirect.com/science/article/pii/S014067012600010X
+ER  - 
+
+TY  - JOUR
+T1  - Towards a robust and trustworthy machine learning system development: An engineering perspective
+AU  - Xiong, Pulei
+AU  - Buffett, Scott
+AU  - Iqbal, Shahrear
+AU  - Lamontagne, Philippe
+AU  - Mamun, Mohammad
+AU  - Molyneaux, Heather
+JO  - Journal of Information Security and Applications
+VL  - 65
+SP  - 103121
+PY  - 2022
+DA  - 2022/03/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2022.103121
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212622000138
+KW  - Robustness of machine learning
+KW  - Adversarial sampling and countermeasures
+KW  - Privacy-preserving machine learning
+KW  - User trust
+KW  - Secure machine learning system development
+AB  - While Machine Learning (ML) technologies are widely adopted in many mission critical fields to support intelligent decision-making, concerns remain about system resilience against ML-specific security attacks and privacy breaches as well as the trust that users have in these systems. In this article, we present our recent systematic and comprehensive survey on the state-of-the-art ML robustness and trustworthiness from a security engineering perspective, focusing on the problems in system threat analysis, design and evaluation faced in developing practical machine learning applications, in terms of robustness and user trust. Accordingly, we organize the presentation of this survey intended to facilitate the convey of the body of knowledge from this angle. We then describe a metamodel we created that represents the body of knowledge in a standard and visualized way. We further illustrate how to leverage the metamodel to guide a systematic threat analysis and security design process which extends and scales up the classic process. Finally, we propose the future research directions motivated by our findings. Our work differs itself from the existing surveys by (i) exploring the fundamental principles and best practices to support robust and trustworthy ML system development, and (ii) studying the interplay of robustness and user trust in the context of ML systems. We expect this survey provides a big picture for machine learning security practitioners.
+ER  - 
+
+TY  - JOUR
+T1  - Velocity index and wading height based design method of trajectory parameters for a coupled parallelogram legged walking robot
+AU  - Chen, Junpeng
+AU  - Pan, Yang
+AU  - Yu, Jiexian
+AU  - Feng, Huijuan
+AU  - Dai, Jian S.
+JO  - Mechanism and Machine Theory
+VL  - 191
+SP  - 105464
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 0094-114X
+DO  - https://doi.org/10.1016/j.mechmachtheory.2023.105464
+UR  - https://www.sciencedirect.com/science/article/pii/S0094114X23002355
+KW  - Six-legged robot
+KW  - Coupled parallelogram leg
+KW  - Trajectory parameters
+KW  - Velocity index
+KW  - Wading height
+KW  - Kinematics
+AB  - This paper proposes a novel design method for trajectory parameters based on the velocity index and wading height, which is implemented on a six-legged robot with a coupled parallelogram leg (CPL) for wading scenarios such as shallow waters, harbors, and coastal areas. Design of trajectory parameters includes motion planning and initialization of the joint space angles. The parameters of motion planning are obtained from pre-tests, considering the characteristics of CPL, motor performance, and legged motion. The initial angles of the joint space are obtained using an objective function that considered the velocity index and wading height. By adjusting the coefficients of the objective function, the optimal initial angles of the joint space can be determined for different scenarios, leading to improved overall performance. The proposed approach was validated through experiments using a prototype and provided a reference for setting trajectory parameters in other legged robots.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 7 - Dynamic robot modeling of a joint mechanism for flexible reconfiguration
+AU  - Morales-Gallegos, Alejandra
+AU  - Torres-Cordoba, Rafael
+AU  - Magid, Evgeni
+AU  - Martinez-Garcia, Edgar Alonso
+A2  - Azar, Ahmad Taher
+A2  - Fekik, Arezki
+BT  - Modeling, Dynamics and Control approaches for Modern Robotics
+PB  - Academic Press
+SP  - 201
+EP  - 248
+PY  - 2026
+DA  - 2026/01/01/
+T2  - Advances in Nonlinear Dynamical Systems and Robotics (ANDC)
+SN  - 978-0-443-30106-3
+DO  - https://doi.org/10.1016/B978-0-443-30106-3.00005-1
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443301063000051
+KW  - Joint mechanism
+KW  - dynamic robot modeling
+KW  - flexible reconfiguration
+KW  - robotic platforms
+KW  - motion analysis
+KW  - reconfigurable robots
+AB  - This research introduces an innovative modular mechanism designed for morphological reconfiguration in robotic platforms, significantly enhancing their adaptability to varied tasks and environmental conditions. By enabling dynamic adjustments to physical structures, including joints and links, robots can achieve greater versatility and operational efficiency. The proposed mechanism incorporates three gear systems and a novel convex-toothed spherical joint, facilitating precise pitch, yaw, and prismatic motion. Lagrangian mechanics are used to develop a comprehensive dynamic model, and control models are derived using spherical coordinates and Jacobian analysis. The system’s reconfiguration capabilities are validated through numerical simulations, demonstrating its ability to achieve diverse robotic configurations autonomously. This study highlights the importance of advanced joint mechanisms and dynamic modeling in creating robots capable of flexible reconfiguration, thereby expanding their applicability across a wide range of tasks.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter two - Modeling of track–soil interaction for tracked unmanned ground vehicle
+AU  - Ma, Yue
+BT  - Dynamics and Advanced Motion Control of Off-Road UGVs
+PB  - Academic Press
+SP  - 37
+EP  - 75
+PY  - 2020
+DA  - 2020/01/01/
+T2  - Emerging Methodologies and Applications in Modelling, Identification and Control
+SN  - 978-0-12-818799-9
+DO  - https://doi.org/10.1016/B978-0-12-818799-9.00002-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128187999000025
+KW  - Tracked UGV
+KW  - terramechanics
+KW  - longitudinal deformation
+AB  - In this chapter, the special point of tracked unmanned ground vehicle (TUGV), the terramechanics between the tracks of UGV and ground, are thoroughly discussed. The refined fundamentals of soil and terramechanics are introduced, which consist of the classification of soil, the kernel mechanical model of terrain, and the identification of parameters of the ground. Based on a classical model of terrain and experimental data of two kinds of terrains, the key parameters are identified. The essential part of an exponential function with respect to the longitudinal deformation of ground, has perfect differentiability and simplicity, and makes sense to both theoretical analysis and practical usage.
+ER  - 
+
+TY  - JOUR
+T1  - Four-wheel steering and driving mechanism for a reconfigurable floor cleaning robot
+AU  - Tun, Thein Than
+AU  - Huang, Loulin
+AU  - Mohan, Rajesh Elara
+AU  - Matthew, Seong Guang He
+JO  - Automation in Construction
+VL  - 106
+SP  - 102796
+PY  - 2019
+DA  - 2019/10/01/
+SN  - 0926-5805
+DO  - https://doi.org/10.1016/j.autcon.2019.03.017
+UR  - https://www.sciencedirect.com/science/article/pii/S0926580518306277
+KW  - Floor cleaning
+KW  - Four wheel independently-controlled steering and driving (4WISD)
+KW  - Reconfigurable robot
+KW  - Decoupled open loop kinematic control
+KW  - High maneuverability
+KW  - Tetris-inspired
+AB  - The fixed morphology cleaning robots lack adaptation to the unstructured environment to access and perform cleaning. Reconfigurable robots such as hTetro developed in our previous work have solved this problem, however the issues of robot's locomotion maneuverability and the associated real time control have not been resolved. This paper is aimed to validate whether a four wheel independently-controlled steering and driving (4WISD) mechanism can provide an effective solution for high maneuverability of the robot and can serve as a single mechanism for locomotion and transformation with a control strategy. After an extensive review of the existing reconfigurable robots including the hTetro platforms developed in our previous work and locomotion modules of mobile robots, the current hTetro platform with 4WISD mechanism is proposed. After it is designed and fabricated, experiments are conducted to verify its effectiveness. Experimental results show that the proposed 4WISD and the open loop kinematic control scheme deliver the high maneuverability of hTetro platform when following a circular path in various locomotion modes. The experimental results show the proposed 4WISD mechanism and kinematic controller make the hTetro platform achieve the desired maneuverability. In addition, the future work to improve the locking among the sub-modules of the robot and to further reduce the path deviation error of kinematic control is identified. Based on the work reported in this paper, the locking mechanism among the sub-modules of hTetro platform will be improved and the closed loop kinematic and dynamic control schemes will be developed to make it perform cleaning tasks in uncertain environments.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of autonomous self-reconfiguration methods for robot-based programmable matter
+AU  - Thalamy, Pierre
+AU  - Piranda, Benoît
+AU  - Bourgeois, Julien
+JO  - Robotics and Autonomous Systems
+VL  - 120
+SP  - 103242
+PY  - 2019
+DA  - 2019/10/01/
+SN  - 0921-8890
+DO  - https://doi.org/10.1016/j.robot.2019.07.012
+UR  - https://www.sciencedirect.com/science/article/pii/S0921889019301459
+KW  - Self-reconfiguration
+KW  - Modular robots
+KW  - Programmable matter
+KW  - Distributed algorithms
+KW  - Self-organizing particle systems
+AB  - While researchers envision exciting applications for metamorphic systems like programmable matter, current solutions to the shape formation problem are still a long way from meeting their requirements. To dive deeper into this issue, we propose an extensive survey of the current state of the art of self/reconfiguration algorithms and underlying models in modular robotic and self-organizing particle systems. We identify three approaches for solving this problem and we compare the different solutions using a synoptic graphical representation. We then close this survey by confronting existing methods to our vision of programmable matter, and by discussing a number of future research directions that would bring us closer to making it a reality.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of autonomous driving frameworks and simulators
+AU  - Zhao, Hui
+AU  - Meng, Min
+AU  - Li, Xiuxian
+AU  - Xu, Jia
+AU  - Li, Li
+AU  - Galland, Stephane
+JO  - Advanced Engineering Informatics
+VL  - 62
+SP  - 102850
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2024.102850
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034624004981
+KW  - AD framework
+KW  - AD simulator
+KW  - Software modules
+KW  - End-to-end driving
+KW  - Safety and performance
+AB  - Since autonomous driving (AD) is one of the most critical problems in the automobile industry, it has garnered the interest of many academics in recent years. An AD framework or a simulator is used to simulate autonomous vehicles (AVs), it can test modules that an AV needs. There are a large number of researchers studying specific AD simulation tasks, but few studies of systematic AD frameworks and simulators exist. This study distinguishes the functions of AD frameworks and simulators, and it makes a deep study of them, helping promote AV development for researchers, enterprises, and developers. This paper reviews open-source and commercial AD frameworks and simulators, introducing and comparing their features, functionalities, and so on. Additionally, we analyze current research on open-source AD frameworks and simulators according to different applied algorithms and hardware studies and discuss efforts to improve their simulation performance. In the last part, this paper proposes promising research fronts for AD frameworks and simulators for the near future from the viewpoints of hardware deficiencies, AD algorithms, scenario generation, vehicle-to-everything, safety and performance, and co-simulation.
+ER  - 
+
+TY  - JOUR
+T1  - Modularity for the future in space robotics: A review
+AU  - Post, Mark A.
+AU  - Yan, Xiu-Tian
+AU  - Letier, Pierre
+JO  - Acta Astronautica
+VL  - 189
+SP  - 530
+EP  - 547
+PY  - 2021
+DA  - 2021/12/01/
+SN  - 0094-5765
+DO  - https://doi.org/10.1016/j.actaastro.2021.09.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0094576521004938
+KW  - Modular robots
+KW  - Modular space systems
+KW  - Reconfiguration
+KW  - Planetary exploration
+KW  - Orbital servicing
+AB  - This paper presents a review of modular and reconfigurable space robot systems intended for use in orbital and planetary applications. Modular autonomous robotic systems promise to be efficient, versatile, and resilient compared with conventional and monolithic robots, and have the potential to outperform traditional systems with a fixed morphology when carrying out tasks that require a high level of flexibility. Based on a set of fundamental concepts in modular self-reconfiguring robotics, advances in applying modular self-organizing robotics technologies to aerospace applications and space mission concepts are summarized for the purpose of identifying relevant requirements and solutions. Based on this survey, critical guidelines for the implementation of in space assembly and operation using modular autonomous robotic systems are identified.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 2 - Adaptive limb strategies for smart quadruped robots navigating unstructured terrains
+AU  - Vega-Heredia, Manuel
+AU  - Lopez-Gonzalez, Elifalet
+AU  - Magid, Evgeni
+AU  - Martínez-Garcia, Edgar A.
+A2  - Taher Azar, Ahmad
+A2  - Fekik, Arezki
+BT  - Innovations in Robotic Design, Control, and Rehabilitation Dynamics
+PB  - Academic Press
+SP  - 33
+EP  - 69
+PY  - 2026
+DA  - 2026/01/01/
+T2  - Advances in Nonlinear Dynamical Systems and Robotics (ANDC)
+SN  - 978-0-443-33769-7
+DO  - https://doi.org/10.1016/B978-0-443-33769-7.00019-3
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443337697000193
+KW  - Self-configuration
+KW  - adaptive navigation
+KW  - trajectory tracking
+KW  - terrain analysis
+KW  - navigational functions
+AB  - This study presents a novel approach to adaptive navigation for quadrupedal robots. It achieves this by dynamically reconfiguring the robots' five-degree-of-freedom limbs based on a thorough analysis of the terrain’s topography. This self-configuration process involves adjusting the robots' linkage to optimize navigation based on the terrain’s complexity. To determine the safest local route, the work proposes a comprehensive approach that leverages a combination of navigational functions, including trigonometric, exponential, and polynomial functions. The complexity of both terrain and route is evaluated by analyzing five key factors: curvature of the generated path, quantified obstacle height, surface emptiness, slope, and ground hardness. Notably, this research introduces a novel limb linkage that allows for the adoption of various kinematic configurations, including wheels, legs, and hybrid combinations. The mathematical formulation described in this work validates the feasibility and reliability of terrain evaluation for adaptive navigation and control, as demonstrated by simulation results.
+ER  - 
+
+TY  - JOUR
+T1  - A State-of-the-Art Survey of Adversarial Reinforcement Learning for IoT Intrusion Detection
+AU  - Al-Haija, Qasem Abu
+AU  - Tamimi, Shahad Al
+JO  - Computers, Materials and Continua
+VL  - 87
+IS  - 1
+PY  - 2026
+DA  - 2026/02/10/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2025.073540
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221826001050
+KW  - Reinforcement learning
+KW  - network intrusion detection
+KW  - adversarial training
+KW  - deep learning
+KW  - cybersecurity defense
+KW  - intrusion detection system
+KW  - and machine learning
+AB  - Adversarial Reinforcement Learning (ARL) models for intelligent devices and Network Intrusion Detection Systems (NIDS) improve system resilience against sophisticated cyber-attacks. As a core component of ARL, Adversarial Training (AT) enables NIDS agents to discover and prevent new attack paths by exposing them to competing examples, thereby increasing detection accuracy, reducing False Positives (FPs), and enhancing network security. To develop robust decision-making capabilities for real-world network disruptions and hostile activity, NIDS agents are trained in adversarial scenarios to monitor the current state and notify management of any abnormal or malicious activity. The accuracy and timeliness of the IDS were crucial to the network’s availability and reliability at this time. This paper analyzes ARL applications in NIDS, revealing State-of-The-Art (SoTA) methodology, issues, and future research prospects. This includes Reinforcement Machine Learning (RML)-based NIDS, which enables an agent to interact with the environment to achieve a goal, and Deep Reinforcement Learning (DRL)-based NIDS, which can solve complex decision-making problems. Additionally, this survey study addresses cybersecurity adversarial circumstances and their importance for ARL and NIDS. Architectural design, RL algorithms, feature representation, and training methodologies are examined in the ARL-NIDS study. This comprehensive study evaluates ARL for intelligent NIDS research, benefiting cybersecurity researchers, practitioners, and policymakers. The report promotes cybersecurity defense research and innovation.
+ER  - 
+
+TY  - JOUR
+T1  - Testing embedded software: A survey of the literature
+AU  - Garousi, Vahid
+AU  - Felderer, Michael
+AU  - Karapıçak, Çağrı Murat
+AU  - Yılmaz, Uğur
+JO  - Information and Software Technology
+VL  - 104
+SP  - 14
+EP  - 45
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.06.016
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918301265
+KW  - Software testing
+KW  - Embedded systems
+KW  - Embedded software
+KW  - Systematic mapping
+KW  - Systematic literature mapping
+KW  - Systematic literature review
+AB  - Context
+Embedded systems have overwhelming penetration around the world. Innovations are increasingly triggered by software embedded in automotive, transportation, medical-equipment, communication, energy, and many other types of systems. To test embedded software in an effective and efficient manner, a large number of test techniques, approaches, tools and frameworks have been proposed by both practitioners and researchers in the last several decades.
+Objective
+However, reviewing and getting an overview of the entire state-of-the-art and the –practice in this area is challenging for a practitioner or a (new) researcher. Also unfortunately, as a result, we often see that many companies reinvent the wheel (by designing a test approach new to them, but existing in the domain) due to not having an adequate overview of what already exists in this area.
+Method
+To address the above need, we conducted and report in this paper a systematic literature review (SLR) in the form of a systematic literature mapping (SLM) in this area. After compiling an initial pool of 588 papers, a systematic voting about inclusion/exclusion of the papers was conducted among the authors, and our final pool included 312 technical papers.
+Results
+Among the various aspects that we aim at covering, our review covers the types of testing topics studied, types of testing activity, types of test artifacts generated (e.g., test inputs or test code), and the types of industries in which studies have focused on, e.g., automotive and home appliances. Furthermore, we assess the benefits of this review by asking several active test engineers in the Turkish embedded software industry to review its findings and provide feedbacks as to how this review has benefitted them.
+Conclusion
+The results of this review paper have already benefitted several of our industry partners in choosing the right test techniques / approaches for their embedded software testing challenges. We believe that it will also be useful for the large world-wide community of software engineers and testers in the embedded software industry, by serving as an “index” to the vast body of knowledge in this important area. Our results will also benefit researchers in observing the latest trends in this area and for identifying the topics which need further investigations.
+ER  - 
+
+TY  - JOUR
+T1  - A Survey on Swarm Robotic Modeling, Analysis and Hardware Architecture
+AU  - G, Seeja
+AU  - A, Arockia Selvakumar
+AU  - V, Berlin Hency
+JO  - Procedia Computer Science
+VL  - 133
+SP  - 478
+EP  - 485
+PY  - 2018
+DA  - 2018/01/01/
+T2  - International Conference on Robotics and Smart Manufacturing (RoSMa2018)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2018.07.060
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050918310056
+KW  - Swarm robots
+KW  - self-organization
+KW  - decentralization
+KW  - centralized approach
+KW  - Fault tolerance
+KW  - modeling
+KW  - analysis
+KW  - hardware architecture
+KW  - collective behaviour
+AB  - The present paper studies, the progress in the research of nature inspired swarm robotics. Swarm robotics is a robotic technology inspired from the nature (natural swarms). In this, an artificial intelligence aided coordination approach is used for the self-organization and decentralization of multiple robots. Being a promising centralized approach with fault tolerance, redundancy and scalability potentials, they can even work when it is technically infeasible to set up the infrastructure required to control the robots in a centralized way. But the design of individual robot level practice to achieve a desired collective behavior is really difficult as it is hard to predict the simultaneous interactions between large numbers of individual robots. In order to explore the possibilities to make a better progress in this technology, the existing modeling, analysis methods and the challenges has to be studied first. Followed by this, a study on swarm communication and the hardware units including sensors and actuators was done. Further the existing swarm platforms are compared based on hardware detailing, advantages and limitations. This comparative study can pay way to a better design of a multi-robot system for the applications like rescue operation, surveillance, oil spills, military applications etc.
+ER  - 
+
+TY  - JOUR
+T1  - Strategic Planning of Reconfigurable Industrial Systems and Value Chains: A life cycle conceptual model
+AU  - Napoleone, Alessia
+JO  - Procedia CIRP
+VL  - 122
+SP  - 1071
+EP  - 1076
+PY  - 2024
+DA  - 2024/01/01/
+T2  - 31st CIRP Conference on Life Cycle Engineering
+SN  - 2212-8271
+DO  - https://doi.org/10.1016/j.procir.2024.01.145
+UR  - https://www.sciencedirect.com/science/article/pii/S2212827124001926
+KW  - strategic planning
+KW  - life cycle planning
+KW  - reconfigurable manufacturing systems
+KW  - circularity
+KW  - sustainability
+AB  - Strategic planning of industrial systems has become increasingly challenging for decision makers at different production levels, due to everal aspects, such as global competition, market uncertainty and volatility, and changing regulations. These evolving aspects often lead to unplanned and high-effort reconfigurations of systems. Additionally, high-paced innovation in industrial technologies and the diffusion of software, data analytics, and big data technologies in industrial systems, while potentially supporting ever smarter, safer, and greener decisions, also challenge decision makers, as often multi-disciplinary knowledge is required to successfully plan and operate increasingly complex systems. Existing literature provides little guidance on how strategic planning of industrial systems is expected to evolve in order to fully exploit advanced industrial technologies to responsively and cost effectively respond to global challenges. To fill this gap, this paper reviews existing literature on industrial systems’ planning and reconfigurability and derivesmulti-sectorial requirements. Based on the findings, a life cycle conceptualmodel for strategic planning of reconfigurable industrial systems and value chains is provided. Moreover, the concepts of hierarchical interfaces, functional interfaces, and reconfigurability bottleneck are introduced and directions for future research are accordingly outlined.
+ER  - 
+
+TY  - JOUR
+T1  - Integrated optimization design and motion control of multi-configuration unmanned metamorphic vehicle
+AU  - Liu, Jun
+AU  - Zhu, Jiawei
+AU  - Zhao, Dong
+AU  - Liu, Changwu
+JO  - Advanced Engineering Informatics
+VL  - 59
+SP  - 102325
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2023.102325
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034623004536
+KW  - Unmanned metamorphic vehicle
+KW  - Motion stability and energy consumption
+KW  - Sliding mode control for stability
+KW  - Multi-objective optimization
+KW  - Integrated design
+AB  - An unmanned metamorphic vehicle is a new deformable robot that can transform its configuration according to different road conditions in order to realize wheeled driving or legged walking. This paper proposes a method of multi-objective integrated optimization design based on the motion control of unmanned metamorphic vehicle. The aim of this method is to improve the stability and reduce energy consumption of multi-configuration motion. The vehicle state configuration and the humanoid state walking performance were designed. The kinematic model of reconfiguration and humanoid walking was established from screw theory, while the Lagrangian dynamics model for reconfiguration and humanoid walking using analytical mechanics. Reconfiguration and gait planning were carried out for an unmanned metamorphic vehicle, and a sliding mode controller was designed for position feedback control of the zero moment point in order to improve the stability of reconfiguration and walking. In order to improve the kinematic performance of an unmanned metamorphic vehicle under multiconfiguration, the NSGA-II intelligent optimization algorithm was used to optimize the multi-objective integrated design of the structural parameters, posture parameters, and control parameters of the sliding mode controller of the system. The simulation and test results showed that the integrated design performs higher reconfiguration stability, lower energy consumption, and higher control quality than the sequential design and pre-optimization under the reconfiguration condition; in the vehicle state, the transient steering stability and the steady-state steering stability of the system during driving are significantly improved; in the humanoid state, the energy consumption of the striding process and the movement of the center of mass to the single-legged support region in the walking process is reduced and the walking stability is improved, thus is more conducive to walking.
+ER  - 
+
+TY  - JOUR
+T1  - The internet of modular robotic things: Issues, limitations, challenges, & solutions
+AU  - Yaacoub, Jean-Paul A.
+AU  - Noura, Hassan N.
+AU  - Piranda, Benoit
+JO  - Internet of Things
+VL  - 23
+SP  - 100886
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2023.100886
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660523002093
+KW  - Modular robotics
+KW  - Modular self-reconfigurable robotics
+KW  - Soft robotics
+KW  - Self-reconfiguration
+KW  - Swarmanoids
+KW  - IoT security
+KW  - IoMRT
+KW  - Swarm robotics
+KW  - Modular autonomous warfare
+KW  - Counter-terrorism
+AB  - The world is becoming more digitised with the rise of modular robotic systems. Therefore, with the increasing demands and needs for robotics, the modular robotic domain was introduced as an essential key part of Internet-of-Things (IoT). Modular self-configurable robotic systems (E.g. swarms) are classed as “smart” autonomous machines with kinematic properties, defined by a set of interconnected links, modules and algorithms to achieve the required three-dimensional (3D) or two-dimensional (2D) complex shape or hierarchical structure. Due to its “intelligent” concept, it beame suitable for its deployment in the Internet of Robotic Things (IoRT) domain. Thus, becoming a key part of it and establishing itself as the newly revolutionised Internet of Modular Robotic Things (IoMRT). This paper presents a survey that highlights and discusses this novel IoMRT concept that focuses on self-reconfigurable modular robots and robotic systems by discussing their criteria, characteristics, architecture, and design. The security, safety, and privacy aspects are also presented and discussed, making it among the first papers to focus on this topic and its future. Moreover, the main drawbacks and challenges are also highlighted, while the already available solutions are also presented and analysed. A brief analysis regarding each solution is also presented with an insight into their future work. Additionally, more work was presented regarding the security aspect(s) of modular robotic systems to protect them from possible cyber or/and physical attacks. Thus, covering all possible aspects of the IoMRT.
+ER  - 
+
+TY  - JOUR
+T1  - Reconfiguration of stability and control strategy for some unmanned deformable vehicles
+AU  - Liu, Jun
+AU  - Xing, Jiandang
+AU  - Liu, Changwu
+AU  - Huang, He
+AU  - Wu, Di
+JO  - Applied Mathematical Modelling
+VL  - 127
+SP  - 784
+EP  - 802
+PY  - 2024
+DA  - 2024/03/01/
+SN  - 0307-904X
+DO  - https://doi.org/10.1016/j.apm.2024.01.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0307904X2400009X
+KW  - Unmanned deformable vehicle
+KW  - Reconfiguration motion stability
+KW  - Variable-universe fuzzy control
+KW  - Simulated annealing optimization
+AB  - An unmanned deformable vehicle can switch between wheeled driving and legged walking through reconfiguration. The system is prone to tipping instability when reconstructing from a vehicle state in wheeled motion to a humanoid state in legged motion. To improve reconfiguration stability, a center-of-mass position-adjusting mechanism was designed based on structure optimization design for the unmanned deformable vehicle. The zero moment point was adjusted by controlling a center-of-mass position-adjusting mechanism, thereby further improving the reconfiguration stability of the system. In this study, the structure of the unmanned deformable vehicle was designed and a reconfiguration kinematic model was established based on spinor theory. A reconfiguration dynamic model was established based on Newton-Euler equation, and the zero moment point was used as the stability criterion for the reconfiguration motion. To improve the reconfiguration stability of the system, simulated annealing algorithm was used to optimize the main parameters of the system under both basic and severe working condition reconfiguration processes. To further improve the reconfiguration stability, a variable universe-fuzzy control strategy was designed to control the stability of the reconfiguration process of the whole vehicle. The results showed that the reconfiguration stability could be significantly improved under various working conditions by using the stability control after the system was optimally designed.
+ER  - 
+
+TY  - JOUR
+T1  - Testing and verification of neural-network-based safety-critical control software: A systematic literature review
+AU  - Zhang, Jin
+AU  - Li, Jingyue
+JO  - Information and Software Technology
+VL  - 123
+SP  - 106296
+PY  - 2020
+DA  - 2020/07/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106296
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920300471
+KW  - Software testing and verification
+KW  - Neural network
+KW  - Safety-critical control software
+KW  - Systematic literature review
+AB  - Context: Neural Network (NN) algorithms have been successfully adopted in a number of Safety-Critical Cyber-Physical Systems (SCCPSs). Testing and Verification (T&V) of NN-based control software in safety-critical domains are gaining interest and attention from both software engineering and safety engineering researchers and practitioners. Objective: With the increase in studies on the T&V of NN-based control software in safety-critical domains, it is important to systematically review the state-of-the-art T&V methodologies, to classify approaches and tools that are invented, and to identify challenges and gaps for future studies. Method: By searching the six most relevant digital libraries, we retrieved 950 papers on the T&V of NN-based Safety-Critical Control Software (SCCS). Then we filtered the papers based on the predefined inclusion and exclusion criteria and applied snowballing to identify new relevant papers. Results: To reach our result, we selected 83 primary papers published between 2011 and 2018, applied the thematic analysis approach for analyzing the data extracted from the selected papers, presented the classification of approaches, and identified challenges. Conclusion: The approaches were categorized into five high-order themes, namely, assuring robustness of NNs, improving the failure resilience of NNs, measuring and ensuring test completeness, assuring safety properties of NN-based control software, and improving the interpretability of NNs. From the industry perspective, improving the interpretability of NNs is a crucial need in safety-critical applications. We also investigated nine safety integrity properties within four major safety lifecycle phases to investigate the achievement level of T&V goals in IEC 61508-3. Results show that correctness, completeness, freedom from intrinsic faults, and fault tolerance have drawn most attention from the research community. However, little effort has been invested in achieving repeatability, and no reviewed study focused on precisely defined testing configuration or defense against common cause failure.
+ER  - 
+
+TY  - JOUR
+T1  - A new index based on mechatronics abilities for the conceptual design evaluation
+AU  - Moulianitis, V.C.
+AU  - Zachiotis, G.-A.D.
+AU  - Aspragathos, N.A.
+JO  - Mechatronics
+VL  - 49
+SP  - 67
+EP  - 76
+PY  - 2018
+DA  - 2018/02/01/
+SN  - 0957-4158
+DO  - https://doi.org/10.1016/j.mechatronics.2017.11.011
+UR  - https://www.sciencedirect.com/science/article/pii/S0957415817301745
+KW  - Design criteria
+KW  - Design evaluation
+KW  - Conceptual mechatronics design
+AB  - In this paper, a new mechatronics index is proposed for the evaluation of the alternatives in the conceptual design phase. The criteria aggregated to the index are acquired mostly by the collective knowledge presented in the Multi Annual Roadmap for robotics in Europe and adapted by considering the recent advancements in mechatronics. The mathematical formulation of this design index is based on the discrete Choquet integral, taking into account the interactions among the criteria. An application of the proposed mechatronics index to the design of an educational firefighting robot is presented as a case study to demonstrate the support to the designers in the conceptual design evaluation process.
+ER  - 
+
+TY  - CHAP
+T1  - Index
+BT  - Dynamics and Advanced Motion Control of Off-Road UGVs
+PB  - Academic Press
+SP  - 335
+EP  - 345
+PY  - 2020
+DA  - 2020/01/01/
+T2  - Emerging Methodologies and Applications in Modelling, Identification and Control
+SN  - 978-0-12-818799-9
+DO  - https://doi.org/10.1016/B978-0-12-818799-9.00017-7
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128187999000177
+ER  - 
+
+TY  - JOUR
+T1  - Improved Noise Covariance Estimation in Visual Servoing Using an Autocovariance Least-squares Approach
+AU  - Brown, Jasper
+AU  - Su, Daobilige
+AU  - Kong, He
+AU  - Sukkarieh, Salah
+AU  - Kerrigan, Eric
+JO  - IFAC-PapersOnLine
+VL  - 52
+IS  - 22
+SP  - 37
+EP  - 42
+PY  - 2019
+DA  - 2019/01/01/
+T2  - 1st IFAC Workshop on Robot Control WROCO 2019
+SN  - 2405-8963
+DO  - https://doi.org/10.1016/j.ifacol.2019.11.044
+UR  - https://www.sciencedirect.com/science/article/pii/S2405896319309796
+KW  - visual servoing
+KW  - pose estimation
+KW  - Kalman filtering
+KW  - noise covariance identification
+AB  - For pose estimation in visual servoing, by assuming the relative motion over one sample period to be constant, many existing works adopt a linear time-invariant (LTI) dynamic model. Since the standard feature point transformation is nonlinear, extended Kalman filtering (EKF) has become popular due to its simplicity. Thus, the problem at hand becomes filtering of an LTI system with a time-varying output matrix. To obtain satisfactory performance, accurate knowledge of the noise covariances is essential. Various methods have been proposed on how to adaptively update their values to improve performance. However, these techniques cannot guarantee the positive semidefiniteness (PSD) of the covariance estimates. In this paper, we propose to apply the autocovariance least-squares (ALS) approach to covariance identification in pose estimation. The ALS approach can provide reliable estimates of the covariance matrices while maintaining their PSD and imposing desired structural constraints. Our tests show that using the covariance estimates from the ALS method in EKF can reduce the average pose estimation error by more than 30% in simulation, and the average position estimation error by about 30% using experimental data, respectively, compared to a hand-tuned EKF.
+ER  - 

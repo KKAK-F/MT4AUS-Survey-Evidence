@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/l9T9ZyDWIFI2Mkj1h2eYFFKHu8o</id>
+  <title>arXiv Query: search_query=(all:metamorphic) AND (all:"unmanned system" OR all:"autonomous system" OR all:"robot swarm" OR all:"swarm robotics") AND submittedDate:"201601010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-28T05:48:28Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:metamorphic+AND+((all:%22unmanned+system%22+OR+(all:%22autonomous+system%22+OR+(all:%22robot+swarm%22+OR+all:%22swarm+robotics%22)))+AND+submittedDate:%22201601010000+TO+202610312359%22)&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.18088v1</id>
+    <title>A Metamorphic Artificial Age Score Decision-Support Prototype for Flight-Log-Based Drone Propeller Health Monitoring</title>
+    <updated>2026-06-05T11:24:25Z</updated>
+    <link href="https://arxiv.org/abs/2608.18088v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.18088v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Drone propeller faults can create safety and reliability risks when their effects are distributed across multiple flight-log channels rather than appearing as a single diagnostic signal. This paper proposes a Metamorphic Artificial Age Score (AAS) decision-support prototype for flight-log-based drone propeller health monitoring. Using selected historical real flight logs from the 2024 DronePropA public dataset, the framework computes six health-related indicators from raw MATLAB matrices: trajectory tracking error, attitude instability, thrust-command burden, motor-command imbalance, ESC-command instability, and battery-level stress. These indicators are normalized relative to a healthy baseline and evaluated through candidate scoring policies, metamorphic adequacy relations, and a redundancy-adjusted AAS formulation. In this context, AAS is used as a structural policy-adequacy and burden measure rather than as a chronological age measure. A controlled retrospective evaluation was performed using one healthy baseline and three defective propeller cases under the same speed profile and trajectory. The healthy case was assigned to routine monitoring. The Severity 1 case was dominated by ESC-command instability and assigned to maintenance review. The Severity 2 case reached maximum motor-command and ESC-command burden, while the Severity 3 case reached maximum trajectory tracking error; both triggered mandatory inspection. The results show that propeller fault effects may appear through different operational channels, supporting the need for a multi-indicator decision-support layer for post-flight maintenance prioritization and autonomous-system oversight.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-05T11:24:25Z</published>
+    <arxiv:comment>21 pages, 7 tables. This paper presents a retrospective decision-support prototype using selected flight logs from the public DronePropA dataset. The framework integrates flight-log-derived feature extraction, metamorphic adequacy testing, and a redundancy-adjusted Artificial Age Score formulation for drone propeller health monitoring</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Seyma Yaman Kayadibi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.16478v2</id>
+    <title>Constrained Co-evolutionary Metamorphic Differential Testing for Autonomous Systems with an Interpretability Approach</title>
+    <updated>2026-05-14T18:01:23Z</updated>
+    <link href="https://arxiv.org/abs/2509.16478v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.16478v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous systems, such as autonomous driving systems, evolve rapidly through frequent updates, risking unintended behavioral degradations. Effective system-level testing is challenging due to the vast scenario space, the absence of reliable test oracles, and the need for practically applicable and interpretable test cases. We present CoCoMagic, a novel automated test case generation method that combines metamorphic testing, differential testing, and advanced search-based techniques to identify behavioral divergences between versions of autonomous systems. CoCoMagic formulates test generation as a constrained cooperative co-evolutionary search, evolving both source scenarios and metamorphic perturbations to maximize differences in violations of predefined metamorphic relations across versions. Constraints and population initialization strategies guide the search toward realistic, relevant scenarios. An integrated interpretability approach aids in diagnosing the root causes of divergences. We evaluate CoCoMagic on an end-to-end ADS, InterFuser, within the Carla virtual simulator. Results show significant improvements over baseline search methods, identifying up to 287\% more distinct high-severity behavioral differences while maintaining scenario realism. The interpretability approach provides actionable insights for developers, supporting targeted debugging and safety assessment. CoCoMagic offers an efficient, effective, and interpretable way for the differential testing of evolving autonomous systems across versions.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-20T00:27:29Z</published>
+    <arxiv:comment>Submitted to ACM Transactions on Software Engineering and Methodology journal(TOSEM)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <arxiv:journal_ref>ACM Transactions on Software Engineering and Methodology, 2026</arxiv:journal_ref>
+    <author>
+      <name>Hossein Yousefizadeh</name>
+    </author>
+    <author>
+      <name>Shenghui Gu</name>
+    </author>
+    <author>
+      <name>Lionel C. Briand</name>
+    </author>
+    <author>
+      <name>Ali Nasr</name>
+    </author>
+    <arxiv:doi>10.1145/3821438</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3821438" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.01294v1</id>
+    <title>Metamorphic Testing of Multimodal Human Trajectory Prediction</title>
+    <updated>2025-09-01T09:30:35Z</updated>
+    <link href="https://arxiv.org/abs/2509.01294v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.01294v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Context: Predicting human trajectories is crucial for the safety and reliability of autonomous systems, such as automated vehicles and mobile robots. However, rigorously testing the underlying multimodal Human Trajectory Prediction (HTP) models, which typically use multiple input sources (e.g., trajectory history and environment maps) and produce stochastic outputs (multiple possible future paths), presents significant challenges. The primary difficulty lies in the absence of a definitive test oracle, as numerous future trajectories might be plausible for any given scenario. Objectives: This research presents the application of Metamorphic Testing (MT) as a systematic methodology for testing multimodal HTP systems. We address the oracle problem through metamorphic relations (MRs) adapted for the complexities and stochastic nature of HTP. Methods: We present five MRs, targeting transformations of both historical trajectory data and semantic segmentation maps used as an environmental context. These MRs encompass: 1) label-preserving geometric transformations (mirroring, rotation, rescaling) applied to both trajectory and map inputs, where outputs are expected to transform correspondingly. 2) Map-altering transformations (changing semantic class labels, introducing obstacles) with predictable changes in trajectory distributions. We propose probabilistic violation criteria based on distance metrics between probability distributions, such as the Wasserstein or Hellinger distance. Conclusion: This study introduces tool, a MT framework for the oracle-less testing of multimodal, stochastic HTP systems. It allows for assessment of model robustness against input transformations and contextual changes without reliance on ground-truth trajectories.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-01T09:30:35Z</published>
+    <arxiv:comment>Information and Software Technology</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Helge Spieker</name>
+    </author>
+    <author>
+      <name>Nadjib Lazaar</name>
+    </author>
+    <author>
+      <name>Arnaud Gotlieb</name>
+    </author>
+    <author>
+      <name>Nassim Belmecheri</name>
+    </author>
+    <arxiv:doi>10.1016/j.infsof.2025.107890</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.infsof.2025.107890" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.16141v2</id>
+    <title>NeRF-To-Real Tester: Neural Radiance Fields as Test Image Generators for Vision of Autonomous Systems</title>
+    <updated>2025-05-15T18:31:53Z</updated>
+    <link href="https://arxiv.org/abs/2412.16141v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.16141v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous inspection of infrastructure on land and in water is a quickly growing market, with applications including surveying constructions, monitoring plants, and tracking environmental changes in on- and off-shore wind energy farms. For Autonomous Underwater Vehicles and Unmanned Aerial Vehicles overfitting of controllers to simulation conditions fundamentally leads to poor performance in the operation environment. There is a pressing need for more diverse and realistic test data that accurately represents the challenges faced by these systems. We address the challenge of generating perception test data for autonomous systems by leveraging Neural Radiance Fields to generate realistic and diverse test images, and integrating them into a metamorphic testing framework for vision components such as vSLAM and object detection. Our tool, N2R-Tester, allows training models of custom scenes and rendering test images from perturbed positions. An experimental evaluation of N2R-Tester on eight different vision components in AUVs and UAVs demonstrates the efficacy and versatility of the approach.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-20T18:40:53Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Laura Weihl</name>
+    </author>
+    <author>
+      <name>Bilal Wehbe</name>
+    </author>
+    <author>
+      <name>Andrzej Wąsowski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.03843v3</id>
+    <title>Using Cooperative Co-evolutionary Search to Generate Metamorphic Test Cases for Autonomous Driving Systems</title>
+    <updated>2025-05-15T17:02:00Z</updated>
+    <link href="https://arxiv.org/abs/2412.03843v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.03843v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous Driving Systems (ADSs) rely on Deep Neural Networks, allowing vehicles to navigate complex, open environments. However, the unpredictability of these scenarios highlights the need for rigorous system-level testing to ensure safety, a task usually performed with a simulator in the loop. Though one important goal of such testing is to detect safety violations, there are many undesirable system behaviors, that may not immediately lead to violations, that testing should also be focusing on, thus detecting more subtle problems and enabling a finer-grained analysis. This paper introduces Cooperative Co-evolutionary MEtamorphic test Generator for Autonomous systems (CoCoMEGA), a novel automated testing framework aimed at advancing system-level safety assessments of ADSs. CoCoMEGA combines Metamorphic Testing (MT) with a search-based approach utilizing Cooperative Co-Evolutionary Algorithms (CCEA) to efficiently generate a diverse set of test cases. CoCoMEGA emphasizes the identification of test scenarios that present undesirable system behavior, that may eventually lead to safety violations, captured by Metamorphic Relations (MRs). When evaluated within the CARLA simulation environment on the Interfuser ADS, CoCoMEGA consistently outperforms baseline methods, demonstrating enhanced effectiveness and efficiency in generating severe, diverse MR violations and achieving broader exploration of the test space. These results underscore CoCoMEGA as a promising, more scalable solution to the inherent challenges in ADS testing with a simulator in the loop. Future research directions may include extending the approach to additional simulation platforms, applying it to other complex systems, and exploring methods for further improving testing efficiency such as surrogate modeling.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-05T03:17:31Z</published>
+    <arxiv:comment>33 pages, 16 figures, to be published in IEEE Transactions on Software Engineering (2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <arxiv:journal_ref>IEEE Transactions on Software Engineering (TSE). (2025) 1-30</arxiv:journal_ref>
+    <author>
+      <name>Hossein Yousefizadeh</name>
+    </author>
+    <author>
+      <name>Shenghui Gu</name>
+    </author>
+    <author>
+      <name>Lionel C. Briand</name>
+    </author>
+    <author>
+      <name>Ali Nasr</name>
+    </author>
+    <arxiv:doi>10.1109/TSE.2025.3570897</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSE.2025.3570897" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.18756v1</id>
+    <title>Evaluating Human Trajectory Prediction with Metamorphic Testing</title>
+    <updated>2024-07-26T14:10:14Z</updated>
+    <link href="https://arxiv.org/abs/2407.18756v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.18756v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The prediction of human trajectories is important for planning in autonomous systems that act in the real world, e.g. automated driving or mobile robots. Human trajectory prediction is a noisy process, and no prediction does precisely match any future trajectory. It is therefore approached as a stochastic problem, where the goal is to minimise the error between the true and the predicted trajectory. In this work, we explore the application of metamorphic testing for human trajectory prediction. Metamorphic testing is designed to handle unclear or missing test oracles. It is well-designed for human trajectory prediction, where there is no clear criterion of correct or incorrect human behaviour. Metamorphic relations rely on transformations over source test cases and exploit invariants. A setting well-designed for human trajectory prediction where there are many symmetries of expected human behaviour under variations of the input, e.g. mirroring and rescaling of the input data. We discuss how metamorphic testing can be applied to stochastic human trajectory prediction and introduce the Wasserstein Violation Criterion to statistically assess whether a follow-up test case violates a label-preserving metamorphic relation.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-26T14:10:14Z</published>
+    <arxiv:comment>MET'24: 9th ACM International Workshop on Metamorphic Testing</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Helge Spieker</name>
+    </author>
+    <author>
+      <name>Nassim Belmecheri</name>
+    </author>
+    <author>
+      <name>Arnaud Gotlieb</name>
+    </author>
+    <author>
+      <name>Nadjib Lazaar</name>
+    </author>
+    <arxiv:doi>10.1145/3679006.3685071</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3679006.3685071" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.11031v1</id>
+    <title>Metamorphic Testing in Autonomous System Simulations</title>
+    <updated>2022-09-22T14:29:24Z</updated>
+    <link href="https://arxiv.org/abs/2209.11031v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.11031v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Metamorphic testing has proven to be effective for test case generation and fault detection in many domains. It is a software testing strategy that uses certain relations between input-output pairs of a program, referred to as metamorphic relations. This approach is relevant in the autonomous systems domain since it helps in cases where the outcome of a given test input may be difficult to determine. In this paper therefore, we provide an overview of metamorphic testing as well as an implementation in the autonomous systems domain. We implement an obstacle detection and avoidance task in autonomous drones utilising the GNC API alongside a simulation in Gazebo. Particularly, we describe properties and best practices that are crucial for the development of effective metamorphic relations. We also demonstrate two metamorphic relations for metamorphic testing of single and more than one drones, respectively. Our relations reveal several properties and some weak spots of both the implementation and the avoidance algorithm in the light of metamorphic testing. The results indicate that metamorphic testing has great potential in the autonomous systems domain and should be considered for quality assurance in this field.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-22T14:29:24Z</published>
+    <arxiv:comment>8 pages, 5 figures, 48th Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Jubril Gbolahan Adigun</name>
+    </author>
+    <author>
+      <name>Linus Eisele</name>
+    </author>
+    <author>
+      <name>Michael Felderer</name>
+    </author>
+  </entry>
+</feed>

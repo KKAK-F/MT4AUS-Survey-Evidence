@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/0OeZiO3+52JATYUlB+3NGZ62eH8</id>
+  <title>arXiv Query: search_query=(all:metamorphic) AND (all:AUV OR all:"autonomous underwater vehicle" OR all:"unmanned underwater vehicle") AND submittedDate:"201601010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-28T05:44:58Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:metamorphic+AND+((all:AUV+OR+(all:%22autonomous+underwater+vehicle%22+OR+all:%22unmanned+underwater+vehicle%22))+AND+submittedDate:%22201601010000+TO+202610312359%22)&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2412.16141v2</id>
+    <title>NeRF-To-Real Tester: Neural Radiance Fields as Test Image Generators for Vision of Autonomous Systems</title>
+    <updated>2025-05-15T18:31:53Z</updated>
+    <link href="https://arxiv.org/abs/2412.16141v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.16141v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous inspection of infrastructure on land and in water is a quickly growing market, with applications including surveying constructions, monitoring plants, and tracking environmental changes in on- and off-shore wind energy farms. For Autonomous Underwater Vehicles and Unmanned Aerial Vehicles overfitting of controllers to simulation conditions fundamentally leads to poor performance in the operation environment. There is a pressing need for more diverse and realistic test data that accurately represents the challenges faced by these systems. We address the challenge of generating perception test data for autonomous systems by leveraging Neural Radiance Fields to generate realistic and diverse test images, and integrating them into a metamorphic testing framework for vision components such as vSLAM and object detection. Our tool, N2R-Tester, allows training models of custom scenes and rendering test images from perturbed positions. An experimental evaluation of N2R-Tester on eight different vision components in AUVs and UAVs demonstrates the efficacy and versatility of the approach.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-20T18:40:53Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Laura Weihl</name>
+    </author>
+    <author>
+      <name>Bilal Wehbe</name>
+    </author>
+    <author>
+      <name>Andrzej Wąsowski</name>
+    </author>
+  </entry>
+</feed>

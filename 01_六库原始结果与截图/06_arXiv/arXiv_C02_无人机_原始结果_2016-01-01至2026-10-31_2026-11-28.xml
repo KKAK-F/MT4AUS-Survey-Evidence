@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/nyXffIxS7+BQ9kiI9Lb/Rkuy1VY</id>
+  <title>arXiv Query: search_query=(all:metamorphic) AND (all:UAV OR all:drone OR all:"unmanned aerial vehicle") AND submittedDate:"201601010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-28T05:44:40Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:metamorphic+AND+((all:UAV+OR+(all:drone+OR+all:%22unmanned+aerial+vehicle%22))+AND+submittedDate:%22201601010000+TO+202610312359%22)&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.07896v1</id>
+    <title>From Model to Prototype: Design and Motor-Flap Propulsion Control of a Twin-Wing Metamorphic UAV</title>
+    <updated>2026-10-06T07:43:38Z</updated>
+    <link href="https://arxiv.org/abs/2610.07896v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.07896v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents the design and control strategy for MetaMorpher, a metamorphic Unmanned Aerial Vehicle (UAV), capable of both spinning-wing hover and fixed flying-wing cruise flight. Since control of the cruise configuration is comparatively well established in the literature, this paper focuses on control of the MetaMorpher in hover mode, building on the flight dynamics model and conceptual design validated in previous work. The control algorithm is implemented using one of two phase-synchronized strategies: motor propulsion, which pulses motor thrust in synchrony with the vehicle's rotation, or flap propulsion, a novel strategy that pulses the deflection of the wing-mounted elevons. We evaluate both strategies in simulation through different flight experiments. Simulation results confirm the mathematical model and show stable reference tracking, demonstrating flap propulsion as a lightweight, decoupled alternative for hover control. Experimental testing validated the vertical-dynamics propulsion model against the physical prototype, demonstrating very good steady-state agreement across different configurations.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T07:43:38Z</published>
+    <arxiv:comment>8 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Anja Bosak</name>
+    </author>
+    <author>
+      <name>Dorian Erić</name>
+    </author>
+    <author>
+      <name>Ana Milas</name>
+    </author>
+    <author>
+      <name>Stjepan Bogdan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.18088v1</id>
+    <title>A Metamorphic Artificial Age Score Decision-Support Prototype for Flight-Log-Based Drone Propeller Health Monitoring</title>
+    <updated>2026-06-05T11:24:25Z</updated>
+    <link href="https://arxiv.org/abs/2608.18088v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.18088v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Drone propeller faults can create safety and reliability risks when their effects are distributed across multiple flight-log channels rather than appearing as a single diagnostic signal. This paper proposes a Metamorphic Artificial Age Score (AAS) decision-support prototype for flight-log-based drone propeller health monitoring. Using selected historical real flight logs from the 2024 DronePropA public dataset, the framework computes six health-related indicators from raw MATLAB matrices: trajectory tracking error, attitude instability, thrust-command burden, motor-command imbalance, ESC-command instability, and battery-level stress. These indicators are normalized relative to a healthy baseline and evaluated through candidate scoring policies, metamorphic adequacy relations, and a redundancy-adjusted AAS formulation. In this context, AAS is used as a structural policy-adequacy and burden measure rather than as a chronological age measure. A controlled retrospective evaluation was performed using one healthy baseline and three defective propeller cases under the same speed profile and trajectory. The healthy case was assigned to routine monitoring. The Severity 1 case was dominated by ESC-command instability and assigned to maintenance review. The Severity 2 case reached maximum motor-command and ESC-command burden, while the Severity 3 case reached maximum trajectory tracking error; both triggered mandatory inspection. The results show that propeller fault effects may appear through different operational channels, supporting the need for a multi-indicator decision-support layer for post-flight maintenance prioritization and autonomous-system oversight.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-05T11:24:25Z</published>
+    <arxiv:comment>21 pages, 7 tables. This paper presents a retrospective decision-support prototype using selected flight logs from the public DronePropA dataset. The framework integrates flight-log-derived feature extraction, metamorphic adequacy testing, and a redundancy-adjusted Artificial Age Score formulation for drone propeller health monitoring</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Seyma Yaman Kayadibi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.29646v1</id>
+    <title>Design and Aerodynamic Modeling of MetaMorpher: A Hybrid Rotary andFixed-Wing Morphing UAV</title>
+    <updated>2026-03-31T12:09:16Z</updated>
+    <link href="https://arxiv.org/abs/2603.29646v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.29646v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we present a generalized, comprehensive nonlinear mathematical model and conceptual design for the MetaMorpher, a metamorphic Unmanned Aerial Vehicle (UAV) designed to bridge the gap between vertical takeoff and landing agility and fixed-wing cruising efficiency. Building on the successful design of the spincopter platform, this work introduces a simplified mechanical architecture using lightweight materials and a novel wing-folding strategy. Unlike traditional rigid-body approximations, we derive a nonlinear flight dynamics model that enables arbitrary force distributions across a segmented wing structure. This modularity allows for testing different airfoils, mass distributions, and chord lengths in a single environment. As part of this work, various flight modes were specifically tested and analyzed in the Simulink environment. The results show that the model behaves predictably under different structural configurations, demonstrating its reliability as a tool for rapid design evaluation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-31T12:09:16Z</published>
+    <arxiv:comment>8 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Anja Bosak</name>
+    </author>
+    <author>
+      <name>Dorian Erić</name>
+    </author>
+    <author>
+      <name>Ana Milas</name>
+    </author>
+    <author>
+      <name>Stjepan Bogdan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.16141v2</id>
+    <title>NeRF-To-Real Tester: Neural Radiance Fields as Test Image Generators for Vision of Autonomous Systems</title>
+    <updated>2025-05-15T18:31:53Z</updated>
+    <link href="https://arxiv.org/abs/2412.16141v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.16141v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous inspection of infrastructure on land and in water is a quickly growing market, with applications including surveying constructions, monitoring plants, and tracking environmental changes in on- and off-shore wind energy farms. For Autonomous Underwater Vehicles and Unmanned Aerial Vehicles overfitting of controllers to simulation conditions fundamentally leads to poor performance in the operation environment. There is a pressing need for more diverse and realistic test data that accurately represents the challenges faced by these systems. We address the challenge of generating perception test data for autonomous systems by leveraging Neural Radiance Fields to generate realistic and diverse test images, and integrating them into a metamorphic testing framework for vision components such as vSLAM and object detection. Our tool, N2R-Tester, allows training models of custom scenes and rendering test images from perturbed positions. An experimental evaluation of N2R-Tester on eight different vision components in AUVs and UAVs demonstrates the efficacy and versatility of the approach.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-20T18:40:53Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Laura Weihl</name>
+    </author>
+    <author>
+      <name>Bilal Wehbe</name>
+    </author>
+    <author>
+      <name>Andrzej Wąsowski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.04747v1</id>
+    <title>MetaDetect: Metamorphic Testing Based Anomaly Detection for Multi-UAV Wireless Networks</title>
+    <updated>2023-12-07T23:24:58Z</updated>
+    <link href="https://arxiv.org/abs/2312.04747v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.04747v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The reliability of wireless Ad Hoc Networks (WANET) communication is much lower than wired networks. WANET will be impacted by node overload, routing protocol, weather, obstacle blockage, and many other factors, all those anomalies cannot be avoided. Accurate prediction of the network entirely stopping in advance is essential after people could do networking re-routing or changing to different bands. In the present study, there are two primary goals. Firstly, design anomaly events detection patterns based on Metamorphic Testing (MT) methodology. Secondly, compare the performance of evaluation metrics, such as Transfer Rate, Occupancy rate, and the Number of packets received. Compared to other studies, the most significant advantage of mathematical interpretability, as well as not requiring dependence on physical environmental information, only relies on the networking physical layer and Mac layer data. The analysis of the results demonstrates that the proposed MT detection method is helpful for automatically identifying incidents/accident events on WANET. The physical layer transfer Rate metric could get the best performance.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-07T23:24:58Z</published>
+    <arxiv:comment>9 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Boyang Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.11031v1</id>
+    <title>Metamorphic Testing in Autonomous System Simulations</title>
+    <updated>2022-09-22T14:29:24Z</updated>
+    <link href="https://arxiv.org/abs/2209.11031v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.11031v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Metamorphic testing has proven to be effective for test case generation and fault detection in many domains. It is a software testing strategy that uses certain relations between input-output pairs of a program, referred to as metamorphic relations. This approach is relevant in the autonomous systems domain since it helps in cases where the outcome of a given test input may be difficult to determine. In this paper therefore, we provide an overview of metamorphic testing as well as an implementation in the autonomous systems domain. We implement an obstacle detection and avoidance task in autonomous drones utilising the GNC API alongside a simulation in Gazebo. Particularly, we describe properties and best practices that are crucial for the development of effective metamorphic relations. We also demonstrate two metamorphic relations for metamorphic testing of single and more than one drones, respectively. Our relations reveal several properties and some weak spots of both the implementation and the avoidance algorithm in the light of metamorphic testing. The results indicate that metamorphic testing has great potential in the autonomous systems domain and should be considered for quality assurance in this field.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-22T14:29:24Z</published>
+    <arxiv:comment>8 pages, 5 figures, 48th Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Jubril Gbolahan Adigun</name>
+    </author>
+    <author>
+      <name>Linus Eisele</name>
+    </author>
+    <author>
+      <name>Michael Felderer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.06282v1</id>
+    <title>DiverGet: A Search-Based Software Testing Approach for Deep Neural Network Quantization Assessment</title>
+    <updated>2022-07-13T15:27:51Z</updated>
+    <link href="https://arxiv.org/abs/2207.06282v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.06282v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantization is one of the most applied Deep Neural Network (DNN) compression strategies, when deploying a trained DNN model on an embedded system or a cell phone. This is owing to its simplicity and adaptability to a wide range of applications and circumstances, as opposed to specific Artificial Intelligence (AI) accelerators and compilers that are often designed only for certain specific hardware (e.g., Google Coral Edge TPU). With the growing demand for quantization, ensuring the reliability of this strategy is becoming a critical challenge. Traditional testing methods, which gather more and more genuine data for better assessment, are often not practical because of the large size of the input space and the high similarity between the original DNN and its quantized counterpart. As a result, advanced assessment strategies have become of paramount importance. In this paper, we present DiverGet, a search-based testing framework for quantization assessment. DiverGet defines a space of metamorphic relations that simulate naturally-occurring distortions on the inputs. Then, it optimally explores these relations to reveal the disagreements among DNNs of different arithmetic precision. We evaluate the performance of DiverGet on state-of-the-art DNNs applied to hyperspectral remote sensing images. We chose the remote sensing DNNs as they're being increasingly deployed at the edge (e.g., high-lift drones) in critical domains like climate change research and astronomy. Our results show that DiverGet successfully challenges the robustness of established quantization techniques against naturally-occurring shifted data, and outperforms its most recent concurrent, DiffChaser, with a success rate that is (on average) four times higher.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-13T15:27:51Z</published>
+    <arxiv:comment>Accepted for publication in The Empirical Software Engineering Journal (EMSE)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ahmed Haj Yahmed</name>
+    </author>
+    <author>
+      <name>Houssem Ben Braiek</name>
+    </author>
+    <author>
+      <name>Foutse Khomh</name>
+    </author>
+    <author>
+      <name>Sonia Bouzidi</name>
+    </author>
+    <author>
+      <name>Rania Zaatour</name>
+    </author>
+    <arxiv:doi>10.1007/s10664-022-10202-w</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10664-022-10202-w" title="doi"/>
+  </entry>
+</feed>

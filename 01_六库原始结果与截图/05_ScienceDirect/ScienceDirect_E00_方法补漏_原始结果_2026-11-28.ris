@@ -1,0 +1,180 @@
+TY  - JOUR
+T1  - Metamorphic Testing and exploration for Machine Learning credit score models
+AU  - Ying, Zhihao
+AU  - Bellotti, Anthony Graham
+AU  - Breeden, Joseph Lynn
+AU  - Towey, Dave
+JO  - Information and Software Technology
+VL  - 188
+SP  - 107903
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107903
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925002423
+KW  - Credit score
+KW  - Machine learning
+KW  - Model validation
+KW  - Metamorphic testing
+KW  - Metamorphic exploration
+KW  - Metamorphic relation
+AB  - Context:
+The rapid development of Machine Learning (ML) has led to the proposal of various ML models to improve credit score assessment, creating a need for effective validation methods to ensure their performance aligns with business expectations.
+Objective:
+This paper introduces a novel approach for validating credit scoring models by focusing on user-hypothesized business expectations, enabling testers to predict how input changes affect outputs and assess alignment with business intuition.
+Methods:
+The approach uses Metamorphic Testing (MT), applying Metamorphic Relations (MRs) to examine input–output relationships, and Metamorphic Exploration (ME), an advanced extension of MT that constructs MRs based on user expectations. A case study evaluates and contrasts three popular ML models, neural networks, random forests, and gradient boosting tree, using both traditional evaluation metrics in credit scoring and ME. The study investigates how models selected based on traditional metrics perform when evaluated against MRs.
+Results:
+Empirical findings reveal that all three models often violate MRs, with violations becoming more extensive as model complexity increases. Neural networks have low number of MR violations on average but tends to be less robust. Interestingly, random forests exhibit most MR violations relative to the other two models. Traditional metrics fail to capture these violations, highlighting their limitations in ensuring alignment with business expectations.
+Conclusions:
+ME is proposed as a complementary validation method for model selection and post-deployment monitoring, ensuring models adhere to business intuition. The study underscores the importance of combining traditional metrics with ME, particularly for complex models like neural networks, to improve reliability in real-world applications.
+ER  - 
+
+TY  - JOUR
+T1  - A metamorphic testing technique for object detection networks
+AU  - Wang, Ziyuan
+AU  - Ma, Shule
+AU  - Guo, Jinwu
+AU  - Guo, Zishuo
+AU  - Zhang, Zhiyi
+AU  - Zhang, Weifeng
+JO  - Information and Software Technology
+VL  - 200
+SP  - 108330
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2026.108330
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584926003198
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Test case generation
+KW  - Object detection
+AB  - Context:
+Object detection networks are widely used in safety-critical domains such as autonomous driving and security monitoring. Failures in these systems can lead to severe loss of life and property. Therefore, rigorous testing with diverse and high-quality test cases is essential to ensure the quality and reliability of object detection systems.
+Objective:
+Traditional testing approaches face the oracle problem and difficulties in generating sufficient test data. To address these challenges, this paper employs metamorphic testing to automatically generate test cases for object detection networks.
+Method:
+We propose OBMeta, a metamorphic testing technique that rapidly constructs diverse, high-quality test cases for object detection networks. OBMeta decomposes each input image into foreground objects and the background by leveraging annotation information. Five transformation types, including brightness adjustment, noise addition, blurring, contrast adjustment, and foreground object insertion, are applied separately to the foreground, background, and entire image to construct metamorphic relations. Derived test cases are generated in batches and filtered via image similarity to preserve realism.
+Results:
+Experiments on seven object detection networks, including six single-stage YOLO and SSD variants and one two-stage Cascade R-CNN R50-FPN model, demonstrate that OBMeta efficiently generates test cases with higher similarity to original images, and yields a larger number of adversarial examples. Furthermore, retraining the networks with the detected adversarial examples improves model accuracy.
+Conclusion:
+OBMeta efficiently generates test cases that are both high-quality and error-detectable. It provides a practical and automated solution for testing object detection systems, thereby contributing to the improvement of their quality.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of autonomous driving frameworks and simulators
+AU  - Zhao, Hui
+AU  - Meng, Min
+AU  - Li, Xiuxian
+AU  - Xu, Jia
+AU  - Li, Li
+AU  - Galland, Stephane
+JO  - Advanced Engineering Informatics
+VL  - 62
+SP  - 102850
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2024.102850
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034624004981
+KW  - AD framework
+KW  - AD simulator
+KW  - Software modules
+KW  - End-to-end driving
+KW  - Safety and performance
+AB  - Since autonomous driving (AD) is one of the most critical problems in the automobile industry, it has garnered the interest of many academics in recent years. An AD framework or a simulator is used to simulate autonomous vehicles (AVs), it can test modules that an AV needs. There are a large number of researchers studying specific AD simulation tasks, but few studies of systematic AD frameworks and simulators exist. This study distinguishes the functions of AD frameworks and simulators, and it makes a deep study of them, helping promote AV development for researchers, enterprises, and developers. This paper reviews open-source and commercial AD frameworks and simulators, introducing and comparing their features, functionalities, and so on. Additionally, we analyze current research on open-source AD frameworks and simulators according to different applied algorithms and hardware studies and discuss efforts to improve their simulation performance. In the last part, this paper proposes promising research fronts for AD frameworks and simulators for the near future from the viewpoints of hardware deficiencies, AD algorithms, scenario generation, vehicle-to-everything, safety and performance, and co-simulation.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic testing of Advanced Driver-Assistance System (ADAS) simulation platforms: Lane Keeping Assist System (LKAS) case studies
+AU  - Iqbal, Muhammad
+AU  - Han, Jia Cheng
+AU  - Zhou, Zhi Quan
+AU  - Towey, Dave
+AU  - Chen, Tsong Yueh
+JO  - Information and Software Technology
+VL  - 155
+SP  - 107104
+PY  - 2023
+DA  - 2023/03/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2022.107104
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584922002130
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Metamorphic exploration
+KW  - Advanced Driver-Assistance System (ADAS)
+KW  - Lane Keeping Assist System (LKAS)
+KW  - Simulation platform
+AB  - Context:
+Simulation-based testing is essential when developing Advanced Driver-Assistance Systems (ADASs) and autonomous driving (AD) systems, producing fast, high-quality test results, at relatively low cost. Simulation testing relies on the quality of the ADAS simulation platform: If the simulation platform is faulty, then the simulation results may be incorrect, and hence useless. However, because of the lack of suitable test oracles — mechanisms to determine the correctness of the software output or behavior — it can be too difficult (or expensive) to verify or validate ADAS/AD simulation platforms, a situation known as the oracle problem.
+Objective:
+To alleviate the oracle problem and better understand ADAS simulation software.
+Methods:
+We develop geometric-transformation-based metamorphic testing approaches, and report on empirical studies conducted on the verification and validation (V&V) of three popular simulation platforms for ADAS development: Simulink, CarMaker and 51Sim-One Cloud. Our examination focused on the platforms’ Lane Keeping Assist Systems (LKASs).
+Results:
+When tested with ordinary (traditional) test cases, no issues were identified on any simulation platform. However, after applying geometric-transformation-based metamorphic testing, issues were revealed, some of which were later confirmed by the MATLAB and IPG Automotive teams. To the best of our knowledge, this paper is the first to report on real bugs and issues in ADAS simulation platforms.
+Conclusion:
+Our research shows the simplicity, effectiveness and applicability of the proposed approach for ADAS simulation testing. This paper also provides successful examples of incorporating metamorphic testing into the testing of ADAS standards and protocols, and shows how practitioners can design effective metamorphic relations (MRs) inspired by using the symmetry metamorphic relation pattern.
+ER  - 
+
+TY  - JOUR
+T1  - SAME: A Similarity Analysis Method for Evaluating Metamorphic Relations in Testing AI systems
+AU  - Li, Zhehao
+AU  - Chen, Jinfu
+AU  - Xie, Xiaodong
+AU  - Chen, Tsong Yueh
+AU  - Cai, Saihua
+JO  - Information and Software Technology
+VL  - 194
+SP  - 108069
+PY  - 2026
+DA  - 2026/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2026.108069
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584926000583
+KW  - Metamorphic testing
+KW  - Metamorphic relation
+KW  - Similarity
+KW  - Artificial Intelligence
+AB  - Context:
+Metamorphic Testing (MT) is a technique that employs Metamorphic Relations (MRs) to act as test oracles to verify software correctness. An effective evaluation of the similarity among MRs is crucial for selecting a diverse and effective set of MRs to maximize fault detection capabilities. Yet, in AI domains, the similarity among MRs remains underexplored. Existing MR similarity methods are complex and do not generalize well to AI tasks.
+Objective:
+We propose SAME (Similarity Analysis Method for Evaluating MRs), a lightweight clustering-based approach to quantify MR similarity and reveal hidden structures, offering a fresh perspective for AI system testing.
+Method:
+SAME uses hierarchical clustering to analyze MR-violation vectors produced by MT. We evaluate it on three application domains: (1) object detection (COCO2017 with YOLOv7), (2) multimodal captioning (Flickr30k/COCO2017 with BLIP2, GIT, OFA), and (3) natural-language inference (SNLI/MNLI/ANLI with BERT/RoBERTa).
+Results:
+Compared to the existing method, SAME increases the Adjusted Rand Index (ARI) by up to 0.45 (0.95 vs 0.50) and the Adjusted Mutual Information (AMI) by up to 0.32 (0.91 vs 0.59). Pairwise ARI across six dataset-model pairs, and comparison across different clustering algorithms, show that SAME’s groupings are insensitive to data or algorithm choice but strongly reflect model behavior.
+Conclusion:
+SAME is simpler than prior methods yet more accurate. Its violation-vector design faithfully captures model behavior, exposing redundant MRs (e.g., high-parameter crop ≈ stretch) and subtle bias links (e.g., ”elderly” ↔ ”wealthy”). These insights provide a new analytical lens for MT results.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic testing of OpenStreetMap
+AU  - Almendros-Jiménez, Jesús M.
+AU  - Becerra-Terón, Antonio
+AU  - Merayo, Mercedes G.
+AU  - Núñez, Manuel
+JO  - Information and Software Technology
+VL  - 138
+SP  - 106631
+PY  - 2021
+DA  - 2021/10/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2021.106631
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584921000987
+KW  - Metamorphic testing
+KW  - Quality of maps
+KW  - OpenStreetMap
+AB  - Context:
+OpenStreetMap represents a collaborative effort of many different and unrelated users to create a free map of the world. Although contributors follow some general guidelines, unsupervised additions are prone to include erroneous information. Unfortunately, it is impossible to automatically detect most of these issues because there does not exist an oracle to evaluate whether the information is correct or not. Metamorphic testing has shown to be very useful in assessing the correctness of very heterogeneous artifacts when oracles are not available.
+Objective:
+The main goal of our work is to provide a (fully implemented) framework, based on metamorphic testing, that will support the analysis of the information provided in OpenStreetMap with the goal of detecting faulty information.
+Method:
+We defined a general metamorphic testing framework to deal with OpenStreetMap. We identified a set of good metamorphic relations. In order to have as much automation as possible, we paid special attention to the automatic selection of follow-up inputs because they are fundamental to diminish manual testing. In order to assess the usefulness of our framework, we applied it to analyze maps of four cities in different continents. The rationale is that we would be dealing with different problems created by different contributors.
+Results:
+We obtained experimental evidence that shows the potential value of our framework. The application of our framework to the analysis of the chosen cities revealed errors in all of them and in all the considered categories.
+Conclusion:
+The experiments showed the usefulness of our framework to identify potential issues in the information appearing in OpenStreetMap. Although our metamorphic relations are very helpful, future users of the framework might identify other relations to deal with specific situations not covered by our relations. Since we provide a general pattern to define metamorphic relations, it is relatively easy to extend the existing framework. In particular, since all our metamorphic relations are implemented and the code is freely available, users have a pattern to implement new relations.
+ER  - 

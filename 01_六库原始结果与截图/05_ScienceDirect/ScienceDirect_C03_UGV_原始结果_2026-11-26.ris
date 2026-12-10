@@ -1,0 +1,183 @@
+TY  - JOUR
+T1  - Verification of the ROS NavFn planner using executable specification languages
+AU  - Martin-Martin, Enrique
+AU  - Montenegro, Manuel
+AU  - Riesco, Adrián
+AU  - Rodríguez-Hortalá, Juan
+AU  - Rubio, Rubén
+JO  - Journal of Logical and Algebraic Methods in Programming
+VL  - 132
+SP  - 100860
+PY  - 2023
+DA  - 2023/04/01/
+SN  - 2352-2208
+DO  - https://doi.org/10.1016/j.jlamp.2023.100860
+UR  - https://www.sciencedirect.com/science/article/pii/S2352220823000147
+KW  - Formal verification
+KW  - Model checking
+KW  - ROS
+KW  - Maude
+KW  - Navigation
+KW  - Dafny
+AB  - The Robot Operating System (ROS) is a framework for building robust software for complex robot systems in several domains. The Navigation Stack stands out among the different libraries available in ROS, providing a set of components that can be reused to build robots with autonomous navigation capabilities. This library is a critical component, as navigation failures could have catastrophic consequences for applications like self-driving cars where safety is crucial. Here we devise a general methodology for verifying this kind of complex systems by specifying them in different executable specification languages with verification support and validating the equivalence between the specifications and the original system using differential testing techniques. The complex system can then be indirectly analyzed using the verification tools of the specification languages like model checking, semi-automated functional verification based on Hoare logic, and other formal techniques. In this paper we apply this verification methodology to the NavFn planner, which is the main planner component of the Navigation Stack of ROS, using Maude and Dafny as specification languages. We have formally proved several desirable properties of this planner algorithm like the absence of obstacles in the planned path. Moreover, we have found counterexamples for other concerns like the optimality of the path cost.
+ER  - 
+
+TY  - JOUR
+T1  - Testing embedded software: A survey of the literature
+AU  - Garousi, Vahid
+AU  - Felderer, Michael
+AU  - Karapıçak, Çağrı Murat
+AU  - Yılmaz, Uğur
+JO  - Information and Software Technology
+VL  - 104
+SP  - 14
+EP  - 45
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.06.016
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918301265
+KW  - Software testing
+KW  - Embedded systems
+KW  - Embedded software
+KW  - Systematic mapping
+KW  - Systematic literature mapping
+KW  - Systematic literature review
+AB  - Context
+Embedded systems have overwhelming penetration around the world. Innovations are increasingly triggered by software embedded in automotive, transportation, medical-equipment, communication, energy, and many other types of systems. To test embedded software in an effective and efficient manner, a large number of test techniques, approaches, tools and frameworks have been proposed by both practitioners and researchers in the last several decades.
+Objective
+However, reviewing and getting an overview of the entire state-of-the-art and the –practice in this area is challenging for a practitioner or a (new) researcher. Also unfortunately, as a result, we often see that many companies reinvent the wheel (by designing a test approach new to them, but existing in the domain) due to not having an adequate overview of what already exists in this area.
+Method
+To address the above need, we conducted and report in this paper a systematic literature review (SLR) in the form of a systematic literature mapping (SLM) in this area. After compiling an initial pool of 588 papers, a systematic voting about inclusion/exclusion of the papers was conducted among the authors, and our final pool included 312 technical papers.
+Results
+Among the various aspects that we aim at covering, our review covers the types of testing topics studied, types of testing activity, types of test artifacts generated (e.g., test inputs or test code), and the types of industries in which studies have focused on, e.g., automotive and home appliances. Furthermore, we assess the benefits of this review by asking several active test engineers in the Turkish embedded software industry to review its findings and provide feedbacks as to how this review has benefitted them.
+Conclusion
+The results of this review paper have already benefitted several of our industry partners in choosing the right test techniques / approaches for their embedded software testing challenges. We believe that it will also be useful for the large world-wide community of software engineers and testers in the embedded software industry, by serving as an “index” to the vast body of knowledge in this important area. Our results will also benefit researchers in observing the latest trends in this area and for identifying the topics which need further investigations.
+ER  - 
+
+TY  - JOUR
+T1  - Identifying inconsistent software defect predictions with symmetry metamorphic relation pattern
+AU  - Chan, Pak Yuen Patrick
+AU  - Keung, Jacky
+AU  - Yang, Zhen
+JO  - Journal of Systems and Software
+VL  - 227
+SP  - 112449
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2025.112449
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121225001177
+KW  - Metamorphic testing
+KW  - Metamorphic relation patterns
+KW  - Software defect prediction
+KW  - Explainable artificial intelligence
+AB  - Determining inconsistent software defect predictions in machine learning-based systems poses a significant challenge. To address this issue, we propose the utilization of Metamorphic Testing (MT) incorporating the “symmetry” metamorphic relation pattern (MRP) to transform the training datasets for training follow-up systems. In contrast, original datasets are employed to train source systems. By comparing the occurrence of inconsistent predictions between source and follow-up systems and analysing the efficacy of this approach, we aim to shed light on its effectiveness. Additionally, Explainable Artificial Intelligence (XAI) is employed to explain the inconsistencies observed. The results demonstrate that the “symmetry” MRP can induce inconsistent predictions, and XAI techniques can effectively elucidate such inconsistencies. Moreover, we find that the ordering of small-sized and imbalanced datasets can contribute to inconsistencies when using the KMeans, Random Forests or Convolutional Neural Network algorithm for software defect prediction systems. To further advance this research, future studies can extend the proposed approach by incorporating additional MRPs in domains that utilize machine learning algorithms to identify and explain inconsistencies. Another promising research avenue involves investigating the relationship between data imbalance, dataset size, and MRPs to enhance the identification of inconsistencies and derive more robust MRs.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 2 - Techniques for model explanation: Various methods to enhance AI model transparency and interpretability
+AU  - Akbas, Mustafa Ilhan
+A2  - Ertuğrul, Ömer Faruk
+A2  - Akinci, Tahir Çetin
+A2  - Yilmaz, Musa
+BT  - Understanding Models Developed with AI
+PB  - Morgan Kaufmann
+SP  - 25
+EP  - 58
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 978-0-443-44163-9
+DO  - https://doi.org/10.1016/B978-0-443-44163-9.00003-0
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443441639000030
+KW  - Artificial intelligence
+KW  - Explainability
+KW  - Interpretability
+KW  - Machine learning
+KW  - Model transparency
+AB  - Artificial intelligence (AI) systems play a critical role in society, yet their inner workings often remain opaque, raising concerns about safety, accountability, and trust. This opacity has made interpretability and transparency essential topics in the scientific and engineering domains. Researchers use terms such as transparency, explainability, and interpretability to describe efforts to open this “black box,” and a wide range of methods have been proposed. These include models that are intrinsically interpretable as well as post-hoc explanation strategies for more complex architectures. Together, these approaches span computational, statistical, and human-centered perspectives, but remain fragmented without a unified synthesis. The problem addressed in this chapter is the absence of a clear, structured framework that organizes explanation techniques and connects them to real-world applications. Here, we show that a taxonomy distinguishing intrinsic versus post-hoc, global versus local, and model-agnostic versus model-specific methods provides a foundation for systematically understanding explainability. Within this framework, we review intrinsically interpretable models such as linear regressions, decision trees, and case-based learners and contrast them with post-hoc approaches including surrogate modeling, perturbation analysis, gradient methods, concept activation, and example-driven techniques. We emphasize how human-centered interpretability complements algorithmic methods by addressing fidelity, robustness, and user trust through visualization, interactive interfaces, and evaluation metrics. This synthesis highlights the interplay between technical solutions and human understanding in the advancement of the field. By surveying methodological advances alongside practical software libraries and case studies in healthcare, finance, natural language processing, computer vision, and autonomous systems, the chapter aims to bridge research progress with application-driven impact. Finally, we identify open challenges and future directions, including scalability to large-scale models, ethical and regulatory considerations, and the integration of causal reasoning and counterfactual analysis. These challenges underscore that interpretability is both a technical concern and a social imperative. Thus, the chapter provides a structured roadmap for researchers and practitioners who want to develop AI systems that are more transparent, interpretable, and trustworthy.
+ER  - 
+
+TY  - JOUR
+T1  - General Outage Probability Model for UAV-to-UAV links in Multi-UAV Networks
+AU  - Lau, Wei Jian
+AU  - Lim, Joanne Mun-Yee
+AU  - Chong, Chun Yong
+AU  - Ho, Nee Shen
+AU  - Ooi, Thomas Wei Min
+JO  - Computer Networks
+VL  - 229
+SP  - 109752
+PY  - 2023
+DA  - 2023/06/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2023.109752
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128623001974
+KW  - Unmanned Aerial Vehicle
+KW  - Interference Modeling
+KW  - Outage Probability
+KW  - UAV-to-UAV Communications
+AB  - Unmanned Aerial Vehicles (UAVs) swarms have become increasingly ubiquitous in the civilian domains due to their maneuverability and scalability in collaborative flying missions. However, there is a lack of characterization of wireless communication performance in multi-UAV system without being constrained by the node spatial distributions. In this paper, the performance of a UAV swarm network is analyzed by characterizing the effects of the UAV-to-UAV (U2U) interference in terms of the Signal-to-Interference-plus-Noise Ratio (SINR). To this end, a closed-form analytical model for the Cumulative Distribution Function (CDF) of the SINR is derived by considering both deterministic and stochastic channel processes, as well as deterministic UAV mobilities. The derived model can be used to analyze U2U interference in a UAV swarm network for any arbitrary node locations. Using this model, the effects of the network parameters on various network Key Performance Indicators (KPIs) such as the outage probabilities and channel capacity rate are studied. The model is extended to incorporate hybrid LoS channels, and the general model is used to evaluate the temporal evolutions of network outage probability given the UAV trajectories. With this, the main advantage of the model in analyzing the baseline outage probabilities of multi-UAV deployments is showcased.
+ER  - 
+
+TY  - JOUR
+T1  - Alternatives for testing of context-aware software systems in non-academic settings: results from a Rapid Review
+AU  - Matalonga, Santiago
+AU  - Amalfitano, Domenico
+AU  - Doreste, Andrea
+AU  - Fasolino, Anna Rita
+AU  - Travassos, Guilherme Horta
+JO  - Information and Software Technology
+VL  - 149
+SP  - 106937
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2022.106937
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584922000878
+KW  - Context-aware software systems
+KW  - Software testing
+KW  - Rapid review
+KW  - Contemporary software systems
+AB  - Context
+Context-awareness challenges the engineering of contemporary software systems and jeopardizes their testing. The variation of context represents a relevant behavior that deepens the limitations of available software testing practices and technologies. However, such software systems are mainstream. Therefore, researchers in non-academic settings also face challenges when developing and testing contemporary software systems.
+Objective
+To understand how researchers deal with the variation of context when testing context-aware software systems developed in non-academic settings.
+Method
+To undertake a secondary study (Rapid Review) to uncover the necessary evidence from primary sources describing the testing of context-aware software systems outside academia.
+Results
+The current testing initiatives in non-academic settings aim to generate or improve test suites that can deal with the context variation and the sheer volume of test input possibilities. They mostly rely on modeling the systems' dynamic behavior and increasing computing resources to generate test inputs to achieve this. We found no evidence of test results aiming at managing context variation through the testing lifecycle process.
+Conclusions
+So far, the identified testing initiatives and strategies are not ready for mainstream adoption. They are all domain-specific, and while the ideas and approaches can be reproduced in distinct settings, the technologies are to be re-engineered and tailored to the context-awareness of contemporary software systems in different problem domains. Further and joint investigations in academia and experiences in non-academic settings can evolve the body of knowledge regarding the testing of contemporary software systems in the field.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic Testing of Multimodal Human Trajectory Prediction
+AU  - Spieker, Helge
+AU  - Lazaar, Nadjib
+AU  - Gotlieb, Arnaud
+AU  - Belmecheri, Nassim
+JO  - Information and Software Technology
+VL  - 188
+SP  - 107890
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107890
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925002290
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Human Trajectory Prediction
+KW  - Machine learning
+KW  - Stochastic systems
+AB  - Context:
+Predicting human trajectories is crucial for the safety and reliability of autonomous systems, such as automated vehicles and mobile robots. However, rigorously testing the underlying multimodal Human Trajectory Prediction (HTP) models, which typically use multiple input sources (e.g., trajectory history and environment maps) and produce stochastic outputs (multiple possible future paths), presents significant challenges. The primary difficulty lies in the absence of a definitive test oracle, as numerous future trajectories might be plausible for any given scenario.
+Objectives:
+This research presents the application of Metamorphic Testing (MT) as a systematic methodology for testing multimodal HTP systems. We address the oracle problem through metamorphic relations (MRs) adapted for the complexities and stochastic nature of HTP.
+Methods:
+We present five MRs, targeting transformations of both historical trajectory data and semantic segmentation maps used as an environmental context. These MRs encompass: (1) label-preserving geometric transformations (mirroring, rotation, rescaling) applied to both trajectory and map inputs, where outputs are expected to transform correspondingly. (2) Map-altering transformations (changing semantic class labels, introducing obstacles) with predictable changes in trajectory distributions. We propose probabilistic violation criteria based on distance metrics between probability distributions, such as the Wasserstein or Hellinger distance.
+Results:
+The empirical evaluation on a popular HTP model called Y-net demonstrated the feasibility and effectiveness of TrajTest on this dataset. For label-preserving MRs, the oracle-less Wasserstein violation criterion identified violations with statistically significant agreement relative to ground-truth-dependent metrics, confirming its utility. Map-altering MRs successfully triggered expected changes, such as statistically significant decreases in path probabilities over areas made less walkable or obstacle avoidance.
+Conclusion:
+This study introduces TrajTest, a MT framework for the oracle-less testing of multimodal, stochastic HTP systems. It allows for assessment of model robustness against input transformations and contextual changes without reliance on ground-truth trajectories.
+ER  - 

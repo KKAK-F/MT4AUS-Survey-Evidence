@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api//U0+QtBzFXnSe0vIA2Q56K4YSiM</id>
+  <title>arXiv Query: search_query=(all:metamorphic) AND (all:"embodied agent" OR all:"embodied AI" OR all:"embodied intelligence" OR all:"robotic manipulation") AND submittedDate:"201601010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-28T05:48:04Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:metamorphic+AND+((all:%22embodied+agent%22+OR+(all:%22embodied+AI%22+OR+(all:%22embodied+intelligence%22+OR+all:%22robotic+manipulation%22)))+AND+submittedDate:%22201601010000+TO+202610312359%22)&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.07533v1</id>
+    <title>MetaSpace: Metamorphic Testing for Spatial Cognition in Embodied Agents</title>
+    <updated>2026-07-26T14:07:20Z</updated>
+    <link href="https://arxiv.org/abs/2608.07533v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.07533v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An embodied agent is an intelligent entity that interacts with its environment through a physical body. Currently, the evaluation of embodied agents primarily relies on two paradigms: (1) manually annotated Visual Question Answering (VQA) pairs and (2) high-level task completion metrics, such as success in navigation or manipulation. The former is labor-intensive and subject to variability in annotation quality. The latter may obscure critical vulnerabilities, allowing agents to complete tasks through suboptimal means or safety violations, thereby concealing safety risks and inefficiencies. Given that spatial cognition is the cornerstone for executing embodied tasks, there is a pressing need to assess whether embodied agents possess robust spatial cognition during task execution.
+  Inspired by metamorphic testing principles in software engineering, we propose MetaSpace, a novel framework designed to evaluate the spatial cognition of agents. By leveraging spatiotemporal multimodal states derived from real execution trajectories, MetaSpace automatically generates test cases based on predefined metamorphic relations (MRs) grounded in logical rules and physical laws. Crucially, we encode these MRs as executable rules in a logic programming language (Prolog). Violations of these relations indicate failures in spatial cognition. Our empirical evaluation across three embodied scenarios demonstrates that MetaSpace successfully detects 90,422 spatial cognition errors in state-of-the-art (SOTA) MLLM-driven agents. We introduce the Spatial Cognition (SC) score to quantify performance. Results indicate that all SOTA agents achieve average scores between 0.44 and 0.52, significantly lower than the human benchmark of 0.96.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-26T14:07:20Z</published>
+    <arxiv:comment>30 pages, 17 figures. Published in Proceedings of the ACM on Programming Languages (OOPSLA1)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Proceedings of the ACM on Programming Languages, 10, OOPSLA1 (April 2026), 343-372</arxiv:journal_ref>
+    <author>
+      <name>Gengyang Xu</name>
+    </author>
+    <author>
+      <name>Dongwei Xiao</name>
+    </author>
+    <author>
+      <name>Yiteng Peng</name>
+    </author>
+    <author>
+      <name>Shuai Wang</name>
+    </author>
+    <arxiv:doi>10.1145/3798212</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3798212" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.20083v1</id>
+    <title>Detecting Non-Optimal Decisions of Embodied Agents via Diversity-Guided Metamorphic Testing</title>
+    <updated>2025-12-23T06:27:18Z</updated>
+    <link href="https://arxiv.org/abs/2512.20083v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.20083v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As embodied agents advance toward real-world deployment, ensuring optimal decisions becomes critical for resource-constrained applications. Current evaluation methods focus primarily on functional correctness, overlooking the non-functional optimality of generated plans. This gap can lead to significant performance degradation and resource waste. We identify and formalize the problem of Non-optimal Decisions (NoDs), where agents complete tasks successfully but inefficiently. We present NoD-DGMT, a systematic framework for detecting NoDs in embodied agent task planning via diversity-guided metamorphic testing. Our key insight is that optimal planners should exhibit invariant behavioral properties under specific transformations. We design four novel metamorphic relations capturing fundamental optimality properties: position detour suboptimality, action optimality completeness, condition refinement monotonicity, and scene perturbation invariance. To maximize detection efficiency, we introduce a diversity-guided selection strategy that actively selects test cases exploring different violation categories, avoiding redundant evaluations while ensuring comprehensive diversity coverage. Extensive experiments on the AI2-THOR simulator with four state-of-the-art planning models demonstrate that NoD-DGMT achieves violation detection rates of 31.9% on average, with our diversity-guided filter improving rates by 4.3% and diversity scores by 3.3 on average. NoD-DGMT significantly outperforms six baseline methods, with 16.8% relative improvement over the best baseline, and demonstrates consistent superiority across different model architectures and task complexities.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-23T06:27:18Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Wenzhao Wu</name>
+    </author>
+    <author>
+      <name>Yahui Tang</name>
+    </author>
+    <author>
+      <name>Mingfei Cheng</name>
+    </author>
+    <author>
+      <name>Wenbing Tang</name>
+    </author>
+    <author>
+      <name>Yuan Zhou</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+  </entry>
+</feed>

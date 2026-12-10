@@ -1,0 +1,647 @@
+TY  - JOUR
+T1  - Semantic-aware testing for object detection systems
+AU  - Liu, Xiaoxia
+AU  - Wang, Jingyi
+AU  - Lin, Hsiao-Ying
+AU  - Fang, Chengfang
+AU  - Shi, Jie
+AU  - Zhang, Xiaodong
+AU  - Wang, Wenhai
+JO  - Information and Software Technology
+VL  - 189
+SP  - 107888
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107888
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925002277
+KW  - Deep learning
+KW  - Software testing
+KW  - Robustness testing
+AB  - Context:
+Deep Learning-based object detection (OD) module is rapidly being the common basis for many popular autonomous systems such as self-driving cars and drones. Comprehensive robust testing is essential before deploying an OD module in safety-critical applications.
+Objective:
+We aim to address the following limitations of existing OD testing works: (1) they focus primarily on 2D OD with single-camera inputs rather than 3D OD with multi-camera fusion; (2) they rely on limited environmental changes or GAN transformations that inadequately cover diverse and complex real-world input; and (3) existing testing metrics remain unevaluated in the OD setting.
+Methods:
+We propose and develop a systematic semantic-aware testing framework named SeaT-OD capable of testing practical 3D OD systems based on fused image input by tackling several key technical challenges. Our approach introduces: (1) novel semantic-aware metrics defined over deep feature spaces applicable across diverse OD models; (2) a test generation algorithm using deep semantic transformation to enhance input semantic coverage; and (3) metric-guided test case selection for efficient model robustness improvement through targeted retraining.
+Result:
+We evaluated SeaT-OD on state-of-the-art commonly adopted 2D and 3D OD models based on fused image input in popular datasets from autonomous driving. Extensive experimental results show that existing OD testing works are insufficient, and SeaT-OD is effective in measuring the adequacy of testing practical 3D OD systems, generating high-quality test cases, and selecting test cases meaningful for improving the system robustness.
+Conclusion:
+Based on the results, we emphasize the importance of testing OD systems. Additionally, we present several observations that can direct future research and developments.
+ER  - 
+
+TY  - JOUR
+T1  - Exploring the usefulness of unlabelled test cases in software fault localization
+AU  - Zhang, Xiao-Yi
+AU  - Zheng, Zheng
+AU  - Cai, Kai-Yuan
+JO  - Journal of Systems and Software
+VL  - 136
+SP  - 278
+EP  - 290
+PY  - 2018
+DA  - 2018/02/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.07.027
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217301589
+KW  - Software testing
+KW  - Software fault localization
+KW  - Oracle problem
+KW  - Test classification
+KW  - Unlabelled test cases
+AB  - In automatic software fault localization techniques, both the coverage and the testing outcomes of the provided test suite are considered to be essential information. The problem occurs when test oracles do not exist. Specifically, the test suite will contain a large number of unlabelled test cases, i.e., test cases whose output is not identified as being either correct (passing) or incorrect (failing). Such unlabelled test cases cannot be directly used, thereby leading to a degradation of localization effectiveness. In this paper, we propose an approach based on test classification to enable the use of unlabelled test cases in localizing faults. In our approach, unlabelled test cases are classified based on their execution information and are then assigned corresponding estimated labels to allow them to be utilized in fault localization. Experimental results show that with the utilization of these newly labelled test cases, the effectiveness of fault localization can indeed be improved.
+ER  - 
+
+TY  - JOUR
+T1  - Alternatives for testing of context-aware software systems in non-academic settings: results from a Rapid Review
+AU  - Matalonga, Santiago
+AU  - Amalfitano, Domenico
+AU  - Doreste, Andrea
+AU  - Fasolino, Anna Rita
+AU  - Travassos, Guilherme Horta
+JO  - Information and Software Technology
+VL  - 149
+SP  - 106937
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2022.106937
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584922000878
+KW  - Context-aware software systems
+KW  - Software testing
+KW  - Rapid review
+KW  - Contemporary software systems
+AB  - Context
+Context-awareness challenges the engineering of contemporary software systems and jeopardizes their testing. The variation of context represents a relevant behavior that deepens the limitations of available software testing practices and technologies. However, such software systems are mainstream. Therefore, researchers in non-academic settings also face challenges when developing and testing contemporary software systems.
+Objective
+To understand how researchers deal with the variation of context when testing context-aware software systems developed in non-academic settings.
+Method
+To undertake a secondary study (Rapid Review) to uncover the necessary evidence from primary sources describing the testing of context-aware software systems outside academia.
+Results
+The current testing initiatives in non-academic settings aim to generate or improve test suites that can deal with the context variation and the sheer volume of test input possibilities. They mostly rely on modeling the systems' dynamic behavior and increasing computing resources to generate test inputs to achieve this. We found no evidence of test results aiming at managing context variation through the testing lifecycle process.
+Conclusions
+So far, the identified testing initiatives and strategies are not ready for mainstream adoption. They are all domain-specific, and while the ideas and approaches can be reproduced in distinct settings, the technologies are to be re-engineered and tailored to the context-awareness of contemporary software systems in different problem domains. Further and joint investigations in academia and experiences in non-academic settings can evolve the body of knowledge regarding the testing of contemporary software systems in the field.
+ER  - 
+
+TY  - JOUR
+T1  - Causal reasoning in Software Quality Assurance: A systematic review
+AU  - Giamattei, Luca
+AU  - Guerriero, Antonio
+AU  - Pietrantuono, Roberto
+AU  - Russo, Stefano
+JO  - Information and Software Technology
+VL  - 178
+SP  - 107599
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2024.107599
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584924002040
+KW  - Causal reasoning
+KW  - Causal discovery
+KW  - Causal inference
+KW  - Software quality
+AB  - Context:
+Software Quality Assurance (SQA) is a fundamental part of software engineering to ensure stakeholders that software products work as expected after release in operation. Machine Learning (ML) has proven to be able to boost SQA activities and contribute to the development of quality software systems. In this context, Causal Reasoning is gaining increasing interest as a methodology to go beyond a purely data-driven approach by exploiting the use of causality for more effective SQA strategies.
+Objective:
+Provide a broad and detailed overview of the use of causal reasoning for SQA activities, in order to support researchers to access this research field, identifying room for application, main challenges and research opportunities.
+Methods:
+A systematic review of the scientific literature on causal reasoning for SQA. The study has found, classified, and analyzed 86 articles, according to established guidelines for software engineering secondary studies.
+Results:
+Results highlight the primary areas within SQA where causal reasoning has been applied, the predominant methodologies used, and the level of maturity of the proposed solutions. Fault localization is the activity where causal reasoning is more exploited, especially in the web services/microservices domain, but other tasks like testing are rapidly gaining popularity. Both causal inference and causal discovery are exploited, with the Pearl’s graphical formulation of causality being preferred, likely due to its intuitiveness. Tools to favor their application are appearing at a fast pace — most of them after 2021.
+Conclusions:
+The findings show that causal reasoning is a valuable means for SQA tasks with respect to multiple quality attributes, especially during V&V, evolution and maintenance to ensure reliability, while it is not yet fully exploited for phases like requirements engineering and design. We give a picture of the current landscape, pointing out exciting possibilities for future research.
+ER  - 
+
+TY  - JOUR
+T1  - Security, privacy, and robustness for trustworthy AI systems: A review
+AU  - Saeed, Mozamel M.
+AU  - Alsharidah, Mohammed
+JO  - Computers and Electrical Engineering
+VL  - 119
+SP  - 109643
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2024.109643
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790624005706
+KW  - AI Systems
+KW  - Privacy
+KW  - Robustness
+KW  - Security
+KW  - Trustworthy
+AB  - This review article provides a comprehensive exploration of the key pillars of trustworthy AI: security privacy and robustness. The article delved into security measures both traditional and cutting edge identifying emerging threats and challenges in ever ever-evolving landscape of artificial intelligence (AI) the discussion extends to advanced encryption techniques and imperative privacy preservation, emphasizing the ethical consideration inherent in safeguarding user data. The robustness and adversarial attack on AI, present techniques for the robustness model and ensure model interpretability and explainability through AI. The exploration of federated learning (FL) elucidates its conceptual foundations and intricate interplay between security, privacy, and collaborative model training. Differential privacy (DP) outlines insights into its application, and challenges. The ethical consideration section scrutinized bias and fairness in AI. The article concludes with an examination of emerging technologies in AI security and privacy anticipating challenges. This review article serves as a comprehensive guide to navigating the complex terrain of trustworthy AI.
+ER  - 
+
+TY  - JOUR
+T1  - A Survey on an Emerging Safety Challenge for Autonomous Vehicles: Safety of the Intended Functionality
+AU  - Wang, Hong
+AU  - Shao, Wenbo
+AU  - Sun, Chen
+AU  - Yang, Kai
+AU  - Cao, Dongpu
+AU  - Li, Jun
+JO  - Engineering
+VL  - 33
+SP  - 17
+EP  - 34
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 2095-8099
+DO  - https://doi.org/10.1016/j.eng.2023.10.011
+UR  - https://www.sciencedirect.com/science/article/pii/S2095809924000274
+KW  - Safety of the intended functionality
+KW  - Autonomous vehicles
+KW  - Artificial intelligence
+KW  - Uncertainty
+KW  - Verification
+KW  - Validation
+AB  - As the complexity of autonomous vehicles (AVs) continues to increase and artificial intelligence algorithms are becoming increasingly ubiquitous, a novel safety concern known as the safety of the intended functionality (SOTIF) has emerged, presenting significant challenges to the widespread deployment of AVs. SOTIF focuses on issues arising from the functional insufficiencies of the AVs’ intended functionality or its implementation, apart from conventional safety considerations. From the systems engineering standpoint, this study offers a comprehensive exploration of the SOTIF landscape by reviewing academic research, practical activities, challenges, and perspectives across the development, verification, validation, and operation phases. Academic research encompasses system-level SOTIF studies and algorithm-related SOTIF issues and solutions. Moreover, it encapsulates practical SOTIF activities undertaken by corporations, government entities, and academic institutions spanning international and Chinese contexts, focusing on the overarching methodologies and practices in different phases. Finally, the paper presents future challenges and outlook pertaining to the development, verification, validation, and operation phases, motivating stakeholders to address the remaining obstacles and challenges.
+ER  - 
+
+TY  - JOUR
+T1  - If It Cannot Be Seen, Can It Be Quantified? Explicit and Implicit Risks in AV–HV Mixed Traffic
+AU  - Xia, Yulan
+AU  - Zhang, Yan
+AU  - Xie, Jiming
+JO  - Reliability Engineering & System Safety
+VL  - 266
+SP  - 111717
+PY  - 2026
+DA  - 2026/02/01/
+SN  - 0951-8320
+DO  - https://doi.org/10.1016/j.ress.2025.111717
+UR  - https://www.sciencedirect.com/science/article/pii/S0951832025009172
+KW  - Risk assessment
+KW  - Mixed environments
+KW  - Driving behavior
+KW  - Interweaving area
+KW  - Lane change
+AB  - Mixed traffic of autonomous vehicles (AVs) and human-driven vehicles (HVs) poses complex safety challenges due to heterogeneous driving patterns. However, current risk assessment approaches predominantly address explicit risks, with limited attention to implicit risks hidden in driving dynamics. This study introduces a dual-perspective risk evaluation framework that jointly considers explicit and implicit risk in AV–HV interactions. Explicit risk represents the directly measurable collision threat from instantaneous motion states. It’s quantified by the reciprocal of extended time-to-collision (ETTC), integrating relative speed, distance, and motion vectors, then categorized into multi-level risk sets in the speed–distance domain. Implicit risk is reflected by underlying individual behavioral complexity and group driving heterogeneity that may precede risk conditions. It’s assessed via sample entropy to capture maneuver complexity, and group-based trajectory modeling (GBTM) to identify hidden heterogeneity in traffic flow. Applied to interweaving areas of highways and urban expressways, the framework reveals explicit and implicit risks during lane changes and car-following, and classifies three representative AV–HV trajectory clusters. The framework offers a dynamic, interpretable, and multi-scale depiction of mixed traffic risk, enabling proactive reliability enhancement and safety assurance for intelligent transportation systems.
+ER  - 
+
+TY  - JOUR
+T1  - Big Data Testing Techniques: Taxonomy, Challenges and Future Trends
+AU  - Arshad, Iram
+AU  - Alsamhi, Saeed Hamood
+AU  - Afzal, Wasif
+JO  - Computers, Materials and Continua
+VL  - 74
+IS  - 2
+SP  - 2739
+EP  - 2770
+PY  - 2022
+DA  - 2022/10/28/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2023.030266
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221822004040
+KW  - Big data
+KW  - testing techniques
+KW  - testing process
+AB  - Big Data is reforming many industrial domains by providing decision support through analyzing large data volumes. Big Data testing aims to ensure that Big Data systems run smoothly and error-free while maintaining the performance and quality of data. However, because of the diversity and complexity of data, testing Big Data is challenging. Though numerous research efforts deal with Big Data testing, a comprehensive review to address testing techniques and challenges of Big Data is not available as yet. Therefore, we have systematically reviewed the Big Data testing techniques’ evidence occurring in the period 2010–2021. This paper discusses testing data processing by highlighting the techniques used in every processing phase. Furthermore, we discuss the challenges and future directions. Our findings show that diverse functional, non-functional and combined (functional and non-functional) testing techniques have been used to solve specific problems related to Big Data. At the same time, most of the testing challenges have been faced during the MapReduce validation phase. In addition, the combinatorial testing technique is one of the most applied techniques in combination with other techniques (i.e., random testing, mutation testing, input space partitioning and equivalence testing) to find various functional faults through Big Data testing.
+ER  - 
+
+TY  - JOUR
+T1  - General Outage Probability Model for UAV-to-UAV links in Multi-UAV Networks
+AU  - Lau, Wei Jian
+AU  - Lim, Joanne Mun-Yee
+AU  - Chong, Chun Yong
+AU  - Ho, Nee Shen
+AU  - Ooi, Thomas Wei Min
+JO  - Computer Networks
+VL  - 229
+SP  - 109752
+PY  - 2023
+DA  - 2023/06/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2023.109752
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128623001974
+KW  - Unmanned Aerial Vehicle
+KW  - Interference Modeling
+KW  - Outage Probability
+KW  - UAV-to-UAV Communications
+AB  - Unmanned Aerial Vehicles (UAVs) swarms have become increasingly ubiquitous in the civilian domains due to their maneuverability and scalability in collaborative flying missions. However, there is a lack of characterization of wireless communication performance in multi-UAV system without being constrained by the node spatial distributions. In this paper, the performance of a UAV swarm network is analyzed by characterizing the effects of the UAV-to-UAV (U2U) interference in terms of the Signal-to-Interference-plus-Noise Ratio (SINR). To this end, a closed-form analytical model for the Cumulative Distribution Function (CDF) of the SINR is derived by considering both deterministic and stochastic channel processes, as well as deterministic UAV mobilities. The derived model can be used to analyze U2U interference in a UAV swarm network for any arbitrary node locations. Using this model, the effects of the network parameters on various network Key Performance Indicators (KPIs) such as the outage probabilities and channel capacity rate are studied. The model is extended to incorporate hybrid LoS channels, and the general model is used to evaluate the temporal evolutions of network outage probability given the UAV trajectories. With this, the main advantage of the model in analyzing the baseline outage probabilities of multi-UAV deployments is showcased.
+ER  - 
+
+TY  - JOUR
+T1  - Unveiling the microservices testing methods, challenges, solutions, and solutions gaps: A systematic mapping study
+AU  - Hui, Mingxuan
+AU  - Wang, Lu
+AU  - Li, Hao
+AU  - Yang, Ren
+AU  - Song, Yuxin
+AU  - Zhuang, Huiying
+AU  - Cui, Di
+AU  - Li, Qingshan
+JO  - Journal of Systems and Software
+VL  - 220
+SP  - 112232
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112232
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224002760
+KW  - Microservices testing
+KW  - Challenges
+KW  - Solutions
+KW  - Gaps in current solutions
+KW  - Systematic mapping study
+AB  - Microservices architecture (MSA) is widely used by enterprises and related practitioners. Due to the importance of MSA in the industry, failure to identify its potential faults and errors will cause serious consequences. Consequently, it is imperative to conduct testing on the MSA to guarantee its quality and reliability. As a key task in the software development lifecycle, microservices testing can effectively identify defects and errors caused by incorrect or unexpected behavior of microservices software, ensuring the quality of microservices software. Currently, related reviews lack a comprehensive summary of the challenges and solutions faced by microservices testing. To fill this gap, this study provides a comprehensive review of the microservices testing. It analyzes 93 primary studies from 19595 pieces of research, eventually identifying nine categories of microservices testing methods, four types of challenges, and 5 specific solutions to challenges. The conclusion shows that the current part of microservices testing methods is significantly different from other architectural testing methods, lacking exploration of testing methods under different communication mechanisms. Furthermore, this paper discusses the above conclusions, providing directions to further narrow the gap in solutions to challenges and future development directions for microservices testing.
+ER  - 
+
+TY  - JOUR
+T1  - Application of metamorphic testing on UAV path planning software
+AU  - Wu, Lvyuan
+AU  - Xi, Zhiyu
+AU  - Zheng, Zheng
+AU  - Li, Xiaoli
+JO  - Journal of Systems and Software
+VL  - 204
+SP  - 111769
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111769
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223001644
+KW  - Software test
+KW  - Path planning
+KW  - Oracle problem
+KW  - Metamorphic testing
+AB  - Both the performance and reliability evaluation processes of the unmanned aerial vehicle path planning software rely on the determination of the correctness of the execution results of unmanned aerial vehicle path planning software. However, this task is hindered due to the testing oracle problem. In this paper, a framework is designed to overcome the oracle problem and verify the correctness of path planning software based on the grid searching algorithms. In this framework, a metamorphic testing-based method is proposed, and three operations-based metamorphic relations are proposed and proved towards the target software. While analysis of the software is conducted, the version with manually injected faults as well as the officially released version are both dealt with. It is shown that in the experimental results the injected faults can be effectively revealed by using the methods proposed in this paper. Besides, through the evaluation of different types of metamorphic relations, we find that the composed metamorphic relations have stronger fault detection capability compared to the individual ones.
+ER  - 
+
+TY  - JOUR
+T1  - SpaceMutation : An LLM-assisted mutation testing framework for DNNs in distributed LEO satellites
+AU  - Zeng, Guogen
+AU  - Luo, Juan
+AU  - Qiao, Ying
+AU  - Teng, Shuyang
+AU  - Liu, Anping
+JO  - Expert Systems with Applications
+VL  - 323
+SP  - 132431
+PY  - 2026
+DA  - 2026/08/15/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2026.132431
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417426013448
+KW  - Mutation testing
+KW  - Deep neural networks
+KW  - LEO satellite system
+KW  - Prompt-tuning
+KW  - Energy-efficient testing
+AB  - Deep neural networks (DNNs) are increasingly deployed on Low Earth Orbit (LEO) satellites for Earth observation and autonomous decision-making; however, their robustness is undermined by environmental perturbations, hardware instability, and limited onboard resources. Moreover, existing mutation testing methods cannot adequately capture satellite-specific fault modes, and traditional oracle generation is infeasible in orbit, thereby leaving robustness validation incomplete. To address these challenges, this work aims to provide a scalable and energy-efficient mutation testing framework that ensures reliable evaluation of DNN robustness in distributed satellite system. In particular, we propose SpaceMutation, which introduces satellite-oriented mutation operators, a Pareto-augmented GRASP strategy for generating strongly subsuming higher-order mutants (SSHOMs), LLM-based prompt-guided oracle generation, and an energy-aware execution model for sustainable testing. Through extensive experiments on six DNN architectures and multiple datasets, we show that SpaceMutation enhances structural coverage across diverse metrics, reliably validates SSHOMs effectiveness, enables accurate energy assessment, reduces power consumption, and scales across both satellite-specific and standard benchmarks. SpaceMutation offers a practical, scalable, and energy-efficient solution for reliable DNN validation in resource-constrained LEO satellite systems.
+ER  - 
+
+TY  - JOUR
+T1  - Spectrum-based fault localization in software product lines
+AU  - Arrieta, Aitor
+AU  - Segura, Sergio
+AU  - Markiegi, Urtzi
+AU  - Sagardui, Goiuria
+AU  - Etxeberria, Leire
+JO  - Information and Software Technology
+VL  - 100
+SP  - 18
+EP  - 31
+PY  - 2018
+DA  - 2018/08/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.03.008
+UR  - https://www.sciencedirect.com/science/article/pii/S095058491730188X
+KW  - Software product lines
+KW  - Spectrum-based fault localization
+KW  - Feature models
+KW  - Debugging
+AB  - Context
+Software Product Line (SPL) testing is challenging mainly due to the potentially huge number of products under test. Most of the research on this field focuses on making testing affordable by selecting a representative subset of products to be tested. However, once the tests are executed and some failures revealed, debugging is a cumbersome and time consuming task due to difficulty to localize and isolate the faulty features in the SPL.
+Objective
+This paper presents a debugging approach for the localization of bugs in SPLs.
+Method
+The proposed approach works in two steps. First, the features of the SPL are ranked according to their suspiciousness (i.e., likelihood of being faulty) using spectrum-based localization techniques. Then, a novel fault isolation approach is used to generate valid products of minimum size containing the most suspicious features, helping to isolate the cause of failures.
+Results
+For the evaluation of our approach, we compared ten suspiciousness techniques on nine SPLs of different sizes. The results reveal that three of the techniques (Tarantula, Kulcynski2 and Ample2) stand out over the rest, showing a stable performance with different types of faults and product suite sizes. By using these metrics, faults were localized by examining between 0.1% and 14.4% of the feature sets.
+Conclusion
+Our results show that the proposed approach is effective at locating bugs in SPLs, serving as a helpful complement for the numerous approaches for testing SPLs.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of autonomous driving frameworks and simulators
+AU  - Zhao, Hui
+AU  - Meng, Min
+AU  - Li, Xiuxian
+AU  - Xu, Jia
+AU  - Li, Li
+AU  - Galland, Stephane
+JO  - Advanced Engineering Informatics
+VL  - 62
+SP  - 102850
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2024.102850
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034624004981
+KW  - AD framework
+KW  - AD simulator
+KW  - Software modules
+KW  - End-to-end driving
+KW  - Safety and performance
+AB  - Since autonomous driving (AD) is one of the most critical problems in the automobile industry, it has garnered the interest of many academics in recent years. An AD framework or a simulator is used to simulate autonomous vehicles (AVs), it can test modules that an AV needs. There are a large number of researchers studying specific AD simulation tasks, but few studies of systematic AD frameworks and simulators exist. This study distinguishes the functions of AD frameworks and simulators, and it makes a deep study of them, helping promote AV development for researchers, enterprises, and developers. This paper reviews open-source and commercial AD frameworks and simulators, introducing and comparing their features, functionalities, and so on. Additionally, we analyze current research on open-source AD frameworks and simulators according to different applied algorithms and hardware studies and discuss efforts to improve their simulation performance. In the last part, this paper proposes promising research fronts for AD frameworks and simulators for the near future from the viewpoints of hardware deficiencies, AD algorithms, scenario generation, vehicle-to-everything, safety and performance, and co-simulation.
+ER  - 
+
+TY  - JOUR
+T1  - Artificial intelligence for industry 4.0: Systematic review of applications, challenges, and opportunities
+AU  - Jan, Zohaib
+AU  - Ahamed, Farhad
+AU  - Mayer, Wolfgang
+AU  - Patel, Niki
+AU  - Grossmann, Georg
+AU  - Stumptner, Markus
+AU  - Kuusk, Ana
+JO  - Expert Systems with Applications
+VL  - 216
+SP  - 119456
+PY  - 2023
+DA  - 2023/04/15/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2022.119456
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417422024757
+KW  - Industry 4.0
+KW  - artificial intelligence
+KW  - Machine Learning
+AB  - Many industry sectors have been pursuing the adoption of Industry 4.0 (I4.0) ideas and technologies, which promise to realize lean and just-in-time production through digitization and the use of smart machines. This shift is driven by technological advances, including Artificial Intelligence (AI) and machine learning, sensor networks and Internet of Things technologies, cloud computing, additive manufacturing, and the availability of large amounts of data that can be exploited by these technologies. However, the adoption of AI technologies for I4.0 varies considerably among industry sectors. This article complements broader reviews of I4.0 by examining the specific applications of IAI in several industry sectors, highlighting the issues and concerns encountered in and across different industry sectors, and discussing potential solutions that have been introduced along with opportunities and challenges for adoption. In this article, we review the literature to identify common themes and concerns related to the adoption of AI technologies in the context of I4.0 in several industry sectors. AI solutions are discussed in the context of an AI adoption pipeline that spans data collection, processing, model construction, and interpretation of results. Our findings indicate that although different industries share common issues, the adopted solutions are often specific to a particular industry sector, which may be difficult to transfer to other sectors. Moreover, industry sectors may pursue different adoption strategies due to varying experience and maturity of AI practices. These findings may inform managers, practitioners, and decision-makers who are involved in the adaptation of Industry 4.0 transformation in their respective industry sectors.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic testing of Advanced Driver-Assistance System (ADAS) simulation platforms: Lane Keeping Assist System (LKAS) case studies
+AU  - Iqbal, Muhammad
+AU  - Han, Jia Cheng
+AU  - Zhou, Zhi Quan
+AU  - Towey, Dave
+AU  - Chen, Tsong Yueh
+JO  - Information and Software Technology
+VL  - 155
+SP  - 107104
+PY  - 2023
+DA  - 2023/03/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2022.107104
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584922002130
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Metamorphic exploration
+KW  - Advanced Driver-Assistance System (ADAS)
+KW  - Lane Keeping Assist System (LKAS)
+KW  - Simulation platform
+AB  - Context:
+Simulation-based testing is essential when developing Advanced Driver-Assistance Systems (ADASs) and autonomous driving (AD) systems, producing fast, high-quality test results, at relatively low cost. Simulation testing relies on the quality of the ADAS simulation platform: If the simulation platform is faulty, then the simulation results may be incorrect, and hence useless. However, because of the lack of suitable test oracles — mechanisms to determine the correctness of the software output or behavior — it can be too difficult (or expensive) to verify or validate ADAS/AD simulation platforms, a situation known as the oracle problem.
+Objective:
+To alleviate the oracle problem and better understand ADAS simulation software.
+Methods:
+We develop geometric-transformation-based metamorphic testing approaches, and report on empirical studies conducted on the verification and validation (V&V) of three popular simulation platforms for ADAS development: Simulink, CarMaker and 51Sim-One Cloud. Our examination focused on the platforms’ Lane Keeping Assist Systems (LKASs).
+Results:
+When tested with ordinary (traditional) test cases, no issues were identified on any simulation platform. However, after applying geometric-transformation-based metamorphic testing, issues were revealed, some of which were later confirmed by the MATLAB and IPG Automotive teams. To the best of our knowledge, this paper is the first to report on real bugs and issues in ADAS simulation platforms.
+Conclusion:
+Our research shows the simplicity, effectiveness and applicability of the proposed approach for ADAS simulation testing. This paper also provides successful examples of incorporating metamorphic testing into the testing of ADAS standards and protocols, and shows how practitioners can design effective metamorphic relations (MRs) inspired by using the symmetry metamorphic relation pattern.
+ER  - 
+
+TY  - JOUR
+T1  - Testing reinforcement learning systems: A comprehensive review
+AU  - Sunba, Amal
+AU  - Hassine, Jameleddine
+AU  - Ahmed, Moataz
+JO  - Journal of Systems and Software
+VL  - 231
+SP  - 112563
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2025.112563
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121225002328
+KW  - Software testing
+KW  - Testing reinforcement learning
+KW  - Review
+KW  - Verification
+KW  - Validation
+AB  - Reinforcement Learning (RL) enables autonomous decision-making in dynamic environments, making it suited for complex, high-stakes domains like healthcare and defense systems. However, RL’s high dimensionality and non-deterministic behavior pose testing challenges. This study presents the first literature review on testing RL systems, analyzing 49 studies published between 2013 and May 2025. The review categorizes testing RL techniques based on key workflow components: testing objectives, test generation, test oracles, and test adequacy. It identifies eleven primary gaps, including the lack of validation for testing RL frameworks in real-world applications and the need for specialized testing to verify RL-specific objectives, such as fairness and generalization. Additionally, the review highlights four key challenges: stochasticity leading to inconsistent fault detection, scalability and efficiency constraints in testing adequacy, fault identification complexity due to RL-specific failure definitions, and validation limitations due to reliance on simple tasks and underdeveloped test oracles. Our analysis shows that current research focuses on single-agent RL, robustness, and safety, yet these areas still contain gaps that require further exploration. The findings highlight that testing RL has become an active research area, peaking in 2023 and 2024, with 57% of the reviewed papers published these years. The identified challenges and gaps present opportunities for future research, guiding efforts toward more comprehensive and effective methodologies for testing RL.
+ER  - 
+
+TY  - JOUR
+T1  - Research communities in cyber security vulnerability assessments: A comprehensive literature review
+AU  - Heiding, Fredrik
+AU  - Katsikeas, Sotirios
+AU  - Lagerström, Robert
+JO  - Computer Science Review
+VL  - 48
+SP  - 100551
+PY  - 2023
+DA  - 2023/05/01/
+SN  - 1574-0137
+DO  - https://doi.org/10.1016/j.cosrev.2023.100551
+UR  - https://www.sciencedirect.com/science/article/pii/S1574013723000187
+KW  - Systematic literature review
+KW  - SLR
+KW  - Vulnerability assessment
+KW  - Ethical hacking
+KW  - Cybersecurity
+KW  - Scopus
+KW  - Penetration testing
+AB  - Ethical hacking and vulnerability assessments are gaining rapid momentum as academic fields of study. Still, it is sometimes unclear what research areas are included in the categories and how they fit into the traditional academic framework. Previous studies have reviewed literature in the field, but the attempts use manual analysis and thus fail to provide a comprehensive view of the domain. To better understand how the area is treated within academia, 537,629 related articles from the Scopus database were analyzed. A Python script was used for data mining as well as analysis of the data, and 23,459 articles were included in the final synthesis. The publication dates of the articles ranged from 1975 to 2022. They were authored by 53,495 authors and produced an aggregated total of 836,956 citations. Fifteen research communities were detected using the Louvain community detection algorithm: (smart grids, attack graphs, security testing, software vulnerabilities, Internet of Things (IoT), network vulnerability, vulnerability analysis, Android, cascading failures, authentication, Software-Defined Networking (SDN), spoofing attacks, malware, trust models, and red teaming). In addition, each community had several individual subcommunities, constituting a total of 126. From the trends of the analyzed studies, it is clear that research interest in ethical hacking and vulnerability assessment is increasing.
+ER  - 
+
+TY  - JOUR
+T1  - Testing embedded software: A survey of the literature
+AU  - Garousi, Vahid
+AU  - Felderer, Michael
+AU  - Karapıçak, Çağrı Murat
+AU  - Yılmaz, Uğur
+JO  - Information and Software Technology
+VL  - 104
+SP  - 14
+EP  - 45
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.06.016
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918301265
+KW  - Software testing
+KW  - Embedded systems
+KW  - Embedded software
+KW  - Systematic mapping
+KW  - Systematic literature mapping
+KW  - Systematic literature review
+AB  - Context
+Embedded systems have overwhelming penetration around the world. Innovations are increasingly triggered by software embedded in automotive, transportation, medical-equipment, communication, energy, and many other types of systems. To test embedded software in an effective and efficient manner, a large number of test techniques, approaches, tools and frameworks have been proposed by both practitioners and researchers in the last several decades.
+Objective
+However, reviewing and getting an overview of the entire state-of-the-art and the –practice in this area is challenging for a practitioner or a (new) researcher. Also unfortunately, as a result, we often see that many companies reinvent the wheel (by designing a test approach new to them, but existing in the domain) due to not having an adequate overview of what already exists in this area.
+Method
+To address the above need, we conducted and report in this paper a systematic literature review (SLR) in the form of a systematic literature mapping (SLM) in this area. After compiling an initial pool of 588 papers, a systematic voting about inclusion/exclusion of the papers was conducted among the authors, and our final pool included 312 technical papers.
+Results
+Among the various aspects that we aim at covering, our review covers the types of testing topics studied, types of testing activity, types of test artifacts generated (e.g., test inputs or test code), and the types of industries in which studies have focused on, e.g., automotive and home appliances. Furthermore, we assess the benefits of this review by asking several active test engineers in the Turkish embedded software industry to review its findings and provide feedbacks as to how this review has benefitted them.
+Conclusion
+The results of this review paper have already benefitted several of our industry partners in choosing the right test techniques / approaches for their embedded software testing challenges. We believe that it will also be useful for the large world-wide community of software engineers and testers in the embedded software industry, by serving as an “index” to the vast body of knowledge in this important area. Our results will also benefit researchers in observing the latest trends in this area and for identifying the topics which need further investigations.
+ER  - 
+
+TY  - JOUR
+T1  - Robustness of AI-based prognostic and systems health management
+AU  - Khan, Samir
+AU  - Tsutsumi, Seiji
+AU  - Yairi, Takehisa
+AU  - Nakasuka, Shinichi
+JO  - Annual Reviews in Control
+VL  - 51
+SP  - 130
+EP  - 152
+PY  - 2021
+DA  - 2021/01/01/
+SN  - 1367-5788
+DO  - https://doi.org/10.1016/j.arcontrol.2021.04.001
+UR  - https://www.sciencedirect.com/science/article/pii/S1367578821000195
+KW  - Prognostics and system health management
+KW  - Robust AI
+KW  - Machine learning
+KW  - PHM
+KW  - Fault diagnosis
+AB  - Prognostic and systems Health Management (PHM) is an integral part of a system. It is used for solving reliability problems that often manifest due to complexities in design, manufacturing, operating environment and system maintenance. For safety-critical applications, using a model-based development process for complex systems might not always be ideal but it is equally important to establish the robustness of the solution. The information revolution has allowed data-driven methods to diffuse within this field to construct the requisite process (or system models) to cope with the so-called big data phenomenon. This is supported by large datasets that help machine-learning models achieve impressive accuracy. AI technologies are now being integrated into many PHM related applications including aerospace, automotive, medical robots and even autonomous weapon systems. However, with such rapid growth in complexity and connectivity, a systems’ behaviour is influenced in unforeseen ways by cyberattacks, human errors, working with incorrect or incomplete models and even adversarial phenomena. Many of these models depend on the training data and how well the data represents the test data. These issues require fine-tuning and even retraining the models when there is even a small change in operating conditions or equipment. Yet, there is still ambiguity associated with their implementation, even if the learning algorithms classify accordingly. Uncertainties can lie in any part of the AI-based PHM model, including in the requirements, assumptions, or even in the data used for training and validation. These factors lead to sub-optimal solutions with an open interpretation as to why the requirements have not been met. This warrants the need for achieving a level of robustness in the implemented PHM, which is a challenging task in a machine learning solution. This article aims to present a framework for testing the robustness of AI-based PHM. It reviews some key milestones achieved in the AI research community to deal with three particular issues relevant for AI-based PHM in safety-critical applications: robustness to model errors, robustness to unknown phenomena and empirical evaluation of robustness during deployment. To deal with model errors, many techniques from probabilistic inference and robust optimisation are often used to provide some robustness guarantee metric. In the case of unknown phenomena, techniques include anomaly detection methods, using causal models, the construction of ensembles and reinforcement learning. It elicits from the authors’ work on fault diagnostics and robust optimisation via machine learning techniques to offer guidelines to the PHM research community. Finally, challenges and future directions are also examined; on how to better cope with any uncertainties as they appear during the operating life of an asset.
+ER  - 
+
+TY  - JOUR
+T1  - Contents
+JO  - Procedia Computer Science
+VL  - 283
+SP  - iii
+EP  - xxxiii
+PY  - 2026
+DA  - 2026/01/01/
+T2  - International Conference on Machine Learning and Data Engineering
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/S1877-0509(26)02286-6
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926022866
+ER  - 
+
+TY  - JOUR
+T1  - Robustness of spectrum-based fault localisation in environments with labelling perturbations
+AU  - Xu, Yanhong
+AU  - Yin, Beibei
+AU  - Zheng, Zheng
+AU  - Zhang, Xiaoyi
+AU  - Li, Chenglong
+AU  - Yang, Shunkun
+JO  - Journal of Systems and Software
+VL  - 147
+SP  - 172
+EP  - 214
+PY  - 2019
+DA  - 2019/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.09.091
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218302164
+KW  - Software fault localisation
+KW  - Robustness
+KW  - Risk evaluation formulas
+KW  - Labelling perturbations
+AB  - Most fault localisation techniques take as inputs a faulty program and a test suite, and produce as output a ranked list of suspicious code locations at which the program may be defective. If only a small portion of the executions are labelled erroneously, we expect a fault localisation technique to be robust to these errors. However, it is not known which fault localisation techniques with high accuracy are robust and which techniques are best at finding faults under the trade-off between accuracy and robustness. In this paper, a theoretical analysis of the impacts of labelling perturbations on spectrum-based fault localisation techniques (SBFL) is presented from different aspects first. We theoretically analyse the influence of labelling perturbations on three relations among risk evaluation formulas and the effect of mislabelling cases on the ranking of faulty statements. Then, we conduct controlled experiments on 18 programs with 3079 faulty versions from different domains to compare the robustness of 23 classes of risk evaluation formulas. Besides, experiments are conducted for evaluating the robustness of two neural network-based techniques. The impacts of perturbation degrees, number of faults and types of labelling perturbation on the robustness of formulas are empirically studied, and several interesting findings are obtained.
+ER  - 
+
+TY  - JOUR
+T1  - Efilter: An effective fault localization based on information entropy with unlabelled test cases
+AU  - Xiaobo, Yan
+AU  - Bin, Liu
+AU  - Shihai, Wang
+AU  - Dong, An
+AU  - Feng, Zhu
+AU  - Yelin, Yang
+JO  - Information and Software Technology
+VL  - 134
+SP  - 106543
+PY  - 2021
+DA  - 2021/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2021.106543
+UR  - https://www.sciencedirect.com/science/article/pii/S095058492100029X
+KW  - Fault localization
+KW  - Software debugging
+KW  - Test oracle
+KW  - Unlabelled test cases
+KW  - Information entropy
+AB  - Context:
+Automatic fault localization is essential to intelligent software system. Most fault localization techniques assume the test oracle is perfect before debugging, which is hard to exist in practice. In fact, the test suite would contain a number of unlabelled test cases which have been proved to be useful in fault localization. However, due to the execution diversity, not all unlabelled test cases are suitable for fault localization. Selecting inappropriate unlabelled test cases can even weaken the fault localization efficiency.
+Objective:
+To solve the problem of filtering unlabelled test cases, this work aims to construct a feasible framework to select suitable unlabelled test cases for better fault localization.
+Method:
+To address this issue, an entropy-based framework Efilter is constructed to filter unlabelled test cases. In Efilter, a Statement-based entropy and Testsuite-based entropy are constructed to measure the localization uncertainty of given test suite. The unlabelled test case with less Statement-based entropy or Testsuite-based entropy compared with its threshold would be selected. Further, the feature integration strategies for both Statement-based entropy and Testsuite-based entropy are given to calculate the suspiciousness of statements.
+Results:
+The Efilter efficiency is evaluated across 6 open-source programs and 3 spectrum-based fault localizations. The results reveal that Efilter can improve fault localization efficiency by 18.8% and 16.5% with the Statement-based entropy and the Testsuite-based entropy respectively compared with the strategy without Efilter from the perspective of EXAM score on average.
+Conclusion:
+Our results indicate that the Efilter with both the Statement-based entropy and the Testsuite-based entropy can improve the fault localization in the scenario lack of test oracles, serving as an enhancement for fault localization in practice.
+ER  - 
+
+TY  - JOUR
+T1  - Testing and verification of neural-network-based safety-critical control software: A systematic literature review
+AU  - Zhang, Jin
+AU  - Li, Jingyue
+JO  - Information and Software Technology
+VL  - 123
+SP  - 106296
+PY  - 2020
+DA  - 2020/07/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106296
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920300471
+KW  - Software testing and verification
+KW  - Neural network
+KW  - Safety-critical control software
+KW  - Systematic literature review
+AB  - Context: Neural Network (NN) algorithms have been successfully adopted in a number of Safety-Critical Cyber-Physical Systems (SCCPSs). Testing and Verification (T&V) of NN-based control software in safety-critical domains are gaining interest and attention from both software engineering and safety engineering researchers and practitioners. Objective: With the increase in studies on the T&V of NN-based control software in safety-critical domains, it is important to systematically review the state-of-the-art T&V methodologies, to classify approaches and tools that are invented, and to identify challenges and gaps for future studies. Method: By searching the six most relevant digital libraries, we retrieved 950 papers on the T&V of NN-based Safety-Critical Control Software (SCCS). Then we filtered the papers based on the predefined inclusion and exclusion criteria and applied snowballing to identify new relevant papers. Results: To reach our result, we selected 83 primary papers published between 2011 and 2018, applied the thematic analysis approach for analyzing the data extracted from the selected papers, presented the classification of approaches, and identified challenges. Conclusion: The approaches were categorized into five high-order themes, namely, assuring robustness of NNs, improving the failure resilience of NNs, measuring and ensuring test completeness, assuring safety properties of NN-based control software, and improving the interpretability of NNs. From the industry perspective, improving the interpretability of NNs is a crucial need in safety-critical applications. We also investigated nine safety integrity properties within four major safety lifecycle phases to investigate the achievement level of T&V goals in IEC 61508-3. Results show that correctness, completeness, freedom from intrinsic faults, and fault tolerance have drawn most attention from the research community. However, little effort has been invested in achieving repeatability, and no reviewed study focused on precisely defined testing configuration or defense against common cause failure.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic Testing of Multimodal Human Trajectory Prediction
+AU  - Spieker, Helge
+AU  - Lazaar, Nadjib
+AU  - Gotlieb, Arnaud
+AU  - Belmecheri, Nassim
+JO  - Information and Software Technology
+VL  - 188
+SP  - 107890
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107890
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925002290
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Human Trajectory Prediction
+KW  - Machine learning
+KW  - Stochastic systems
+AB  - Context:
+Predicting human trajectories is crucial for the safety and reliability of autonomous systems, such as automated vehicles and mobile robots. However, rigorously testing the underlying multimodal Human Trajectory Prediction (HTP) models, which typically use multiple input sources (e.g., trajectory history and environment maps) and produce stochastic outputs (multiple possible future paths), presents significant challenges. The primary difficulty lies in the absence of a definitive test oracle, as numerous future trajectories might be plausible for any given scenario.
+Objectives:
+This research presents the application of Metamorphic Testing (MT) as a systematic methodology for testing multimodal HTP systems. We address the oracle problem through metamorphic relations (MRs) adapted for the complexities and stochastic nature of HTP.
+Methods:
+We present five MRs, targeting transformations of both historical trajectory data and semantic segmentation maps used as an environmental context. These MRs encompass: (1) label-preserving geometric transformations (mirroring, rotation, rescaling) applied to both trajectory and map inputs, where outputs are expected to transform correspondingly. (2) Map-altering transformations (changing semantic class labels, introducing obstacles) with predictable changes in trajectory distributions. We propose probabilistic violation criteria based on distance metrics between probability distributions, such as the Wasserstein or Hellinger distance.
+Results:
+The empirical evaluation on a popular HTP model called Y-net demonstrated the feasibility and effectiveness of TrajTest on this dataset. For label-preserving MRs, the oracle-less Wasserstein violation criterion identified violations with statistically significant agreement relative to ground-truth-dependent metrics, confirming its utility. Map-altering MRs successfully triggered expected changes, such as statistically significant decreases in path probabilities over areas made less walkable or obstacle avoidance.
+Conclusion:
+This study introduces TrajTest, a MT framework for the oracle-less testing of multimodal, stochastic HTP systems. It allows for assessment of model robustness against input transformations and contextual changes without reliance on ground-truth trajectories.
+ER  - 
+
+TY  - JOUR
+T1  - Multi-granularity coverage criteria for deep reinforcement learning systems
+AU  - Shi, Ying
+AU  - Yin, Beibei
+AU  - Zheng, Zheng
+JO  - Journal of Systems and Software
+VL  - 212
+SP  - 112016
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112016
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224000591
+KW  - Coverage criteria
+KW  - DRL systems
+KW  - DRL testing
+KW  - Structural elements
+AB  - Deep reinforcement learning (DRL) systems are progressively being deployed in safety- and security-critical domains, such as self-driving cars and unmanned aerial vehicles, raising concerns about their trustworthiness. DRL, a integration of deep learning (DL) and reinforcement learning (RL) principles, represents a machine learning technique. Existing DL coverage criteria primarily focus on neuron coverage, overlooking the unique features of RL, thus falling short in assessing the test adequacy of DRL systems. This paper introduces the first set of coverage criteria designed to systematically measure the elements of DRL systems exercised by test inputs. DRL elements, including states, actions, and policies, are leveraged to define coverage criteria that consider multi-levels and multi-granularities. Furthermore, these coverage criteria undergo optimization through the application of combinatorial coverage principles. State coverage is employed as feedback to guide test case selection for DRL systems. Empirical studies have been conducted to assess the performance of the proposed coverage criteria on five well-known DRL environments. The experiments demonstrate the effectiveness of these coverage criteria in detecting unexpected behaviors, highlighting that the proposed test case selection guided by state coverage serves as an effective strategy.
+ER  - 

@@ -1,0 +1,947 @@
+TY  - JOUR
+T1  - Semantic-aware testing for object detection systems
+AU  - Liu, Xiaoxia
+AU  - Wang, Jingyi
+AU  - Lin, Hsiao-Ying
+AU  - Fang, Chengfang
+AU  - Shi, Jie
+AU  - Zhang, Xiaodong
+AU  - Wang, Wenhai
+JO  - Information and Software Technology
+VL  - 189
+SP  - 107888
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107888
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925002277
+KW  - Deep learning
+KW  - Software testing
+KW  - Robustness testing
+AB  - Context:
+Deep Learning-based object detection (OD) module is rapidly being the common basis for many popular autonomous systems such as self-driving cars and drones. Comprehensive robust testing is essential before deploying an OD module in safety-critical applications.
+Objective:
+We aim to address the following limitations of existing OD testing works: (1) they focus primarily on 2D OD with single-camera inputs rather than 3D OD with multi-camera fusion; (2) they rely on limited environmental changes or GAN transformations that inadequately cover diverse and complex real-world input; and (3) existing testing metrics remain unevaluated in the OD setting.
+Methods:
+We propose and develop a systematic semantic-aware testing framework named SeaT-OD capable of testing practical 3D OD systems based on fused image input by tackling several key technical challenges. Our approach introduces: (1) novel semantic-aware metrics defined over deep feature spaces applicable across diverse OD models; (2) a test generation algorithm using deep semantic transformation to enhance input semantic coverage; and (3) metric-guided test case selection for efficient model robustness improvement through targeted retraining.
+Result:
+We evaluated SeaT-OD on state-of-the-art commonly adopted 2D and 3D OD models based on fused image input in popular datasets from autonomous driving. Extensive experimental results show that existing OD testing works are insufficient, and SeaT-OD is effective in measuring the adequacy of testing practical 3D OD systems, generating high-quality test cases, and selecting test cases meaningful for improving the system robustness.
+Conclusion:
+Based on the results, we emphasize the importance of testing OD systems. Additionally, we present several observations that can direct future research and developments.
+ER  - 
+
+TY  - JOUR
+T1  - Framework of rod-like crops sorting based on multi-object oriented detection and analysis
+AU  - Zhou, Shuo
+AU  - Zhong, Ming
+AU  - Chai, Xiujuan
+AU  - Zhang, Ning
+AU  - Zhang, Yubin
+AU  - Sun, Qixin
+AU  - Sun, Tan
+JO  - Computers and Electronics in Agriculture
+VL  - 216
+SP  - 108516
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 0168-1699
+DO  - https://doi.org/10.1016/j.compag.2023.108516
+UR  - https://www.sciencedirect.com/science/article/pii/S0168169923009043
+KW  - Rod-like crops
+KW  - Quality grading
+KW  - Sorting machine
+KW  - Oriented object detection
+KW  - Multi-label recognition
+AB  - Quality grading and sorting are crucial post-harvest procedures to increase the market value of crops. To reduce the over-dependence on manual work for these tasks, automated sorting methods have been studied. However, we find existing research focuses mainly on round-like fruits and vegetables, and most machines can only grade one object at a time in their vision pipeline. To address these limitations, this paper proposes a comprehensive framework specifically for detecting and analyzing rod-like crops based on multi-object oriented detection. Zizania shoots are primarily used to validate our methods. To implement the deep learning models, an efficient oriented bounding box label software called OBBLabel is developed, and several large-scale image datasets are constructed. Both of the software and datasets are open-sourced for the community. Based on YOLOv8 architecture, the proposed YOLO-OBB model predicts oriented bounding boxes to extract all rod-like targets in image with 0.903 mAP@0.5. A multi-label recognition model YOLO-MLD then conducts quality grading and posture perception on individual target with 93.4% mean accuracy. Thus, precise position and quality information for all objects can be obtained in near real-time for subsequent suction cup-based sorting operations. Furthermore, according to the framework, this paper designs and manufactures a prototype sorting machine with edge intelligence for rod-like crops.
+ER  - 
+
+TY  - JOUR
+T1  - Evaluation of the Impact of Image Mutations on the Origin Classification of Digital Images
+AU  - Koka, Vaishnav
+AU  - Ramanand, 
+AU  - Mondal, Shouvick
+AU  - Meena, Yogesh Kumar
+JO  - Information and Software Technology
+VL  - 194
+SP  - 108071
+PY  - 2026
+DA  - 2026/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2026.108071
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584926000601
+KW  - Classifier
+KW  - Discrete mutations
+KW  - Continuous mutations
+KW  - Black box testing
+KW  - Permutations
+KW  - Accessibility
+AB  - Context:
+Image origin classifier tools are increasingly deployed to verify the origin and authenticity of digital images, especially for detecting AI-generated or manipulated content. Despite their usage in forensic and media applications, the robustness of these systems under real-world image perturbations remains largely unexplored.
+Objective:
+This study aims to evaluate the robustness of a proprietary tool (developer claimed consistency >90%) against a wide spectrum of systematic image mutations to uncover biases, failure points, and inconsistencies in performance.
+Methods:
+We designed a large-scale mutation-driven automated testing approach using ImageMagick, an open-source software suite for image processing, to apply 128 distinct mutation types — categorized into 101 discrete and 27 continuous filters — across a dataset of 40 original images, yielding over 31,000 mutated samples. The classifier’s output was collected via an automated Python pipeline and analyzed after parsing structured data from the tool’s JSON responses.
+Results:
+The classifier showed significant sensitivity to specific mutation types, decreasing consistency to 61% under discrete mutations and dropping further to 30%–41% under continuous parameterized mutations. Mutations involving grayscale conversions and rotations were particularly detrimental. Additionally, performance degraded with lower resolutions, with a critical threshold observed to be ∼280 pixels in height or width.
+Conclusion:
+Our empirical findings underscore black-box-based image classification systems’ vulnerability to structured image-level mutations, without requiring access to their internal logic. Building on this observation, the proposed mutation-based methodology provides a generic, automated, scalable and reusable framework for systematically generating diverse visual transformations for different image-based testing strategies.
+ER  - 
+
+TY  - JOUR
+T1  - DeepRegion: Black-box efficient testing for DNNs based on region analysis
+AU  - Sheng, Qing
+AU  - Zhang, Zhiyi
+AU  - Chen, Shuxian
+AU  - Wang, Ziyuan
+AU  - Huang, Zhiqiu
+JO  - Information and Software Technology
+VL  - 191
+SP  - 107995
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107995
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925003349
+KW  - Black-box testing
+KW  - Test case generation
+KW  - Deep learning
+KW  - DNN testing
+KW  - Region analysis
+AB  - Context:
+Deep Neural Networks (DNNs) have achieved remarkable success in many safety-critical domains. However, their vulnerability to small input perturbations poses serious security risks. White-box testing methods are often impractical in sensitive domains where access to model internals is restricted. Moreover, some recent studies have shown that neuron coverage does not have a strong correlation with the ability to detect faults, making these methods relatively inefficient. Black-box testing offers a viable alternative by evaluating models solely through input–output behavior. But current approaches typically apply uniform perturbations across the input space, overlooking the fact that DNN decisions often rely heavily on a small set of critical input regions, making them suffer from low efficiency and high query costs.
+Objective:
+To improve query efficiency in black-box testing of DNNs and reduce computational costs while enhancing defect detection within limited query budgets, this paper introduces DeepRegion, a novel black-box testing method based on region analysis.
+Method:
+First, we design a partition policy to initialize the partitioning of the original image. In each iteration, we apply a well-designed discriminant function to guide the localization process of the region, and apply the dynamic adjustment process in the partition policy to refine the partition for further analysis. After the regions containing important features are successfully located, we then implement a feedback-based approach to strategically perturb these regions, generating error-inducing inputs.
+Results:
+Our experimental evaluation on four widely used datasets and seven well-established DNN architectures shows that DeepRegion can not only improve testing efficiency but also enhance defect detection within limited query budgets.
+Conclusion:
+DeepRegion is capable of automatically generating high-quality test inputs to detect the inconsistency of the target systems under the condition of limited resources, and the error-inducing inputs found by DeepRegion can be used to fine-tune target models to improve accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Abstracts
+JO  - Fuel and Energy Abstracts
+VL  - 67
+IS  - 5
+SP  - 434
+EP  - 522
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 0140-6701
+DO  - https://doi.org/10.1016/j.fueleneab.2026.08.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0140670126000275
+ER  - 
+
+TY  - JOUR
+T1  - A critical review on computer vision and artificial intelligence in food industry
+AU  - Kakani, Vijay
+AU  - Nguyen, Van Huan
+AU  - Kumar, Basivi Praveen
+AU  - Kim, Hakil
+AU  - Pasupuleti, Visweswara Rao
+JO  - Journal of Agriculture and Food Research
+VL  - 2
+SP  - 100033
+PY  - 2020
+DA  - 2020/12/01/
+SN  - 2666-1543
+DO  - https://doi.org/10.1016/j.jafr.2020.100033
+UR  - https://www.sciencedirect.com/science/article/pii/S2666154320300144
+KW  - Computer vision
+KW  - Artificial intelligence
+KW  - Sustainable food supply
+KW  - Autonomous navigation
+AB  - Emerging technologies such as computer vision and Artificial Intelligence (AI) are estimated to leverage the accessibility of big data for active training and yielding operational real time smart machines and predictable models. This phenomenon of applying vision and learning methods for the improvement of food industry is termed as computer vision and AI driven food industry. This review contributes to provide an insight into state-of-the-art AI and computer vision technologies that can assist farmers in agriculture and food processing. This paper investigates various scenarios and use cases of machine learning, machine vision and deep learning in global perspective with the lens of sustainability. It explains the increasing demand towards the AgTech industry using computer vision and AI which might be a path towards sustainable food production to feed the future. Also, this review tosses some implications regarding challenges and recommendations in inclusion of technologies in real time farming, substantial global policies and investments. Finally, the paper discusses the possibility of using Fourth Industrial Revolution [4.0 IR] technologies such as deep learning and computer vision robotics as a key for sustainable food production.
+ER  - 
+
+TY  - JOUR
+T1  - Dexterous hand towards intelligent manufacturing: A review of technologies, trends, and potential applications
+AU  - Zhang, Jiexin
+AU  - Zhao, Huan
+AU  - Chen, Kuangda
+AU  - Fei, Guanbo
+AU  - Li, Xiangfei
+AU  - Wang, Yiwei
+AU  - Yang, Zeyuan
+AU  - Zheng, Shengwei
+AU  - Liu, Shiqi
+AU  - Ding, Han
+JO  - Robotics and Computer-Integrated Manufacturing
+VL  - 95
+SP  - 103021
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 0736-5845
+DO  - https://doi.org/10.1016/j.rcim.2025.103021
+UR  - https://www.sciencedirect.com/science/article/pii/S0736584525000754
+KW  - Intelligent manufacturing
+KW  - Dexterous hand
+KW  - Ontology structure
+KW  - Perception
+KW  - Manipulation
+AB  - Multi-fingered dexterous hands hold significant potential for addressing manipulation tasks in intelligent manufacturing, owing to their inherent anthropomorphic flexibility and rich perceptual capabilities. However, the functionality of dexterous hands in intelligent manufacturing remains unclear due to current technological limitations. This paper provides a review of the current research status of dexterous hands for manipulation tasks, with a specific focus on key technologies related to structure, perception, grasping, and manipulation skills. Furthermore, this review also highlights potential applications of dexterous hands in intelligent manufacturing, including manufacturing in narrow spaces, bin-picking, and in-situ manufacturing. We also discuss the research challenges for the wide adoption of dexterous hands. This review offers a comprehensive analysis of dexterous hands from a manufacturing perspective, contributing to future technological breakthroughs and the advancement of new-generation intelligent manufacturing.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 2 - Techniques for model explanation: Various methods to enhance AI model transparency and interpretability
+AU  - Akbas, Mustafa Ilhan
+A2  - Ertuğrul, Ömer Faruk
+A2  - Akinci, Tahir Çetin
+A2  - Yilmaz, Musa
+BT  - Understanding Models Developed with AI
+PB  - Morgan Kaufmann
+SP  - 25
+EP  - 58
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 978-0-443-44163-9
+DO  - https://doi.org/10.1016/B978-0-443-44163-9.00003-0
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443441639000030
+KW  - Artificial intelligence
+KW  - Explainability
+KW  - Interpretability
+KW  - Machine learning
+KW  - Model transparency
+AB  - Artificial intelligence (AI) systems play a critical role in society, yet their inner workings often remain opaque, raising concerns about safety, accountability, and trust. This opacity has made interpretability and transparency essential topics in the scientific and engineering domains. Researchers use terms such as transparency, explainability, and interpretability to describe efforts to open this “black box,” and a wide range of methods have been proposed. These include models that are intrinsically interpretable as well as post-hoc explanation strategies for more complex architectures. Together, these approaches span computational, statistical, and human-centered perspectives, but remain fragmented without a unified synthesis. The problem addressed in this chapter is the absence of a clear, structured framework that organizes explanation techniques and connects them to real-world applications. Here, we show that a taxonomy distinguishing intrinsic versus post-hoc, global versus local, and model-agnostic versus model-specific methods provides a foundation for systematically understanding explainability. Within this framework, we review intrinsically interpretable models such as linear regressions, decision trees, and case-based learners and contrast them with post-hoc approaches including surrogate modeling, perturbation analysis, gradient methods, concept activation, and example-driven techniques. We emphasize how human-centered interpretability complements algorithmic methods by addressing fidelity, robustness, and user trust through visualization, interactive interfaces, and evaluation metrics. This synthesis highlights the interplay between technical solutions and human understanding in the advancement of the field. By surveying methodological advances alongside practical software libraries and case studies in healthcare, finance, natural language processing, computer vision, and autonomous systems, the chapter aims to bridge research progress with application-driven impact. Finally, we identify open challenges and future directions, including scalability to large-scale models, ethical and regulatory considerations, and the integration of causal reasoning and counterfactual analysis. These challenges underscore that interpretability is both a technical concern and a social imperative. Thus, the chapter provides a structured roadmap for researchers and practitioners who want to develop AI systems that are more transparent, interpretable, and trustworthy.
+ER  - 
+
+TY  - JOUR
+T1  - Advancing autonomous driving system testing: Demands, challenges, and future directions
+AU  - Liao, Yihan
+AU  - Zhang, Jingyu
+AU  - Keung, Jacky
+AU  - Xiao, Yan
+AU  - Dai, Yurou
+JO  - Information and Software Technology
+VL  - 187
+SP  - 107859
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107859
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925001983
+KW  - Autonomous driving systems
+KW  - Software testing
+KW  - Vehicle-to-Everything
+KW  - Foundation models
+AB  - Context:
+Autonomous driving systems (ADSs) promise enhanced transportation efficiency but face critical challenges in ensuring reliability across complex driving environments. Effective testing is essential to validate ADS performance and mitigate real-world risks.
+Objective:
+This study investigates current ADS testing practices for both modular and end-to-end systems, identifies key demands (needs required by practitioners and researchers), and examines gaps between research and real-world demands. We review critical testing techniques and extend to involve Vehicle-to-Everything (V2X) communication and Foundation Models (FMs), including large language models and vision foundation models, in enhancing ADS testing performance. We provide literature reviews and outline future directions for each demand of industry practitioners and academic researchers.
+Methods:
+A large-scale survey was conducted with 100 participants, including industry practitioners and academic researchers. We first discuss survey questions with professionals, distribute them to industry practitioners and academic researchers, and conduct follow-ups. Quantitative and qualitative analyses uncover key trends and challenges.
+Results:
+Findings reveal that existing ADS testing techniques struggle to evaluate real-world performance comprehensively, including the diversity of corner cases, the gap between simulation and real-world testing, the lack of comprehensive testing criteria, potential attacks, practical deployment for V2X, and the computational costs for FMs. By analyzing participants’ responses and 105 relevant papers, we summarize the future research directions.
+Conclusion:
+Our study highlights critical research gaps in ADS testing and underscores the demands of industry practitioners and academic researchers. We provide future directions for ADS: comprehensive testing criteria, cross-model collaboration in V2X, enhancing cross-modality (e.g., text and image) adaptation in FM testing, and scalable ADS validation frameworks. These insights contribute to advancing software engineering practices for ADS development, ensuring safer and more reliable autonomous systems.
+ER  - 
+
+TY  - JOUR
+T1  - A metamorphic testing technique for object detection networks
+AU  - Wang, Ziyuan
+AU  - Ma, Shule
+AU  - Guo, Jinwu
+AU  - Guo, Zishuo
+AU  - Zhang, Zhiyi
+AU  - Zhang, Weifeng
+JO  - Information and Software Technology
+VL  - 200
+SP  - 108330
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2026.108330
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584926003198
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Test case generation
+KW  - Object detection
+AB  - Context:
+Object detection networks are widely used in safety-critical domains such as autonomous driving and security monitoring. Failures in these systems can lead to severe loss of life and property. Therefore, rigorous testing with diverse and high-quality test cases is essential to ensure the quality and reliability of object detection systems.
+Objective:
+Traditional testing approaches face the oracle problem and difficulties in generating sufficient test data. To address these challenges, this paper employs metamorphic testing to automatically generate test cases for object detection networks.
+Method:
+We propose OBMeta, a metamorphic testing technique that rapidly constructs diverse, high-quality test cases for object detection networks. OBMeta decomposes each input image into foreground objects and the background by leveraging annotation information. Five transformation types, including brightness adjustment, noise addition, blurring, contrast adjustment, and foreground object insertion, are applied separately to the foreground, background, and entire image to construct metamorphic relations. Derived test cases are generated in batches and filtered via image similarity to preserve realism.
+Results:
+Experiments on seven object detection networks, including six single-stage YOLO and SSD variants and one two-stage Cascade R-CNN R50-FPN model, demonstrate that OBMeta efficiently generates test cases with higher similarity to original images, and yields a larger number of adversarial examples. Furthermore, retraining the networks with the detected adversarial examples improves model accuracy.
+Conclusion:
+OBMeta efficiently generates test cases that are both high-quality and error-detectable. It provides a practical and automated solution for testing object detection systems, thereby contributing to the improvement of their quality.
+ER  - 
+
+TY  - JOUR
+T1  - A Survey on an Emerging Safety Challenge for Autonomous Vehicles: Safety of the Intended Functionality
+AU  - Wang, Hong
+AU  - Shao, Wenbo
+AU  - Sun, Chen
+AU  - Yang, Kai
+AU  - Cao, Dongpu
+AU  - Li, Jun
+JO  - Engineering
+VL  - 33
+SP  - 17
+EP  - 34
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 2095-8099
+DO  - https://doi.org/10.1016/j.eng.2023.10.011
+UR  - https://www.sciencedirect.com/science/article/pii/S2095809924000274
+KW  - Safety of the intended functionality
+KW  - Autonomous vehicles
+KW  - Artificial intelligence
+KW  - Uncertainty
+KW  - Verification
+KW  - Validation
+AB  - As the complexity of autonomous vehicles (AVs) continues to increase and artificial intelligence algorithms are becoming increasingly ubiquitous, a novel safety concern known as the safety of the intended functionality (SOTIF) has emerged, presenting significant challenges to the widespread deployment of AVs. SOTIF focuses on issues arising from the functional insufficiencies of the AVs’ intended functionality or its implementation, apart from conventional safety considerations. From the systems engineering standpoint, this study offers a comprehensive exploration of the SOTIF landscape by reviewing academic research, practical activities, challenges, and perspectives across the development, verification, validation, and operation phases. Academic research encompasses system-level SOTIF studies and algorithm-related SOTIF issues and solutions. Moreover, it encapsulates practical SOTIF activities undertaken by corporations, government entities, and academic institutions spanning international and Chinese contexts, focusing on the overarching methodologies and practices in different phases. Finally, the paper presents future challenges and outlook pertaining to the development, verification, validation, and operation phases, motivating stakeholders to address the remaining obstacles and challenges.
+ER  - 
+
+TY  - JOUR
+T1  - SAME: A Similarity Analysis Method for Evaluating Metamorphic Relations in Testing AI systems
+AU  - Li, Zhehao
+AU  - Chen, Jinfu
+AU  - Xie, Xiaodong
+AU  - Chen, Tsong Yueh
+AU  - Cai, Saihua
+JO  - Information and Software Technology
+VL  - 194
+SP  - 108069
+PY  - 2026
+DA  - 2026/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2026.108069
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584926000583
+KW  - Metamorphic testing
+KW  - Metamorphic relation
+KW  - Similarity
+KW  - Artificial Intelligence
+AB  - Context:
+Metamorphic Testing (MT) is a technique that employs Metamorphic Relations (MRs) to act as test oracles to verify software correctness. An effective evaluation of the similarity among MRs is crucial for selecting a diverse and effective set of MRs to maximize fault detection capabilities. Yet, in AI domains, the similarity among MRs remains underexplored. Existing MR similarity methods are complex and do not generalize well to AI tasks.
+Objective:
+We propose SAME (Similarity Analysis Method for Evaluating MRs), a lightweight clustering-based approach to quantify MR similarity and reveal hidden structures, offering a fresh perspective for AI system testing.
+Method:
+SAME uses hierarchical clustering to analyze MR-violation vectors produced by MT. We evaluate it on three application domains: (1) object detection (COCO2017 with YOLOv7), (2) multimodal captioning (Flickr30k/COCO2017 with BLIP2, GIT, OFA), and (3) natural-language inference (SNLI/MNLI/ANLI with BERT/RoBERTa).
+Results:
+Compared to the existing method, SAME increases the Adjusted Rand Index (ARI) by up to 0.45 (0.95 vs 0.50) and the Adjusted Mutual Information (AMI) by up to 0.32 (0.91 vs 0.59). Pairwise ARI across six dataset-model pairs, and comparison across different clustering algorithms, show that SAME’s groupings are insensitive to data or algorithm choice but strongly reflect model behavior.
+Conclusion:
+SAME is simpler than prior methods yet more accurate. Its violation-vector design faithfully captures model behavior, exposing redundant MRs (e.g., high-parameter crop ≈ stretch) and subtle bias links (e.g., ”elderly” ↔ ”wealthy”). These insights provide a new analytical lens for MT results.
+ER  - 
+
+TY  - JOUR
+T1  - CriticalFuzz: A critical neuron coverage-guided fuzz testing framework for deep neural networks
+AU  - Bai, Tongtong
+AU  - Huang, Song
+AU  - Huang, Yifan
+AU  - Wang, Xingya
+AU  - Xia, Chunyan
+AU  - Qu, Yubin
+AU  - Yang, Zhen
+JO  - Information and Software Technology
+VL  - 172
+SP  - 107476
+PY  - 2024
+DA  - 2024/08/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2024.107476
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584924000818
+KW  - Critical neurons
+KW  - Fuzz testing
+KW  - Critical neuron coverage
+KW  - Deep neural network
+AB  - Context:
+Deep neural networks (DNN) have been widely deployed in safety-critical domains, such as autonomous cars and healthcare, where error behaviors can lead to serious accidents, testing DNN is extremely important. Neuron coverage-guided fuzz testing (NCFT) has become an effective whitebox testing approach for testing DNN, which iteratively generates new test cases with the guidance of neuron coverage to explore different logics of DNN, and has found numerous defects. However, existing NCFT approaches ignore that the role of neurons is distinct for the final output of DNN. Given an input, only a fraction of neurons determines the final output of the DNN. These neurons hold the essential logic of the DNN.
+Objective:
+To ensure the quality of DNN and improve testing efficiency, NCFT should first cover neurons containing major logic of DNN.
+Method:
+In this paper, we propose the critical neurons that hold essential logic of DNN. In order to prioritize the detection of potential defects of critical neurons, we propose a fuzz testing framework, named CriticalFuzz, which mainly contains the energy-based test case generation and the critical neuron coverage criteria. The energy-based test case generation has the capability to produce test cases that are more likely to cover critical neurons and involves energy-based seed selection, power schedule, and seed mutation. The critical neuron coverage as a mechanism for providing feedback to guide the CriticalFuzz in prioritizing the coverage of critical neurons. To evaluate the significance of critical neurons and the performance of CriticalFuzz, we conducted experiments on popular DNNs and datasets.
+Results:
+The experiment results show that (1) the critical neurons have a 100% impact on the output of models, while the non-critical neurons have a lesser effect; (2) CriticalFuzz is effective in achieving 100% coverage of critical neurons and covering 10 classes of critical neurons, outperforming both DeepHunter and TensorFuzz. (3) CriticalFuzz exhibits exceptional error detection capabilities, successfully identifying thousands of errors across 10 diverse error classes within DNN.
+Conclusion:
+The critical neurons defined in this paper hold more significant logic of DNN than non-critical neurons. CriticalFuzz can preferentially cover critical neurons, thereby improving the efficiency of the NCFT process. Additionally, CriticalFuzz is capable of identifying a greater number of errors, thus enhancing the reliability and effectiveness of the NCFT.
+ER  - 
+
+TY  - JOUR
+T1  - A software engineering perspective on engineering machine learning systems: State of the art and challenges
+AU  - Giray, Görkem
+JO  - Journal of Systems and Software
+VL  - 180
+SP  - 111031
+PY  - 2021
+DA  - 2021/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2021.111031
+UR  - https://www.sciencedirect.com/science/article/pii/S016412122100128X
+KW  - Software engineering
+KW  - Software development
+KW  - Software process
+KW  - Machine learning
+KW  - Deep learning
+KW  - Systematic literature review
+AB  - Context:
+Advancements in machine learning (ML) lead to a shift from the traditional view of software development, where algorithms are hard-coded by humans, to ML systems materialized through learning from data. Therefore, we need to revisit our ways of developing software systems and consider the particularities required by these new types of systems.
+Objective:
+The purpose of this study is to systematically identify, analyze, summarize, and synthesize the current state of software engineering (SE) research for engineering ML systems.
+Method:
+I performed a systematic literature review (SLR). I systematically selected a pool of 141 studies from SE venues and then conducted a quantitative and qualitative analysis using the data extracted from these studies.
+Results:
+The non-deterministic nature of ML systems complicates all SE aspects of engineering ML systems. Despite increasing interest from 2018 onwards, the results reveal that none of the SE aspects have a mature set of tools and techniques. Testing is by far the most popular area among researchers. Even for testing ML systems, engineers have only some tool prototypes and solution proposals with weak experimental proof. Many of the challenges of ML systems engineering were identified through surveys and interviews. Researchers should conduct experiments and case studies, ideally in industrial environments, to further understand these challenges and propose solutions.
+Conclusion:
+The results may benefit (1) practitioners in foreseeing the challenges of ML systems engineering; (2) researchers and academicians in identifying potential research questions; and (3) educators in designing or updating SE courses to cover ML systems engineering.
+ER  - 
+
+TY  - JOUR
+T1  - Abstracts
+JO  - Fuel and Energy Abstracts
+VL  - 67
+IS  - 3
+SP  - 210
+EP  - 295
+PY  - 2026
+DA  - 2026/05/01/
+SN  - 0140-6701
+DO  - https://doi.org/10.1016/j.fueleneab.2026.05.002
+UR  - https://www.sciencedirect.com/science/article/pii/S014067012600010X
+ER  - 
+
+TY  - JOUR
+T1  - Towards a robust and trustworthy machine learning system development: An engineering perspective
+AU  - Xiong, Pulei
+AU  - Buffett, Scott
+AU  - Iqbal, Shahrear
+AU  - Lamontagne, Philippe
+AU  - Mamun, Mohammad
+AU  - Molyneaux, Heather
+JO  - Journal of Information Security and Applications
+VL  - 65
+SP  - 103121
+PY  - 2022
+DA  - 2022/03/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2022.103121
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212622000138
+KW  - Robustness of machine learning
+KW  - Adversarial sampling and countermeasures
+KW  - Privacy-preserving machine learning
+KW  - User trust
+KW  - Secure machine learning system development
+AB  - While Machine Learning (ML) technologies are widely adopted in many mission critical fields to support intelligent decision-making, concerns remain about system resilience against ML-specific security attacks and privacy breaches as well as the trust that users have in these systems. In this article, we present our recent systematic and comprehensive survey on the state-of-the-art ML robustness and trustworthiness from a security engineering perspective, focusing on the problems in system threat analysis, design and evaluation faced in developing practical machine learning applications, in terms of robustness and user trust. Accordingly, we organize the presentation of this survey intended to facilitate the convey of the body of knowledge from this angle. We then describe a metamodel we created that represents the body of knowledge in a standard and visualized way. We further illustrate how to leverage the metamodel to guide a systematic threat analysis and security design process which extends and scales up the classic process. Finally, we propose the future research directions motivated by our findings. Our work differs itself from the existing surveys by (i) exploring the fundamental principles and best practices to support robust and trustworthy ML system development, and (ii) studying the interplay of robustness and user trust in the context of ML systems. We expect this survey provides a big picture for machine learning security practitioners.
+ER  - 
+
+TY  - CHAP
+T1  - Subject Index
+A2  - Jackson, Derek W.T.
+A2  - Short, Andrew D.
+BT  - Sandy Beach Morphodynamics
+PB  - Elsevier
+SP  - 769
+EP  - 793
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 978-0-08-102927-5
+DO  - https://doi.org/10.1016/B978-0-08-102927-5.00034-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780081029275000345
+ER  - 
+
+TY  - JOUR
+T1  - Deep learning based XIoT malware analysis: A comprehensive survey, taxonomy, and research challenges
+AU  - Darwish, Rami
+AU  - Abdelsalam, Mahmoud
+AU  - Khorsandroo, Sajad
+JO  - Journal of Network and Computer Applications
+VL  - 242
+SP  - 104258
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2025.104258
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804525001559
+KW  - Cybersecurity
+KW  - XIoT
+KW  - IoT
+KW  - IIoT
+KW  - IoBT
+KW  - IoMT
+KW  - IoV
+KW  - Deep learning
+KW  - Malware analysis
+AB  - The Internet of Things (IoT) and its broader ecosystem, known as the Extended Internet of Things (XIoT), encompass various domains, including Industrial IoT (IIoT), Internet of Medical Things (IoMT), Internet of Vehicles (IoV), and Internet of Battlefield Things (IoBT). This interconnected ecosystem enhances automation and intelligence across industries while also increasing exposure to sophisticated malware threats. Traditional malware detection methods, such as signature-based and heuristic-based techniques, often fail to address evolving threats due to their limited ability to detect complex and dynamic behaviors. In response, deep learning has emerged as a transformative solution offering advanced capabilities for recognizing complex and dynamic malware behaviors. This paper presents a comprehensive survey of deep learning-based malware detection techniques across XIoT domains and introduces a novel cross-domain taxonomy that organizes existing work according to XIoT domains, operating systems, extracted features, and deep learning models. We critically examine state-of-the-art methods, analyzing their strengths, technical limitations, model complexity, and deployment feasibility. Furthermore, we identify significant research gaps and propose future directions to address key challenges, including dataset scarcity, computational overhead, and the lack of standardized cross-domain evaluation. This survey aims to serve as a foundational resource for advancing cybersecurity solutions within the rapidly expanding XIoT landscape.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 7 - Dynamic robot modeling of a joint mechanism for flexible reconfiguration
+AU  - Morales-Gallegos, Alejandra
+AU  - Torres-Cordoba, Rafael
+AU  - Magid, Evgeni
+AU  - Martinez-Garcia, Edgar Alonso
+A2  - Azar, Ahmad Taher
+A2  - Fekik, Arezki
+BT  - Modeling, Dynamics and Control approaches for Modern Robotics
+PB  - Academic Press
+SP  - 201
+EP  - 248
+PY  - 2026
+DA  - 2026/01/01/
+T2  - Advances in Nonlinear Dynamical Systems and Robotics (ANDC)
+SN  - 978-0-443-30106-3
+DO  - https://doi.org/10.1016/B978-0-443-30106-3.00005-1
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443301063000051
+KW  - Joint mechanism
+KW  - dynamic robot modeling
+KW  - flexible reconfiguration
+KW  - robotic platforms
+KW  - motion analysis
+KW  - reconfigurable robots
+AB  - This research introduces an innovative modular mechanism designed for morphological reconfiguration in robotic platforms, significantly enhancing their adaptability to varied tasks and environmental conditions. By enabling dynamic adjustments to physical structures, including joints and links, robots can achieve greater versatility and operational efficiency. The proposed mechanism incorporates three gear systems and a novel convex-toothed spherical joint, facilitating precise pitch, yaw, and prismatic motion. Lagrangian mechanics are used to develop a comprehensive dynamic model, and control models are derived using spherical coordinates and Jacobian analysis. The system’s reconfiguration capabilities are validated through numerical simulations, demonstrating its ability to achieve diverse robotic configurations autonomously. This study highlights the importance of advanced joint mechanisms and dynamic modeling in creating robots capable of flexible reconfiguration, thereby expanding their applicability across a wide range of tasks.
+ER  - 
+
+TY  - JOUR
+T1  - Comprehensively evaluating the perception systems of autonomous vehicles against hazards
+AU  - Zhang, Xiaodong
+AU  - Bao, Jie
+AU  - Chi, Jianlei
+AU  - Sun, Jun
+AU  - Yang, Zijiang
+JO  - Information Fusion
+VL  - 127
+SP  - 103729
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 1566-2535
+DO  - https://doi.org/10.1016/j.inffus.2025.103729
+UR  - https://www.sciencedirect.com/science/article/pii/S1566253525007912
+KW  - Autonomous vehicle
+KW  - Perception system
+KW  - Testing
+KW  - Traffic hazards generation
+AB  - Perception systems are vital for the safety of autonomous driving. In complex autonomous driving scenarios, autonomous vehicles must overcome various natural hazards, such as heavy rain or raindrops on the camera lens. Therefore, it is essential to conduct comprehensive testing of the perception systems in autonomous vehicles against these hazards, as demanded by the regulatory agencies of many countries for human drivers. Since there are many hazard scenarios, each of which has multiple configurable parameters, the challenges are (1) how do we systematically and adequately test an autonomous vehicle against these hazard scenarios, with measurable outcome; and (2) how do we efficiently explore the huge search space to identify scenarios that would induce failure? In this work, we propose a Hazards Generation and Testing framework (HazGT) to generate a customizable and comprehensive repository of hazard scenarios for evaluating the perception system of autonomous vehicles. HazGT not only allows us to measure how comprehensively an autonomous vehicle (AV) has been tested against different hazards but also supports the identification of important hazards through optimization. HazGT supports a total of 70 kinds of hazards relevant to the visual perception of AVs, which are based on industrial regulations. HazGT automatically optimizes the parameter values to efficiently achieve different testing objectives. We have implemented HazGT based on two popular 3D engines, i.e., Unity and Unreal Engine. For the two mainstream perception models (i.e., YOLO and Faster RCNN), we have evaluated their performance against each hazard through extensive experiments, and the results show that both systems have much room to improve. In addition, our experiments also found that ChatGPT4 performs slightly worse than YOLO. Our optimization-based testing system is effective in finding perceptual errors in the perception models. The hazard images generated by HazGT are instrumental for improving perception models.
+ER  - 
+
+TY  - JOUR
+T1  - A systematic review of machine learning methods in software testing
+AU  - Ajorloo, Sedighe
+AU  - Jamarani, Amirhossein
+AU  - Kashfi, Mehdi
+AU  - Haghi Kashani, Mostafa
+AU  - Najafizadeh, Abbas
+JO  - Applied Soft Computing
+VL  - 162
+SP  - 111805
+PY  - 2024
+DA  - 2024/09/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2024.111805
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494624005799
+KW  - Machine learning
+KW  - Software testing
+KW  - Quality of software
+KW  - Systematic review
+AB  - Background
+The quest for higher software quality remains a paramount concern in software testing, prompting a shift towards leveraging machine learning techniques for enhanced testing efficacy.
+Objective
+The objective of this paper is to identify, categorize, and systematically compare the present studies on software testing utilizing machine learning methods.
+Method
+This study conducts a systematic literature review (SLR) of 40 pertinent studies spanning from 2018 to March 2024 to comprehensively analyze and classify machine learning methods in software testing. The review encompasses supervised learning, unsupervised learning, reinforcement learning, and hybrid learning approaches.
+Results
+The strengths and weaknesses of each reviewed paper are dissected in this study. This paper also provides an in-depth analysis of the merits of machine learning methods in the context of software testing and addresses current unresolved issues. Potential areas for future research have been discussed, and statistics of each review paper have been collected.
+Conclusion
+By addressing these aspects, this study contributes to advancing the discourse on machine learning's role in software testing and paves the way for substantial improvements in testing efficacy and software quality.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 11 - Defensive walls against sophisticated ML-orchestrated attacks in edge computing
+AU  - Wisdom, Daniel Dauda
+AU  - Vincent, Olufunke Rebecca
+AU  - Aborisade, Dada Olaniyi
+AU  - Omeike, Mathew Omonigho
+A2  - Imoize, Agbotiname Lucky
+A2  - Obaidat, Mohammad S.
+A2  - Song, Houbing Herbert
+BT  - Cybersecurity Defensive Walls in Edge Computing
+PB  - Academic Press
+SP  - 275
+EP  - 315
+PY  - 2026
+DA  - 2026/01/01/
+T2  - Intelligent Data-Centric Systems
+SN  - 978-0-443-34109-0
+DO  - https://doi.org/10.1016/B978-0-443-34109-0.00004-8
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443341090000048
+KW  - Machine learning
+KW  - elliptic curve cryptography
+KW  - cyberthreats
+KW  - orchestrated attacks
+KW  - defense
+AB  - The rise of sophisticated machine learning (ML)-orchestrated attacks has necessitated advanced defensive measures to secure data and infrastructure in edge computing. This chapter examined the evolving nature of these attacks, emphasized the need for proactive and adaptive defensive strategies while highlighting how attackers utilize advanced ML techniques, to bypass traditional security measures, and emphasized the importance of integrating human expertise with machine intelligence, to enhance defense capabilities. The chapter identified potential threats, analyzed these threats, and proposed a mitigation strategy developing the Framework for Securing Business Transaction Data Using ML and elliptic curve cryptography (ECC) and proposed an algorithm for the defense wall against orchestrated ML attacks. In addition the chapter developed an architecture for confidentiality, integrity, availability, authentication, authorization, and nonrepudiation. The developed scheme was designed to save logs after each attempt/login. If the login information does not match the profile, it is flagged and subjected for further review, carefully identifying the nature and pattern of the attacks. The algorithm was further validated using mathematical theories. A hybrid approach using mathematical mappings and ECC is further developed, for encryption and a secured transfer of transaction data. The effectiveness of the proposed Defensive Walls Against Sophisticated ML-Orchestrated Attacks was evaluated by mathematical key validation. Finally the chapter presents future directions to address evolving threats and ensure the resilience of edge computing schemes.
+ER  - 
+
+TY  - JOUR
+T1  - Understanding Machine Learning testing in practice
+AU  - Cannavale, Alfonso
+AU  - Pontillo, Valeria
+AU  - De Lucia, Andrea
+AU  - Palomba, Fabio
+JO  - Journal of Systems and Software
+VL  - 240
+SP  - 112925
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2026.112925
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121226001585
+KW  - Testing ML-enabled systems
+KW  - Empirical software engineering
+KW  - Software quality assurance
+KW  - Software engineering for artificial intelligence
+AB  - Context:
+Machine Learning is increasingly embedded in critical software systems, making their quality assurance a matter of growing concern. While the research community has proposed several techniques for testing ML-enabled systems, there is limited empirical evidence on whether these techniques are adopted in practice or align with developers’ testing workflows.
+Objective:
+This paper presents a two-step empirical investigation aimed at characterizing the current landscape of ML testing in real-world development. Our goal is to understand how developers approach testing, whether proposed techniques are adopted, and what barriers hinder their implementation.
+Methods:
+We designed a mixed-method study that triangulates insights from two complementary sources: (1) a mining study of 398 open-source repositories to analyze implemented testing strategies and tool usage; and (2) a survey of 100 practitioners to capture perceptions, motivations, and practical challenges.
+Results:
+Our findings reveal that developers rely heavily on foundational strategies like Smoke Testing and Rule-Based Checking, implemented through custom testing logic built on general-purpose libraries (e.g., PyTest, NumPy). Conversely, we identified a critical adoption gap in specialized tools and advanced techniques such as Metamorphic Testing, which are rarely implemented despite their academic prominence. Our survey indicates that this gap is driven by practical barriers, including high integration costs and a poor fit with existing developer workflows.
+Conclusion:
+These findings suggest that future research and tooling must prioritize usability, integration, and a clearer alignment with the pragmatic needs of developers.
+ER  - 
+
+TY  - JOUR
+T1  - Abstracts
+JO  - Fuel and Energy Abstracts
+VL  - 67
+IS  - 4
+SP  - 322
+EP  - 405
+PY  - 2026
+DA  - 2026/07/01/
+SN  - 0140-6701
+DO  - https://doi.org/10.1016/j.fueleneab.2026.06.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0140670126000184
+ER  - 
+
+TY  - JOUR
+T1  - Path analysis for effective fault localization in deep neural networks
+AU  - Hashemifar, Soroush
+AU  - Parsa, Saeed
+AU  - Kalaee, Akram
+JO  - Applied Soft Computing
+VL  - 171
+SP  - 112805
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2025.112805
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494625001164
+KW  - Spectrum-based fault Localization
+KW  - Neural pathway
+KW  - Deep neural networks
+KW  - Layer-wise relevance propagation
+KW  - Test data generation
+AB  - Deep learning has revolutionized numerous fields, yet the reliability of Deep Neural Networks (DNNs) remains a concern due to their complexity and data dependency. Traditional software fault localization methods, such as Spectrum-based Fault Localization (SBFL), have been adapted for DNNs but often fall short in effectiveness. These methods typically overlook the propagation of faults through neural pathways, resulting in less precise fault detection. Research indicates that examining neural pathways, rather than individual neurons, is crucial because issues in one neuron can affect its entire pathway. By investigating these interconnected pathways, we can better identify and address problems arising from the collective activity of neurons. To address this limitation, we introduce the NP-SBFL method, which leverages Layer-wise Relevance Propagation (LRP) to identify essential faulty neural pathways. Our method explores multiple fault sources to accurately pinpoint faulty neurons by analyzing their interconnections. Additionally, our multi-stage gradient ascent (MGA) technique, an extension of gradient ascent (GA), enables sequential neuron activation to enhance fault detection. We evaluated NP-SBFL-MGA on the well-established MNIST and CIFAR-10 datasets, comparing it to other methods like DeepFault and NP-SBFL-GA, as well as three neuron measures: Tarantula, Ochiai, and Barinel. Our evaluation utilized all training and test samples—60,000 for MNIST and 50,000 for CIFAR-10—and revealed that NP-SBFL-MGA significantly outperformed the baselines in identifying suspicious pathways and generating adversarial inputs. Notably, Tarantula with NP-SBFL-MGA achieved a remarkable 96.75 % fault detection rate compared to DeepFault’s 89.90 %. NP-SBFL-MGA also demonstrated comparable results to the baselines on additional benchmarks, highlighting a strong correlation between critical path coverage and the number of failed tests in DNN fault localization.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter Two - Machine learning for cyber security frameworks: a review
+AU  - Ogidan, Ezekiel T.
+AU  - Dimililer, Kamil
+AU  - Kirsal-Ever, Yoney
+A2  - Al-Turjman, Fadi
+BT  - Drones in Smart-Cities
+PB  - Elsevier
+SP  - 27
+EP  - 36
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 978-0-12-819972-5
+DO  - https://doi.org/10.1016/B978-0-12-819972-5.00002-1
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128199725000021
+KW  - machine learning
+KW  - cyber security
+AB  - Machine learning is an amazing tool that has been used in a lot of applications to automate processes and solve problems quickly, accurately, and efficiently. Machine learning has served as an all-inclusive field of study with its applications ranging from medicine, autonomous vehicles, image recognition and many more. The most popular areas that machine learning has been applied to are image recognition and natural language processing. With the new developments in technology, there have also been concerns regarding security. These concerns have motivated researchers and big tech companies to make efforts toward finding the best tools to ensure information security. In some recent research, machine learning and cyber security have been paired. Common cyber security tasks have been studied to find how the opportunities provided by machine learning can be leveraged to help provide more secure systems.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of autonomous driving frameworks and simulators
+AU  - Zhao, Hui
+AU  - Meng, Min
+AU  - Li, Xiuxian
+AU  - Xu, Jia
+AU  - Li, Li
+AU  - Galland, Stephane
+JO  - Advanced Engineering Informatics
+VL  - 62
+SP  - 102850
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2024.102850
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034624004981
+KW  - AD framework
+KW  - AD simulator
+KW  - Software modules
+KW  - End-to-end driving
+KW  - Safety and performance
+AB  - Since autonomous driving (AD) is one of the most critical problems in the automobile industry, it has garnered the interest of many academics in recent years. An AD framework or a simulator is used to simulate autonomous vehicles (AVs), it can test modules that an AV needs. There are a large number of researchers studying specific AD simulation tasks, but few studies of systematic AD frameworks and simulators exist. This study distinguishes the functions of AD frameworks and simulators, and it makes a deep study of them, helping promote AV development for researchers, enterprises, and developers. This paper reviews open-source and commercial AD frameworks and simulators, introducing and comparing their features, functionalities, and so on. Additionally, we analyze current research on open-source AD frameworks and simulators according to different applied algorithms and hardware studies and discuss efforts to improve their simulation performance. In the last part, this paper proposes promising research fronts for AD frameworks and simulators for the near future from the viewpoints of hardware deficiencies, AD algorithms, scenario generation, vehicle-to-everything, safety and performance, and co-simulation.
+ER  - 
+
+TY  - JOUR
+T1  - Artificial intelligence for industry 4.0: Systematic review of applications, challenges, and opportunities
+AU  - Jan, Zohaib
+AU  - Ahamed, Farhad
+AU  - Mayer, Wolfgang
+AU  - Patel, Niki
+AU  - Grossmann, Georg
+AU  - Stumptner, Markus
+AU  - Kuusk, Ana
+JO  - Expert Systems with Applications
+VL  - 216
+SP  - 119456
+PY  - 2023
+DA  - 2023/04/15/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2022.119456
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417422024757
+KW  - Industry 4.0
+KW  - artificial intelligence
+KW  - Machine Learning
+AB  - Many industry sectors have been pursuing the adoption of Industry 4.0 (I4.0) ideas and technologies, which promise to realize lean and just-in-time production through digitization and the use of smart machines. This shift is driven by technological advances, including Artificial Intelligence (AI) and machine learning, sensor networks and Internet of Things technologies, cloud computing, additive manufacturing, and the availability of large amounts of data that can be exploited by these technologies. However, the adoption of AI technologies for I4.0 varies considerably among industry sectors. This article complements broader reviews of I4.0 by examining the specific applications of IAI in several industry sectors, highlighting the issues and concerns encountered in and across different industry sectors, and discussing potential solutions that have been introduced along with opportunities and challenges for adoption. In this article, we review the literature to identify common themes and concerns related to the adoption of AI technologies in the context of I4.0 in several industry sectors. AI solutions are discussed in the context of an AI adoption pipeline that spans data collection, processing, model construction, and interpretation of results. Our findings indicate that although different industries share common issues, the adopted solutions are often specific to a particular industry sector, which may be difficult to transfer to other sectors. Moreover, industry sectors may pursue different adoption strategies due to varying experience and maturity of AI practices. These findings may inform managers, practitioners, and decision-makers who are involved in the adaptation of Industry 4.0 transformation in their respective industry sectors.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic testing of Advanced Driver-Assistance System (ADAS) simulation platforms: Lane Keeping Assist System (LKAS) case studies
+AU  - Iqbal, Muhammad
+AU  - Han, Jia Cheng
+AU  - Zhou, Zhi Quan
+AU  - Towey, Dave
+AU  - Chen, Tsong Yueh
+JO  - Information and Software Technology
+VL  - 155
+SP  - 107104
+PY  - 2023
+DA  - 2023/03/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2022.107104
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584922002130
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Metamorphic exploration
+KW  - Advanced Driver-Assistance System (ADAS)
+KW  - Lane Keeping Assist System (LKAS)
+KW  - Simulation platform
+AB  - Context:
+Simulation-based testing is essential when developing Advanced Driver-Assistance Systems (ADASs) and autonomous driving (AD) systems, producing fast, high-quality test results, at relatively low cost. Simulation testing relies on the quality of the ADAS simulation platform: If the simulation platform is faulty, then the simulation results may be incorrect, and hence useless. However, because of the lack of suitable test oracles — mechanisms to determine the correctness of the software output or behavior — it can be too difficult (or expensive) to verify or validate ADAS/AD simulation platforms, a situation known as the oracle problem.
+Objective:
+To alleviate the oracle problem and better understand ADAS simulation software.
+Methods:
+We develop geometric-transformation-based metamorphic testing approaches, and report on empirical studies conducted on the verification and validation (V&V) of three popular simulation platforms for ADAS development: Simulink, CarMaker and 51Sim-One Cloud. Our examination focused on the platforms’ Lane Keeping Assist Systems (LKASs).
+Results:
+When tested with ordinary (traditional) test cases, no issues were identified on any simulation platform. However, after applying geometric-transformation-based metamorphic testing, issues were revealed, some of which were later confirmed by the MATLAB and IPG Automotive teams. To the best of our knowledge, this paper is the first to report on real bugs and issues in ADAS simulation platforms.
+Conclusion:
+Our research shows the simplicity, effectiveness and applicability of the proposed approach for ADAS simulation testing. This paper also provides successful examples of incorporating metamorphic testing into the testing of ADAS standards and protocols, and shows how practitioners can design effective metamorphic relations (MRs) inspired by using the symmetry metamorphic relation pattern.
+ER  - 
+
+TY  - JOUR
+T1  - Security through the eyes of AI: How visualization is shaping malware detection
+AU  - Brosolo, Matteo
+AU  - K. A., Asmitha
+AU  - Conti, Mauro
+AU  - K. A., Rafidha Rehiman
+AU  - K. P., Muhammed Shafi
+AU  - Nicolazzo, Serena
+AU  - Nocera, Antonino
+AU  - P., Vinod
+JO  - Computer Science Review
+VL  - 61
+SP  - 100914
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 1574-0137
+DO  - https://doi.org/10.1016/j.cosrev.2026.100914
+UR  - https://www.sciencedirect.com/science/article/pii/S1574013726000237
+KW  - Visualization-based malware detection
+KW  - Neural networks
+KW  - Adversarial attack
+KW  - Concept drift
+KW  - Explainability
+AB  - Malware, a persistent cybersecurity threat, increasingly targets interconnected digital systems such as desktop, mobile, and IoT platforms through sophisticated attack vectors. By exploiting these vulnerabilities, attackers compromise the integrity and resilience of modern digital ecosystems. To address this risk, security experts actively employ machine learning or deep learning-based strategies, integrating static, dynamic, or hybrid approaches to categorize malware instances. Despite their advantages, these methods have inherent drawbacks, and malware variants persistently evolve with increased sophistication, necessitating advancements in detection strategies. Visualization-based techniques are emerging as an alternative representation strategy that enables machine learning–based detection and classification across platforms such as desktop, mobile, IoT, and distributed systems, as well as through the analysis of network packet capture files. By transforming malware artifacts into visual representations, these approaches expose structural patterns that are often regarded as intuitively interpretable and can be further analyzed using explainable AI methods. In this comprehensive survey of more than 100 high-quality research articles, we evaluate existing visualization-based approaches applied to malware detection and classification. As a first contribution, we propose a new all-encompassing taxonomy to study the landscape of visualization-based malware detection techniques. Within this taxonomy, we systematically analyze state-of-the-art approaches across the critical stages of the malware detection pipeline. By examining not only the individual techniques but also how they are combined to produce the final solution, we shed light on the main challenges in visualization-based approaches and provide insights into the advancements and potential future directions in this critical field.
+ER  - 
+
+TY  - JOUR
+T1  - Feature-filter: Detecting adversarial examples by filtering out recessive features
+AU  - Liu, Hui
+AU  - Zhao, Bo
+AU  - Ji, Minzhi
+AU  - Peng, Yuefeng
+AU  - Guo, Jiabao
+AU  - Liu, Peng
+JO  - Applied Soft Computing
+VL  - 124
+SP  - 109027
+PY  - 2022
+DA  - 2022/07/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2022.109027
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494622003374
+KW  - Deep neural networks
+KW  - Adversarial example
+KW  - Dominant features
+KW  - Recessive features
+KW  - Discrete cosine transform
+AB  - Deep neural networks (DNNs) have achieved state-of-the-art performance in numerous tasks involving complex analysis of raw data, such as self-driving systems and biometric recognition systems. However, recent works have shown that DNNs are under threat from adversarial example attacks. The adversary can easily change the outputs of DNNs by adding small well-designed perturbations to inputs. Adversarial example detection is fundamental for robust DNN-based services. From a human-centric perspective, this paper divides image features into dominant features comprehensible to humans and recessive features incomprehensible to humans yet exploited by DNNs. Based on this perspective, the paper proposes a new viewpoint that imperceptible adversarial examples are the product of recessive features misleading neural networks, and that the adversarial attack enriches these recessive features. The imperceptibility of the adversarial examples indicates that the perturbations enrich recessive features but hardly affect dominant features. Therefore, adversarial examples are sensitive to filtering out recessive features, while benign examples are immune to such operations. Inspired by this idea, we propose a label-only adversarial detector that is referred to as a feature-filter. The feature-filter utilizes the discrete cosine transform (DCT) to approximately separate recessive features from dominant features and obtain a filtered image. A comprehensive user study demonstrates that the DCT-based filter can reliably filter out recessive features from the test image. By comparing only the DNN’s prediction labels on the input and its filtered version, the feature-filter can detect imperceptible adversarial examples in real time with high accuracy and few false-positives.
+ER  - 
+
+TY  - JOUR
+T1  - MT-Nod: Metamorphic testing for detecting non-optimal decisions of autonomous driving systems in interactive scenarios
+AU  - Yang, Zhen
+AU  - Huang, Song
+AU  - Wang, Xingya
+AU  - Bai, Tongtong
+AU  - Wang, Yang
+JO  - Information and Software Technology
+VL  - 180
+SP  - 107659
+PY  - 2025
+DA  - 2025/04/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2024.107659
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584924002647
+KW  - Autonomous driving systems
+KW  - Decision optimality
+KW  - Metamorphic testing
+KW  - Scenario generation
+KW  - Software quality
+AB  - Context:
+Autonomous driving technology advances into daily life, with expectations for autonomous driving systems (ADSs) to make optimal, human-like decisions. However, ADSs often exhibit “unintelligent” behaviors like inefficient path choices, significantly impacting travel efficiency and potentially causing delays. Therefore, testing the decision optimality of ADSs is critically urgent. However, the testing process faces a significant “testing oracle” problem, and current methods overlook behavior interactions, which do not reflect real-world traffic scenarios.
+Objective:
+To assess the performance and reliability of ADSs in optimal decision-making, mitigate test oracle problems, and detect non-optimal decisions without calculating the optimal path.
+Method:
+This paper proposes a metamorphic testing method for optimal decision-making in autonomous driving under interactive scenarios, MT-Nod. Our method introduces a novel metamorphic relation to evaluate the optimality of path directions, along with a follow-up scenario generation method. The scenario generation method includes mutation points selection based on key behaviors, scenario mutation based on behavioral interactions, and road accessibility assessment, to generate scenarios with dynamic interactions. Additionally, a scenario scheduling strategy is designed to prioritize and schedule scenarios based on the priority of mutation points.
+Results:
+We evaluate MT-Nod extensively on the advanced Apollo ADS. Across four source scenarios, it generates 69.3 non-optimal decision scenarios (NoDSs), classified into eight types. Compared to baselines, MT-Nod efficiently produces and detects a greater variety and quantity of NoDSs.
+Conclusion:
+The proposed method for optimal decision testing under interactive scenarios, MT-Nod, effectively detects non-optimal decisions of ADSs. These “unintelligent” behaviors are crucial for enhancing the performance and reliability of ADSs.
+ER  - 
+
+TY  - JOUR
+T1  - Interpol review of digital evidence for 2019–2022
+AU  - Reedy, Paul
+JO  - Forensic Science International: Synergy
+VL  - 6
+SP  - 100313
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 2589-871X
+DO  - https://doi.org/10.1016/j.fsisyn.2022.100313
+UR  - https://www.sciencedirect.com/science/article/pii/S2589871X22000985
+ER  - 
+
+TY  - JOUR
+T1  - The internet of modular robotic things: Issues, limitations, challenges, & solutions
+AU  - Yaacoub, Jean-Paul A.
+AU  - Noura, Hassan N.
+AU  - Piranda, Benoit
+JO  - Internet of Things
+VL  - 23
+SP  - 100886
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2023.100886
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660523002093
+KW  - Modular robotics
+KW  - Modular self-reconfigurable robotics
+KW  - Soft robotics
+KW  - Self-reconfiguration
+KW  - Swarmanoids
+KW  - IoT security
+KW  - IoMRT
+KW  - Swarm robotics
+KW  - Modular autonomous warfare
+KW  - Counter-terrorism
+AB  - The world is becoming more digitised with the rise of modular robotic systems. Therefore, with the increasing demands and needs for robotics, the modular robotic domain was introduced as an essential key part of Internet-of-Things (IoT). Modular self-configurable robotic systems (E.g. swarms) are classed as “smart” autonomous machines with kinematic properties, defined by a set of interconnected links, modules and algorithms to achieve the required three-dimensional (3D) or two-dimensional (2D) complex shape or hierarchical structure. Due to its “intelligent” concept, it beame suitable for its deployment in the Internet of Robotic Things (IoRT) domain. Thus, becoming a key part of it and establishing itself as the newly revolutionised Internet of Modular Robotic Things (IoMRT). This paper presents a survey that highlights and discusses this novel IoMRT concept that focuses on self-reconfigurable modular robots and robotic systems by discussing their criteria, characteristics, architecture, and design. The security, safety, and privacy aspects are also presented and discussed, making it among the first papers to focus on this topic and its future. Moreover, the main drawbacks and challenges are also highlighted, while the already available solutions are also presented and analysed. A brief analysis regarding each solution is also presented with an insight into their future work. Additionally, more work was presented regarding the security aspect(s) of modular robotic systems to protect them from possible cyber or/and physical attacks. Thus, covering all possible aspects of the IoMRT.
+ER  - 
+
+TY  - JOUR
+T1  - Testing and verification of neural-network-based safety-critical control software: A systematic literature review
+AU  - Zhang, Jin
+AU  - Li, Jingyue
+JO  - Information and Software Technology
+VL  - 123
+SP  - 106296
+PY  - 2020
+DA  - 2020/07/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106296
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920300471
+KW  - Software testing and verification
+KW  - Neural network
+KW  - Safety-critical control software
+KW  - Systematic literature review
+AB  - Context: Neural Network (NN) algorithms have been successfully adopted in a number of Safety-Critical Cyber-Physical Systems (SCCPSs). Testing and Verification (T&V) of NN-based control software in safety-critical domains are gaining interest and attention from both software engineering and safety engineering researchers and practitioners. Objective: With the increase in studies on the T&V of NN-based control software in safety-critical domains, it is important to systematically review the state-of-the-art T&V methodologies, to classify approaches and tools that are invented, and to identify challenges and gaps for future studies. Method: By searching the six most relevant digital libraries, we retrieved 950 papers on the T&V of NN-based Safety-Critical Control Software (SCCS). Then we filtered the papers based on the predefined inclusion and exclusion criteria and applied snowballing to identify new relevant papers. Results: To reach our result, we selected 83 primary papers published between 2011 and 2018, applied the thematic analysis approach for analyzing the data extracted from the selected papers, presented the classification of approaches, and identified challenges. Conclusion: The approaches were categorized into five high-order themes, namely, assuring robustness of NNs, improving the failure resilience of NNs, measuring and ensuring test completeness, assuring safety properties of NN-based control software, and improving the interpretability of NNs. From the industry perspective, improving the interpretability of NNs is a crucial need in safety-critical applications. We also investigated nine safety integrity properties within four major safety lifecycle phases to investigate the achievement level of T&V goals in IEC 61508-3. Results show that correctness, completeness, freedom from intrinsic faults, and fault tolerance have drawn most attention from the research community. However, little effort has been invested in achieving repeatability, and no reviewed study focused on precisely defined testing configuration or defense against common cause failure.
+ER  - 
+
+TY  - JOUR
+T1  - Identification of quartz cement in sandstone through deep learning segmentation of electron microscopy images
+AU  - Carbonari, R.
+AU  - Emmanuel, S.
+AU  - Day-Stirrat, R.J.
+JO  - Geoenergy Science and Engineering
+VL  - 233
+SP  - 212529
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 2949-8910
+DO  - https://doi.org/10.1016/j.geoen.2023.212529
+UR  - https://www.sciencedirect.com/science/article/pii/S2949891023011168
+AB  - Quartz cementation is a crucial factor in controlling the petrophysical properties of sandstone reservoirs. However, reliable identification of sandstone cementation often requires petrographic analysis of rock thin sections using a combination of optical light microscopy, backscattered electron (BSE), and cathodoluminescence (CL) images. This process is currently carried out manually and is both costly and time consuming. In this study, we present the first attempt to automate this process by identifying sandstone cement through convolutional neural networks (CNNs). We used a combination of BSE and CL images acquired from sandstone thin sections sourced from formations in the US, Israel, and the Netherlands. For each image pair we created a labeled mask with 4 classes: (i) quartz grains; (ii) quartz cement; (iii) porosity; and (iv) Other phases. We developed a U-Net with a total of 10 layers: 5 layers for the contracting path and 5 layers for the expansive path. The model is trained to predict the segmentation mask for a given input of paired BSE and CL images. A high level of accuracy is achieved for quartz grains (91%), quartz cement (78%), and porosity (95%). By contrast, the Other phase class was poorly predicted due to a combination of mineral heterogeneity and low representation. Our results indicate that Deep Learning algorithms provide a promising avenue for the automation of quartz cement detection in sandstone images.
+ER  - 
+
+TY  - JOUR
+T1  - Effectiveness of symmetric metamorphic relations on validating the stability of code generation LLM
+AU  - Chan, Pak Yuen Patrick
+AU  - Keung, Jacky
+AU  - Yang, Zhen
+JO  - Journal of Systems and Software
+VL  - 222
+SP  - 112330
+PY  - 2025
+DA  - 2025/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112330
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224003741
+KW  - Metamorphic testing
+KW  - Metamorphic relation
+KW  - True satisfaction
+KW  - Large language model
+KW  - Code generation
+AB  - Pre-trained large language models (LLMs) are increasingly used in software development for code generation, with a preference for private LLMs over public ones to avoid the risk of exposing corporate secrets. Validating the stability of these LLMs’ outputs is crucial, and our study proposes using symmetric Metamorphic Relations (MRs) from Metamorphic Testing (MT) for this purpose. Our study involved an empirical experiment with ten LLMs (eight private and two public) and two publicly available datasets. We defined seven symmetric MRs to generate “Follow-up” datasets from “Source” datasets for testing. Our evaluation aimed to detect violations (inconsistent predictions) between “Source” and “Follow-up” datasets and assess the effectiveness of MRs in identifying correct and incorrect non-violated predictions from ground truths. Results showed that one public and four private LLMs did not violate “Case transformation of prompts” MR. Furthermore, effectiveness and performance results indicated that proposed MRs are effective tools for explaining the instability of LLM's outputs by “Case transformation of prompts”, “Duplication of prompts”, and “Paraphrasing of prompts”. The study underscored the importance of enhancing LLMs’ semantic understanding of prompts for better stability and highlighted potential future research directions, including exploring different MRs, enhancing semantic understanding, and applying symmetry to prompt engineering.
+ER  - 
+
+TY  - JOUR
+T1  - Metamorphic Testing of Multimodal Human Trajectory Prediction
+AU  - Spieker, Helge
+AU  - Lazaar, Nadjib
+AU  - Gotlieb, Arnaud
+AU  - Belmecheri, Nassim
+JO  - Information and Software Technology
+VL  - 188
+SP  - 107890
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2025.107890
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584925002290
+KW  - Software testing
+KW  - Metamorphic testing
+KW  - Human Trajectory Prediction
+KW  - Machine learning
+KW  - Stochastic systems
+AB  - Context:
+Predicting human trajectories is crucial for the safety and reliability of autonomous systems, such as automated vehicles and mobile robots. However, rigorously testing the underlying multimodal Human Trajectory Prediction (HTP) models, which typically use multiple input sources (e.g., trajectory history and environment maps) and produce stochastic outputs (multiple possible future paths), presents significant challenges. The primary difficulty lies in the absence of a definitive test oracle, as numerous future trajectories might be plausible for any given scenario.
+Objectives:
+This research presents the application of Metamorphic Testing (MT) as a systematic methodology for testing multimodal HTP systems. We address the oracle problem through metamorphic relations (MRs) adapted for the complexities and stochastic nature of HTP.
+Methods:
+We present five MRs, targeting transformations of both historical trajectory data and semantic segmentation maps used as an environmental context. These MRs encompass: (1) label-preserving geometric transformations (mirroring, rotation, rescaling) applied to both trajectory and map inputs, where outputs are expected to transform correspondingly. (2) Map-altering transformations (changing semantic class labels, introducing obstacles) with predictable changes in trajectory distributions. We propose probabilistic violation criteria based on distance metrics between probability distributions, such as the Wasserstein or Hellinger distance.
+Results:
+The empirical evaluation on a popular HTP model called Y-net demonstrated the feasibility and effectiveness of TrajTest on this dataset. For label-preserving MRs, the oracle-less Wasserstein violation criterion identified violations with statistically significant agreement relative to ground-truth-dependent metrics, confirming its utility. Map-altering MRs successfully triggered expected changes, such as statistically significant decreases in path probabilities over areas made less walkable or obstacle avoidance.
+Conclusion:
+This study introduces TrajTest, a MT framework for the oracle-less testing of multimodal, stochastic HTP systems. It allows for assessment of model robustness against input transformations and contextual changes without reliance on ground-truth trajectories.
+ER  - 
