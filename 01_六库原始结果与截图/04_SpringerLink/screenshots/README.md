@@ -1,8 +1,10 @@
-# 04 SpringerLink · 结果页截图（screenshots）
+# 04 SpringerLink — result-page screenshots (screenshots)
 
-13 张截图，一组一张，与 `../` 下 13 个 CSV 对应。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-| 编号 | 截图文件 | 条数 | 截图日期 |
+13 screenshots, one per search, matching the 13 CSVs in `../`.
+
+| ID | Screenshot | Records | Captured |
 |---|---|---:|---|
 | C01 | `Springer_C01_第01页_总结果_2026-11-26.png` | 88 | 11-26 |
 | C02 | `Springer_C02_无人机_正式结果页_2026-11-30.png` | 24 | 11-30 |
@@ -18,11 +20,11 @@
 | S05 | `Springer_S05_控制与端到端_总结果_2026-11-29.png` | 17 | 11-29 |
 | E00 | `Springer_E00_方法补漏_总结果_2026-11-29.png` | 10 | 11-29 |
 
-合计 333 条。
+Total: 333 records.
 
-## 怎么用
+## How to use
 
-- **一组一图，图上的结果总数即该组条数**——SpringerLink 的检索结果页会显示总数，所以这 13 张图是本库「命中 = 保存」的直接佐证（本库无超期剔除）。
-- 命名里 `正式结果页` 与 `总结果` 只是两种截图时机（提交检索式后的正式结果页 / 顶部总览），含义相同，不必区分。
-- C02–C05、S01、S04 这些「检索结果整理」组的截图尤其重要：它们的 CSV 是从页面整理的，没有原生导出可对照，截图是唯一的一手依据。
-- 截图不替代 HTML 快照：HTML 保留完整结果列表，截图只保留头部与首屏若干条。
+- **One image per search; the total on the page is that search's record count.** SpringerLink's result page shows the total, so these 13 images are direct evidence that hits equal saved records in this database (nothing was removed as late).
+- `正式结果页` and `总结果` only distinguish two capture moments (the formal result page after submitting, vs the overview at the top); they mean the same thing.
+- For the "page transcription" searches (C02–C05, S01, S04) the screenshots matter most: their CSVs were assembled from the page, with no native export to compare against, so the screenshot is the only primary evidence.
+- Screenshots do not replace the HTML snapshots: the HTML holds the complete result list, while a screenshot holds the header and the first screenful.

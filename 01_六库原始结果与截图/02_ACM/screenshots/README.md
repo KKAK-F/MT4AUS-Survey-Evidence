@@ -1,8 +1,10 @@
-# 02 ACM · 结果页截图（screenshots）
+# 02 ACM — result-page screenshots (screenshots)
 
-13 张截图，一组一张，覆盖 ACM 全部 13 个检索组。编号与 `../` 下的 CSV 一一对应。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-| 编号 | 截图文件 | 页面命中 | 正式保存 |
+13 screenshots, one per search, covering all 13 ACM searches. IDs match the CSVs in `../`.
+
+| ID | Screenshot | Page hits | Saved |
 |---|---|---:|---:|
 | C01 | `ACM_C01_第02页_用户截图_2026-11-26.png` | 256 | 255 |
 | C02 | `ACM_C02_用户截图_2026-11-29.png` | 130 | 126 |
@@ -18,17 +20,17 @@
 | S05 | `ACM_S05_总结果_2026-11-30.jpg` | 62 | 62 |
 | E00 | `ACM_E00_总结果_2026-11-30.jpg` | 22 | 22 |
 
-## 命名与用途
+## Naming and purpose
 
-命名格式为 `ACM_<检索编号>_<主题>_<证据类型>_<日期>`，`总结果` 指该检索式的结果页顶部（含 Results 计数），`第02页` / `用户截图` 指额外补充的页面快照。
+Filenames follow `ACM_<search ID>_<topic>_<evidence type>_<date>`, where `总结果` is the top of the result page (including the Results count) and `第02页` / `用户截图` are supplementary page captures.
 
-用途有三个：
+They serve three purposes:
 
-1. 佐证「页面命中数」——日志里 ACM 的命中总数 1623 就是这 13 个数字之和。
-2. 解释「命中 vs 保存」的差：C01、C02、C06、S03a、S04 的差全是晚于 2026-10-31 的记录；S02 另有 5 条页边界重复与 9 条超期，详见 `../ACM_S02_处理说明_2026-11-30.md`。
-3. 为「CSV 是结构化整理而非原生导出」这一事实留下视觉对照：`rank` / `source_page` 两列可直接与截图上的排名对照。
+1. They evidence the **page hit counts** — the 1623 total in the search log is the sum of these 13 numbers.
+2. They explain **hits vs saved**: for C01, C02, C06, S03a and S04 the difference is entirely records past 2026-10-31; S02 additionally has 5 page-boundary duplicates and 9 late records, documented in `../ACM_S02_处理说明_2026-11-30.md`.
+3. They are the visual counterpart to the fact that the CSVs are transcriptions rather than native exports: `rank` and `source_page` can be matched against positions in these images.
 
-## 注意
+## Note
 
-- 截图上的 Results 数是**采集当时的实时值**。S02 的页面在 575 ↔ 574 之间波动过，本目录保存的是抓取时的那一版，最终计数按 574 记。
-- 截图不改变任何 CSV 或日志数字，只作证据。
+- The Results figure in a screenshot is the **live value at capture time**. S02's page oscillated between 575 and 574; the captured version is kept here, and the final count is recorded as 574.
+- Screenshots change no CSV or log number; they are evidence only.

@@ -1,14 +1,16 @@
-# 05 ScienceDirect · 结果页截图（screenshots）
+# 05 ScienceDirect — result-page screenshots (screenshots)
 
-13 张截图，13 个检索组一组一张，**无重复、无缺组**；另有 `SD_结果页截图_索引_2026-11-30.md` 逐组索引（含被移出的 2 张的说明）。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-| 编号 | 截图文件 | 对应结果文件 |
+13 screenshots, one per search, **no duplicates and no missing search**; plus `SD_结果页截图_索引_2026-11-30.md` with a per-search index (including why two other screenshots were moved out).
+
+| ID | Screenshot | Matching result files |
 |---|---|---|
-| C01 | `ScienceDirect_C01_总结果_筛选后_2026-11-26.png` | CSV 72 条 + RIS 72 条 |
+| C01 | `ScienceDirect_C01_总结果_筛选后_2026-11-26.png` | CSV 72 + RIS 72 |
 | C02 | `ScienceDirect_C02_UAV_总结果_2026-11-26.png` | CSV 26 + RIS 26 |
 | C03 | `ScienceDirect_C03_UGV_总结果_2026-11-26.png` | CSV 7 + RIS 7 |
 | C04 | `ScienceDirect_C04_AUV_总结果_2026-11-26.png` | CSV 1 + RIS 1 |
-| C05 | `ScienceDirect_C05_具身智能体_总结果_2026-11-26.png` | **0 命中，无 CSV / RIS** |
+| C05 | `ScienceDirect_C05_具身智能体_总结果_2026-11-26.png` | **0 hits, no CSV / RIS** |
 | C06 | `ScienceDirect_C06_无人系统与集群_总结果_2026-11-26.png` | CSV 25 + RIS 25 |
 | S01 | `ScienceDirect_S01_规划与预测_总结果_2026-11-26.png` | CSV 35 + RIS 35 |
 | S02 | `ScienceDirect_S02_导航与定位_总结果_2026-11-28.png` | CSV 76 + RIS 76 |
@@ -18,9 +20,9 @@
 | S05 | `ScienceDirect_S05_控制与端到端_总结果_2026-11-28.png` | CSV 27 + RIS 27 |
 | E00 | `ScienceDirect_E00_方法补漏_总结果_2026-11-28.png` | CSV 6 + RIS 6 |
 
-## 怎么用
+## How to use
 
-- 截图可辨认**检索式、年份筛选、结果总数与分页**，是「这个检索式当时返回多少」的凭证；逐条数据以原生 `.ris` 与结果表 CSV 为准。
-- **C05 的截图是唯一的 C05 证据**（0 命中，没有结果文件）。按协议零命中同样留证，不因无结果而删图。
-- 命名里的 `筛选后` 表示已应用年份筛选的正式结果页，与「加载中」页面不是一回事。被移出的 2 张（网络错误页、加载中页）不在本目录，原因见索引文件第 2 节。
-- 各组的命中数与保留数不在此另抄，以 `../../../00_检索日志.xlsx` 的 `检索式与范围` 工作表为唯一口径（SD 合计：原始保存 344，含 7 条超期；日期范围内 337）。
+- A screenshot lets you read off the **query, year filter, total hits and pagination** — the record of what a query returned at the time. Record-level data comes from the native `.ris` and the CSV.
+- **The C05 screenshot is the only C05 evidence** (0 hits, no result file). Zero-hit searches are documented under the protocol, never dropped for having no results.
+- `筛选后` in a filename means the formal result page with the year filter applied, not a loading page. The two excluded screenshots (network-error page, loading page) are not here; see section 2 of the index.
+- Hit and saved counts are not restated here: `../../../00_检索日志.xlsx`, sheet `检索式与范围`, is the single source (SD total: 344 saved including 7 late records; 337 within the window).

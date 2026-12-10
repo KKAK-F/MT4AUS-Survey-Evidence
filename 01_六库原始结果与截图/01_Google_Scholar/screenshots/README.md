@@ -1,10 +1,12 @@
-# 01 Google Scholar · 界面截图证据（screenshots）
+# 01 Google Scholar — interface screenshots (screenshots)
 
-本目录存放 13 组 Google Scholar 检索的**PoP 界面截图**，一组一张，与 `../` 下 13 个原始 CSV 一一对应。截图是**检索过程证据**，不作为数据源。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-## 文件清单
+13 PoP interface screenshots, one per search, matching the 13 raw CSVs in `../`. They are **process evidence**, not a data source.
 
-| 编号 | 截图文件 | 界面 Papers |
+## Files
+
+| ID | Screenshot | Papers shown |
 |---|---|---:|
 | C01 | `GS_C01_自动驾驶_PoP界面证据_2026-11-30.png` | 200 |
 | C02 | `GS_C02_无人机_PoP检索证据_2026-11-30.png` | 200 |
@@ -20,18 +22,18 @@
 | S05 | `GS_S05_运动控制_PoP界面证据_2026-11-30.png` | 200 |
 | E00 | `GS_E00_方法补漏_PoP界面证据_a_2026-11-30.png` | 200 |
 
-两份说明文件：
+Two companion notes:
 
-- `GS_PoP界面截图_索引_2026-11-30.md`：逐组对照表（界面 Papers vs CSV 行数）、三处口径的直接佐证、检索式词形差异提示、被排除的 2 张截图的原因。
-- `GS_PoP检索词提取_2026-12-07.md`：从截图中逐字提取的 13 组 Keywords 文本框内容，供与 `00_检索日志.xlsx` 的登记式比对。
+- `GS_PoP界面截图_索引_2026-11-30.md` — per-search cross-reference (Papers on screen vs CSV rows), direct support for the three caveats, notes on query wording differences, and why two screenshots were excluded.
+- `GS_PoP检索词提取_2026-12-07.md` — the 13 Keywords boxes transcribed verbatim from the screenshots, for comparison against the registered queries in `00_检索日志.xlsx`.
 
-## 能证明什么、不能证明什么
+## What these prove, and what they do not
 
-**能证明**：每组用的是哪条 Keywords 式、年份框是 `Years 0 – 2026`、上限是 `Maximum results 200`、当时保存了多少条（12 × 200 + 159 = 2559）、`Search date` 集中在 2026-11-24—11-25（C02 为返工后的 11-30）、以及 Citation metrics 里明显早于 2016 的出版年起点（这解释了 658 条早于 2016 为何在包内）。
+**They prove:** which Keywords string each group used, that the year box was `Years 0 – 2026`, that the cap was `Maximum results 200`, how many records were saved (12 × 200 + 159 = 2559), that `Search date` clusters on 2026-11-24–11-25 (C02 on 11-30 after a re-run), and that the citation-metrics publication years start well before 2016 — which is why 658 pre-2016 records exist in the package.
 
-**不能证明**：Google Scholar 页面的命中总数。截图里没有 `About N results`，所以不能据此填 `00_检索日志.xlsx` 的命中总数列，也不能把 200 / 159 当作页面命中数。
+**They do not prove** Google Scholar's page-level hit total. There is no `About N results` in these captures, so the search log's page-hits column cannot be filled from them, and 200 / 159 must not be treated as that number.
 
-## 两点留痕
+## Two things left on record
 
-- **被排除的 2 张**（`GS_E00_…_b_…`、`GS_C02_…` 返工前批次）按「同一检索式、同一批结果只留一张」的规则移出正式证据目录，未删除，原因见索引文件第 5 节。
-- **词形差异**：个别组的截图可视文字与登记检索式略有出入（C06 的 `"swarm robots"` vs 登记 `"swarm robotics"`、C03 的 `"grounded mobile robot"`、S03b 的连字符写法），索引文件第 4 节已逐条记为「待人工放大核对」，本轮未改动任何登记式或结果文件。
+- **Two excluded screenshots** (`GS_E00_…_b_…` and the pre-rerun `GS_C02_` batch) were moved out of the formal evidence set under the rule "one screenshot per query/result batch"; they were not deleted, and section 5 of the index explains why.
+- **Wording differences:** in a few groups the visible text differs slightly from the registered query (C06 `"swarm robots"` vs `"swarm robotics"`, C03 `"grounded mobile robot"`, hyphenation in S03b). Section 4 of the index records each as "to be checked at full magnification"; no registered query or result file was modified in this round.

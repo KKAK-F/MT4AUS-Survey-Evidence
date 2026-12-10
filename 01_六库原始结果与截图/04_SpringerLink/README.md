@@ -1,41 +1,43 @@
 # 04 SpringerLink
 
-SpringerLink 这一库共 **13 组、333 条**。检索走全站检索框，检索式为 `("metamorphic testing" OR "metamorphic relation") AND ("autonomous vehicle" OR "autonomous driving" OR …一致的前缀块… ) AND (该组主题词)`，年份筛选 2016—2026（站点只能按年筛，不能精确到 10 月 31 日，2026 年记录逐条按页面日期或 Crossref 核验）。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-## 文件清单
+SpringerLink contributes **13 searches, 333 records**. Searching used the site-wide search box with `("metamorphic testing" OR "metamorphic relation") AND ("autonomous vehicle" OR "autonomous driving" OR …shared prefix block…) AND (topic terms)`. The year filter runs 2016–2026 because the site filters by year only, not to the day; 2026 records were checked one by one against the page date or Crossref.
 
-| 文件 | 说明 |
+## Files
+
+| File | Description |
 |---|---|
-| 13 个 CSV | 11 列中文整理表：`数据库, 检索编号, 结果序号, 论文标题, 作者, 发表日期或年份, DOI, 原始链接, 结果页码, 摘要片段, 原始页面文件` |
-| 17 个 `xx_原始页面_第NN.html` | 结果页 HTML 快照，覆盖 C01（5 页）、C02（2 页）、C03、C04、C05、S01、S02（4 页）、S04（2 页） |
-| `screenshots/` | 13 张结果页截图（一组一张） |
+| 13 CSVs | 11-column table: `数据库, 检索编号, 结果序号, 论文标题, 作者, 发表日期或年份, DOI, 原始链接, 结果页码, 摘要片段, 原始页面文件` |
+| 17 `xx_原始页面_第NN.html` | Result-page HTML snapshots covering C01 (5 pages), C02 (2), C03, C04, C05, S01, S02 (4), S04 (2) |
+| `screenshots/` | 13 result-page screenshots |
 
-## 逐组对照
+## Per-search details
 
-| 编号 | 主题 | 条数 | 取数方式 | 原始页快照 |
+| ID | Topic | Records | Collection method | HTML pages |
 |---|---|---:|---|---:|
-| C01 | 自动驾驶 | 88 | 检索结果整理 | 5 页 |
-| C02 | 无人机 | 24 | 检索结果整理 | 2 页 |
-| C03 | 无人地面系统 | 9 | 检索结果整理 | 1 页 |
-| C04 | 自主水下系统 | 2 | 检索结果整理 | 1 页 |
-| C05 | 具身智能体 | 2 | 检索结果整理 | 1 页 |
-| C06 | 无人系统与集群 | 23 | **原生导出** | — |
-| S01 | 规划与预测 | 15 | 检索结果整理 | 1 页 |
-| S02 | 导航与定位 | 68 | **原生导出** | 4 页 |
-| S03a | 视觉感知(1) | 46 | **原生导出** | — |
-| S03b | 视觉感知(2) | 6 | **原生导出** | — |
-| S04 | 激光雷达与融合 | 23 | 检索结果整理 | 2 页 |
-| S05 | 控制与端到端 | 17 | **原生导出** | — |
-| E00 | 方法补漏 | 10 | **原生导出** | — |
-| | **合计** | **333** | 6 组原生导出（170 条）+ 7 组整理（163 条） | 17 |
+| C01 | Autonomous driving | 88 | page transcription | 5 |
+| C02 | UAV | 24 | page transcription | 2 |
+| C03 | Unmanned ground systems | 9 | page transcription | 1 |
+| C04 | Autonomous underwater systems | 2 | page transcription | 1 |
+| C05 | Embodied agents | 2 | page transcription | 1 |
+| C06 | Unmanned systems and swarms | 23 | **native export** | — |
+| S01 | Planning and prediction | 15 | page transcription | 1 |
+| S02 | Navigation and localisation | 68 | **native export** | 4 |
+| S03a | Perception (1) | 46 | **native export** | — |
+| S03b | Perception (2) | 6 | **native export** | — |
+| S04 | LiDAR and fusion | 23 | page transcription | 2 |
+| S05 | Control and end-to-end | 17 | **native export** | — |
+| E00 | Method variants | 10 | **native export** | — |
+| | **Total** | **333** | 6 native exports (170) + 7 transcriptions (163) | 17 |
 
-## 这一库的特点
+## Characteristics of this database
 
-1. **中英双轨。** 6 个组给了站点原生导出（列名与站点一致），7 个组是结果页整理表（列名统一为中文 11 列）。两种形态都存在，做批量解析时要按组的文件名区分：含「原生导出」的是原生，含「已获取」或「检索结果」的是整理。
-2. **2026 年记录全部逐条核验过日期**，无一超期：C02 4 条、C03 1 条、C04 1 条、C05 1 条、C06 6 条、S01 3 条、S02 16 条、S03a 11 条、S03b 2 条、S04 3 条、S05 9 条、E00 1 条（C01 的 2026 记录在整理时已排除 2026-11-01 及以后）。
-3. **HTML 快照不完全等于记录数。** 快照按页保存，只有部分组留了页快照；其中 `S02_原始页面_第02–04.html` 三个文件仅约 3 KB（未加载完整的占位响应），S02 的 68 条以原生导出与总结果页截图为准。
-4. **本库无超期记录**，所以 333 = 页面命中 = 保存数，没有「命中 vs 保留」的差额。
+1. **Two data paths.** Six searches have native site exports (column names as on the site); seven are unified 11-column transcriptions. To parse in bulk, split by filename: files containing 「原生导出」 are native, those containing 「已获取」or「检索结果」 are transcriptions.
+2. **All 2026 records were date-checked individually and none is late**: C02 4, C03 1, C04 1, C05 1, C06 6, S01 3, S02 16, S03a 11, S03b 2, S04 3, S05 9, E00 1 (C01 already excluded anything from 2026-11-01 onwards during transcription).
+3. **HTML snapshots do not equal record counts.** They are saved per page and only some searches have them; three of them (`S02_原始页面_第02.html`, `第03.html`, `第04.html`) are about 3 KB each — incomplete placeholder responses — so S02's 68 records rest on the native export and the result-page screenshot.
+4. **No late records in this database**, so 333 = page hits = saved, with no hit-vs-saved gap.
 
-## 下一步
+## Next
 
-库内去重见 `../../02_去重结果/04_SpringerLink_汇总_去重.xlsx`（333 → 107）。
+Within-database deduplication: `../../02_去重结果/04_SpringerLink_汇总_去重.xlsx` (333 → 107).

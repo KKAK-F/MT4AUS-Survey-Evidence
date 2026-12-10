@@ -1,77 +1,79 @@
-# 02 去重与初筛结果
+# 02 Deduplication and screening
 
-本目录承接 `01_六库原始结果与截图/` 的 5035 条原始命中，依次完成**库内去重 → 库间去重 → 题目/关键词初筛**，并附一份雪球候选池。四个阶段各自独立成文件，任何一步都可以单独核对，不需要回头改上游数据。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-## 计数链
+This folder takes the 5035 raw hits from `01_六库原始结果与截图/` through **within-database deduplication → cross-database deduplication → title/keyword screening**, and adds a snowballing candidate pool. Each stage is a separate file, so any one of them can be checked without touching the upstream data.
 
-| 步骤 | 文件 | 输入 → 输出 |
+## Count chain
+
+| Step | File | In → out |
 |---|---|---:|
-| 库内去重 | `01_Google_Scholar_汇总_去重.xlsx` | 2559 → 1934 |
-| 库内去重 | `02_ACM_汇总_去重.xlsx` | 1601 → 632 |
-| 库内去重 | `03_IEEE_汇总_去重.xlsx` | 154 → 81 |
-| 库内去重 | `04_SpringerLink_汇总_去重.xlsx` | 333 → 107 |
-| 库内去重 | `05_ScienceDirect_汇总_去重.xlsx` | 344 → 154 |
-| 库内去重 | `06_arXiv_汇总_去重.xlsx` | 44 → 31 |
-| **小计** | | **5035 → 2939**（减 2096） |
-| 库间去重 | `07_六库库间去重_汇总.xlsx` | **2939 → 2125**（合并 814 条重复） |
-| 题目初筛 | `08_题目关键词初筛_测试与AUS相关.xlsx` | 2125 中挑出 **137** 条候选，标注删除 41、保留 96 |
-| 雪球候选 | `09_snowrolling.xlsx` | 补充 **8** 篇初筛表里缺失的论文 |
+| Within-database | `01_Google_Scholar_汇总_去重.xlsx` | 2559 → 1934 |
+| Within-database | `02_ACM_汇总_去重.xlsx` | 1601 → 632 |
+| Within-database | `03_IEEE_汇总_去重.xlsx` | 154 → 81 |
+| Within-database | `04_SpringerLink_汇总_去重.xlsx` | 333 → 107 |
+| Within-database | `05_ScienceDirect_汇总_去重.xlsx` | 344 → 154 |
+| Within-database | `06_arXiv_汇总_去重.xlsx` | 44 → 31 |
+| **Subtotal** | | **5035 → 2939** (2096 removed) |
+| Cross-database | `07_六库库间去重_汇总.xlsx` | **2939 → 2125** (814 merged) |
+| Screening | `08_题目关键词初筛_测试与AUS相关.xlsx` | **137** candidates out of 2125; 41 marked for removal, 96 retained |
+| Snowballing | `09_snowrolling.xlsx` | **8** papers missing from the screening sheet |
 
-## 文件说明
+## Files
 
-### 01–06 库内去重
+### 01–06 within-database deduplication
 
-六个库各一个工作簿，版式与 `01_六库原始结果与截图/` 的库级汇总表完全一致（第 1–4 行是标题/空行，第 5 行表头，第 6 行起记录），只是**只保留判重后的唯一行**。因此：
+One workbook per database, in the same layout as the per-database aggregates in `01_六库原始结果与截图/` (rows 1–4 title/blank, row 5 header, records from row 6), but **only the unique rows survive**. Consequently:
 
-- 记录数 = 总行数 − 5；
-- 判重针对**同一个库内跨检索组**重复出现的同一篇论文（13 个主题组的关键词彼此有交集，同一篇论文常同时命中 2–3 个组）；
-- 这些工作簿**没有附带判重键列**（不像 07 那样能还原每一次合并），判重口径为归一化题名（小写、去标点、压空格）。若需逐条追查某条为什么被合并，只能回到 `01_六库原始结果与截图/` 的对应组原始文件按题名反查。
+- record count = total rows − 5;
+- deduplication targets the same paper appearing in **several topic groups of the same database** (the 13 groups' terms overlap, so a paper often hits two or three groups);
+- these workbooks **carry no dedup-key column** (unlike `07`, which lets you reconstruct every merge); the criterion is a normalised title (lower-cased, punctuation stripped, whitespace collapsed). To find out why a specific record was merged away, go back to the per-search file under `01_六库原始结果与截图/` and search by title.
 
-### 07 库间去重
+### 07 cross-database deduplication
 
-`07_六库库间去重_汇总.xlsx` 是 2939 条库内唯一记录再做**跨库合并**的结果，2125 条唯一记录。除六库各自的原始列（按库加了前缀，如 `Google Scholar | Title`）之外，新增 8 列判重证据：
+`07_六库库间去重_汇总.xlsx` merges the 2939 within-database unique records **across databases**, leaving 2125. Besides each database's original columns (prefixed by database, e.g. `Google Scholar | Title`) it adds 8 evidence columns:
 
-| 列 | 含义 |
+| Column | Meaning |
 |---|---|
-| `库间去重依据` | 判同所用字段（题名） |
-| `库间去重键` | 归一化后的题名字符串 |
-| `库间重复组ID` | 同一重复组的编号，如 `G000001` |
-| `库间重复记录数` | 该组共有几条（2 即一次合并） |
-| `库间保留` | 是否为本组保留记录（`是` / 空） |
-| `合并来源数据库` / `合并来源文件` / `合并记录ID清单` | 被合并掉的那几条来自哪里，如 `M000001; M001999` |
+| `库间去重依据` | Field used for matching (title) |
+| `库间去重键` | The normalised title string |
+| `库间重复组ID` | Duplicate-group ID, e.g. `G000001` |
+| `库间重复记录数` | Records in the group (2 = one merge) |
+| `库间保留` | Whether this is the kept record of the group (`是` / empty) |
+| `合并来源数据库` / `合并来源文件` / `合并记录ID清单` | Where the merged-away records came from, e.g. `M000001; M001999` |
 
-所以同一个 `库间重复组ID` 下的多行就是「同一篇论文被两个库各抓一次」的完整证据：保留行带 `是`，其余行的 `合并记录ID清单` 指向被保留的那条。
+So all rows sharing one `库间重复组ID` are the full evidence of "the same paper captured by two databases": the kept row is flagged `是`, and the other rows' `合并记录ID清单` points to it.
 
-### 08 题目关键词初筛
+### 08 title/keyword screening
 
-`08_题目关键词初筛_测试与AUS相关.xlsx` 从 2125 条里挑出 **137 条**与「MT × AUS」主题相关的候选，逐条给出：
+`08_题目关键词初筛_测试与AUS相关.xlsx` draws **137** candidates related to "MT × AUS" out of the 2125, and gives each one:
 
-- `删除原因`：人工判定，41 条有值、96 条留空（留空即保留）。原因类型包括 `不是MT`（15）、`不是AUS` / `对象不是AUS` / `无关AUS`（9）、`无法下载`（4）、`论文质量差` / `我感觉质量不算好，请师兄判断一下`（4）、`有正式版本，这是arkiv`、`综述`、`fuzzing`、`进化算法`、`没有蜕变 ME`、`潮汐分析预测软件` 等；
-- `标题中文翻译` 与 `关键词`：为后续分类准备的中文标注，翻译由整理者完成，不取自原文；
-- 其余列沿用 07 的字段，可直接回溯到某个库的某一行。
+- `删除原因`: human judgement — 41 rows filled, 96 empty (empty = retained). Reason types include `不是MT` (not MT, 15), `不是AUS` / `对象不是AUS` / `无关AUS` (9), `无法下载` (cannot download, 4), `论文质量差` / `我感觉质量不算好，请师兄判断一下` (poor quality, 4), plus `有正式版本，这是arkiv`, `综述`, `fuzzing`, `进化算法`, `没有蜕变 ME`, `潮汐分析预测软件`, and others;
+- `标题中文翻译` and `关键词`: Chinese annotations prepared for classification — the translations are the compiler's, not taken from the source;
+- all other columns come from `07`, so any row traces back to a specific database record.
 
-137 条的来源分布：Google Scholar 93、IEEE Xplore 42、ACM 2。**注意 137 不等于 2125 的筛选结果覆盖率**——这一阶段只挑出「初筛候选」，不做全量逐条判定，未进入 08 的 1988 条视为在题名/关键词层面即不相关。
+Candidate sources: Google Scholar 93, IEEE Xplore 42, ACM 2. **Note that 137 is not a screening result over all 2125** — this stage only pulls out candidates for review; the 1988 records not in `08` are treated as irrelevant at title/keyword level.
 
-### 09 雪球候选池
+### 09 snowballing candidate pool
 
-`09_snowrolling.xlsx` 收录「9.22 手工清单里有、初筛表里没有」的论文，作为后续前向/后向引文滚动的起点：
+`09_snowrolling.xlsx` holds the papers present in the 2026-09-22 manual list but absent from the screening sheet, as seeds for forward/backward snowballing:
 
-- 工作表 `snowrolling`：8 条候选，13 列（标题、中文翻译、作者、年份、期刊/会议、DOI、链接、OpenAlex 被引次数、MT 分类、判定理由、文章简介、备注）；
-- 工作表 `说明`：比对口径与元数据来源的完整交代——比对对象 A 是 9.22 清单的 98 篇、B 是初筛表的 137 条；标题归一化后完全相等判同，弱匹配阈值 0.93，98 篇中 90 篇已在 B 中，剩下 8 篇即本表；元数据取自 OpenAlex（题名相似度 ≥ 0.90 才采用），被引次数为 2026-12-10 抓取；
-- 1 条链路未闭合：9.22 清单第 76 行（UAV 目标检测模糊测试，ICAS 2024）OpenAlex 无记录、无 DOI，留空待人工补。
+- sheet `snowrolling`: 8 candidates, 13 columns (title, Chinese translation, authors, year, venue, DOI, link, OpenAlex citation count, MT label, rationale, summary, notes);
+- sheet `说明`: the full account of the comparison and metadata sources — set A is the 98 papers of the 09-22 list, set B the 137 screening candidates; exact match after title normalisation, weak-match threshold 0.93; 90 of the 98 were already in B, and the remaining 8 form this sheet; metadata from OpenAlex (accepted at title similarity ≥ 0.90), citation counts as of 2026-12-10;
+- one chain is still open: row 76 of the 09-22 list (UAV object-detection fuzzing, ICAS 2024) has no OpenAlex record and no DOI, left blank for manual completion.
 
-## 从 2125 到最终的 97 篇
+## From 2125 to the final 97
 
-`08` 的 137 条候选在后续评审中收敛为 97 篇终稿（`../10_最终结果.xlsx`、`../10_论文分类.xlsx`，两个文件记录 ID 完全一致）。终稿与 `08` 的 96 条保留列表之间有 **3 处记录级差异**，均为人工在边界上的二次判断：
+The 137 candidates in `08` converge to 97 final papers (`../10_最终结果.xlsx`, `../10_论文分类.xlsx`, with identical record IDs). Between the final set and the 96 retained rows of `08` there are **3 record-level differences**, all boundary calls made by hand:
 
-- `M000001`（Metamorphic fuzz testing of autonomous vehicles）未进入终稿；
-- `M000009`（DeepRoad，arXiv 版，`08` 标注「有正式版本，这是arkiv」）仍进入终稿；
-- `M000093`（Search-Based Metamorphic Testing of Vision-Language Models in Autonomous Underwater…，`08` 标注「水下AUS！！！！2026」）仍进入终稿。
+- `M000001` (Metamorphic fuzz testing of autonomous vehicles) did not make the final set;
+- `M000009` (DeepRoad, arXiv version, marked `有正式版本，这是arkiv` in `08`) is in the final set;
+- `M000093` (Search-Based Metamorphic Testing of Vision-Language Models in Autonomous Underwater…, marked `水下AUS！！！！2026` in `08`) is in the final set.
 
-差异原因不完全写在表里，逐条以 `10_最终结果.xlsx` 为准；这批边界判断建议在正式投稿前再确认一次。
+The reasons are not fully recorded in the tables; the final set is authoritative record by record. These three boundary calls are worth confirming once more before submission.
 
-## 口径提示
+## Notes
 
-1. **两级去重都不合并版本关系。** arXiv 预印本与正式发表版各自算一条，版本判断留到初筛的「删除原因」列，避免在去重阶段不可逆地丢掉信息。
-2. **去重只按题名，不按 DOI。** 因此会出现「同一篇论文因题名写法不同而未被合并」或「不同论文因题名相同而被合并」的极端个例；07 的重复组列可以逐组复核。
-3. **本阶段不删任何上游文件。** 5035 条原始记录与 2939 条库内唯一记录都完整保留，2125 条是在其上叠加的合并视图。
+1. **Neither deduplication level merges versions.** An arXiv preprint and the published paper count as two records, with version judgement deferred to the `删除原因` column, so that information cannot be irreversibly lost during deduplication.
+2. **Deduplication uses titles only, not DOIs.** Extremes are therefore possible — the same paper surviving because its title is spelled differently, or different papers merged because their titles coincide. The duplicate-group columns in `07` allow group-by-group review.
+3. **No upstream file is deleted at this stage.** All 5035 raw records and all 2939 within-database unique records remain; the 2125 is a merged view layered on top.

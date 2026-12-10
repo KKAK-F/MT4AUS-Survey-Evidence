@@ -1,8 +1,10 @@
-# 03 IEEE · 结果页截图（screenshots）
+# 03 IEEE — result-page screenshots (screenshots)
 
-15 张截图：13 个检索组各 1 张总结果页，另加 2 张补充证据。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-| 编号 | 截图文件 | 页面显示 |
+15 screenshots: one result page per search (13), plus 2 supplementary captures.
+
+| ID | Screenshot | Shown on page |
 |---|---|---:|
 | C01 | `IEEE_C01_总结果_2026-11-26.png` | 73 |
 | C02 | `IEEE_C02_无人机_总结果_2026-11-26.png` | 14 |
@@ -17,13 +19,13 @@
 | S04 | `IEEE_S04_激光雷达与融合_总结果_2026-11-26.png` | 11 |
 | S05 | `IEEE_S05_控制与端到端_总结果_2026-11-26.png` | 1 |
 | E00 | `IEEE_E00_方法补漏_总结果_2026-11-26.png` | 3 |
-| — | `IEEE_示例检索总结果_用户提供_2026-11-26.jpg` | 检索式示例 |
-| — | `IEEE_S03b_交通信号识别_完整结果_2026-11-30.png` | 2（补录时重截） |
+| — | `IEEE_示例检索总结果_用户提供_2026-11-26.jpg` | example query |
+| — | `IEEE_S03b_交通信号识别_完整结果_2026-11-30.png` | 2 (re-captured on addition) |
 
-13 组之和 73+14+9+1+2+9+3+4+22+2+11+1+3 = **154**，与 CSV 行数逐组一致。
+The 13 searches sum to 73+14+9+1+2+9+3+4+22+2+11+1+3 = **154**, matching the CSV rows search by search.
 
-## 这些截图最该看什么
+## What to look at
 
-**看 Year 控件，而不是只看条数。** 截图里能直接看到每组的年份筛选面板状态：多数组的最早可选年显示 2018，S03b/S04/S05/E00 的 `Apply` 按钮是禁用的、面板自动带出 2017–2026 / 2019–2026 / 2017–2017 等范围。这正是 `../README.md` 里「年份筛选没能真正锁到 2016-01-01」的证据来源，也是本库不能宣称「精确时间窗」的原因。
+**Look at the Year control, not just the counts.** These captures show the year-filter panel state for each search: in most searches the earliest selectable year is 2018, and for S03b / S04 / S05 / E00 the `Apply` button is disabled while the panel auto-fills ranges such as 2017–2026, 2019–2026 or 2017–2017. That is the evidence behind "the year filter could not be locked to 2016-01-01" in `../README.md`, and the reason this database cannot claim an exact time window.
 
-次要用途：S03b 那 2 条在 2026-11-26 时只有截图（导出被登录表单拦住），2026-11-30 补录原生 CSV 后重截了「完整结果」，两张并存说明补录过程。
+Secondary purpose: S03b's 2 records existed only as a screenshot on 2026-11-26 (export was blocked by a login form); after the native CSV was added on 2026-11-30 the page was recaptured as "full results", and both are kept to document the sequence.

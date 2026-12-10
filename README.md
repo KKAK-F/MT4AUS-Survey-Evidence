@@ -1,100 +1,102 @@
-# MT4AUS 检索交付 · 证据包
+# MT4AUS Search Delivery — Evidence Package
 
-本仓库是「蜕变测试（Metamorphic Testing, MT）在自主 / 无人系统（Autonomous & Unmanned Systems, AUS）中的应用」综述的**文献检索与筛选证据包**。材料按「六库检索 → 库内去重 → 库间去重 → 题目初筛 → 分类标注」的阶段顺序组织，可以单独阅读；文中所有路径都指向包内文件，计数链中的每个数字都能用包内文件复算。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-- 检索截止：**2026-10-31**
-- 整理日期：2026-11-30（雪球候选表更新至 2026-12-10）
-- 交付范围：检索阶段全量原始结果，以及去重、初筛、分类的阶段性结果；不含质量评估与定量分析
+This repository is the literature-search and screening evidence package for a survey on **metamorphic testing (MT) for autonomous and unmanned systems (AUS)**. The material is organized along the pipeline — six-database search → within-database deduplication → cross-database deduplication → title screening → classification — and can be read on its own: every path below points inside the package, and every number in the count chain can be recomputed from the files here.
 
-## 计数链
+- Search cut-off: **2026-10-31**
+- Package date: 2026-11-30 (the snowballing sheet was updated on 2026-12-10)
+- Scope: the complete raw search results, plus the deduplication, screening and classification stages. Quality assessment and quantitative analysis are not included.
 
-| 阶段 | 数量 | 入口文件 |
+## Count chain
+
+| Stage | Records | Entry file |
 |---|---:|---|
-| 六库原始命中（未去重） | 5035 | `01_六库原始结果与截图/`（77 个正式结果：78 组中 ScienceDirect C05 零命中） |
-| 库内去重 | 2939 | `02_去重结果/01–06` |
-| 库间去重 | 2125 | `02_去重结果/07_六库库间去重_汇总.xlsx` |
-| 题目 / 关键词 / 文献类型初筛 | 137，其中标注删除 41、保留 96 | `02_去重结果/08_题目关键词初筛_测试与AUS相关.xlsx` |
-| 雪球（引文滚动）候选 | 8 | `02_去重结果/09_snowrolling.xlsx` |
-| 最终纳入并完成分类 | 97 | `10_最终结果.xlsx`、`10_论文分类.xlsx` |
+| Raw hits, six databases (not deduplicated) | 5035 | `01_六库原始结果与截图/` (77 result sets; ScienceDirect C05 returned zero hits) |
+| Within-database deduplication | 2939 | `02_去重结果/01`–`06` |
+| Cross-database deduplication | 2125 | `02_去重结果/07_六库库间去重_汇总.xlsx` |
+| Title / keyword / type screening | 137 candidates; 41 marked for removal, 96 retained | `02_去重结果/08_题目关键词初筛_测试与AUS相关.xlsx` |
+| Snowballing candidates | 8 | `02_去重结果/09_snowrolling.xlsx` |
+| Final set, fully classified | 97 | `10_最终结果.xlsx`, `10_论文分类.xlsx` |
 
-分库拆解：
+Breakdown:
 
-- 原始 5035 = Google Scholar 2559 + ACM 1601 + IEEE Xplore 154 + SpringerLink 333 + ScienceDirect 344 + arXiv 44
-- 库内去重 2939 = GS 1934 + ACM 632 + IEEE 81 + SpringerLink 107 + ScienceDirect 154 + arXiv 31（共减 2096 条）
-- 库间去重再合并 814 条 → 2125
-- 最终 97 篇来源：Google Scholar 55 + IEEE Xplore 42
+- Raw 5035 = Google Scholar 2559 + ACM 1601 + IEEE Xplore 154 + SpringerLink 333 + ScienceDirect 344 + arXiv 44
+- Within-database 2939 = GS 1934 + ACM 632 + IEEE 81 + SpringerLink 107 + ScienceDirect 154 + arXiv 31 (2096 removed)
+- Cross-database deduplication merges a further 814 → 2125
+- Final 97 by source: Google Scholar 55 + IEEE Xplore 42
 
-## 目录结构
+## Layout
 
-- `01_六库原始结果与截图`
+- `01_六库原始结果与截图` — raw hits per database
 
-    - 六库各自的**原始命中**结果文件与结果页截图，未去重、未筛选；每个库一个子目录，另附 6 个库级汇总工作簿。
+    - Result files and result-page screenshots for each of the six databases, neither deduplicated nor screened; one subfolder per database, plus one aggregated workbook per database.
 
-- `02_去重结果`
+- `02_去重结果` — deduplication and screening
 
-    - `01–06`：六个库各自的**库内去重**结果（题名归一化去重），行数即该库去重后的唯一记录数。
-    - `07_六库库间去重_汇总.xlsx`：**库间去重**后的 2125 条唯一记录，含重复组 ID、组内条数、保留标记与合并来源。
-    - `08_题目关键词初筛_测试与AUS相关.xlsx`：2125 条中的 137 条候选，逐条给出「删除原因」、标题中文翻译与关键词。
-    - `09_snowrolling.xlsx`：9.22 手工清单里、初筛表中缺失的 8 篇论文，作为后续前向/后向引文滚动的起点。
+    - `01`–`06`: within-database deduplication, one workbook per database; the row count is that database's unique-record count.
+    - `07_六库库间去重_汇总.xlsx`: the 2125 unique records after cross-database merging, with duplicate-group IDs, group sizes, a keep flag and merge provenance.
+    - `08_题目关键词初筛_测试与AUS相关.xlsx`: the 137 candidates drawn from the 2125, each with a removal reason, a Chinese title translation and keywords.
+    - `09_snowrolling.xlsx`: 8 papers present in the 2026-09-22 manual list but missing from the screening sheet, kept as the seed set for forward/backward snowballing.
 
-根目录的流程文件：
+Process files at the root:
 
-| 文件 | 说明 |
+| File | Description |
 |---|---|
-| `00_交付说明.md` / `00_交付说明.html` | 一页式交付说明：六库怎么检索、做到哪一步、当前缺口。正文写于检索阶段收尾时（其中「本次范围为检索阶段」的表述早于去重/初筛/分类），后续阶段以 `02_去重结果/README.md` 与本文件为准 |
-| `00_检索日志.xlsx` | 4 个工作表：`命中汇总`（6 库 + 合计）、`逐检索详情`（78 组 × 17 列）、`检索式与范围`（78 组 × 13 列，含实际检索式与原始文件指向）、`原始记录`（5035 条 × 15 列） |
-| `00_GS_2026_原始记录日期核验表_行级303条.csv` | GS 标为 2026 年的 303 条原始行逐行核验（28 列），其中 21 行（17 个题名）结论为「无法核验」 |
-| `10_最终结果.xlsx` | 97 篇最终结果（173 列，保留六库各自的原生字段，便于回溯来源） |
-| `10_论文分类.xlsx` | 97 篇 × 四个分类维度 |
-| `论文分类readme.txt` | 分类代码表（PE/PD/PL/DE/SY、D/G/S/LLM、level 1–4） |
+| `00_交付说明.md` / `.html` | One-page delivery note: how each database was searched, how far the work got, open gaps. It was written at the end of the search stage (its "search stage only" scope predates deduplication, screening and classification); for later stages rely on `02_去重结果/README.md` and this file |
+| `00_检索日志.xlsx` | Four sheets: `命中汇总` (six databases + total), `逐检索详情` (78 searches × 17 columns), `检索式与范围` (78 searches × 13 columns, with the actual query strings and the file each one produced), `原始记录` (5035 records × 15 columns) |
+| `00_GS_2026_原始记录日期核验表_行级303条.csv` | Row-level date verification of the 303 Google Scholar records labelled 2026 (28 columns); 21 rows (17 titles) resulted in "cannot verify" |
+| `10_最终结果.xlsx` | The 97 final papers (173 columns, retaining each database's native fields so any record can be traced back) |
+| `10_论文分类.xlsx` | The same 97 papers with four classification dimensions |
+| `论文分类readme.txt` | Label codebook (PE/PD/PL/DE/SY, D/G/S/LLM, level 1–4) |
 
-## 阅读指南
+## Reading guide
 
-**第一步：看检索口径。** 打开 `00_检索日志.xlsx` 的 `命中汇总` 工作表，六库的检索字段、时间范围、命中数与保存数各占一行；`检索式与范围` 工作表逐组给出实际提交式、检索字段与对应的原始文件路径。通用式为 `("metamorphic testing" OR "metamorphic relation") AND (该组主题词)`，13 个检索组 × 6 库 = 78 组。
+**Step 1 — the search protocol.** Open `00_检索日志.xlsx` and read `命中汇总`: one row per database with field, time window, page hits and saved records. `检索式与范围` then gives, per search, the query as actually submitted, the field used and the file it produced. The generic query is `("metamorphic testing" OR "metamorphic relation") AND (topic terms)`, and 13 topic groups × 6 databases = 78 searches.
 
-| 数据库 | 检索字段 / 方式 | 时间范围 | 每组保存 | 保存条数 |
+| Database | Field / method | Time window | Records per search | Saved |
 |---|---|---|---|---:|
-| Google Scholar | Publish or Perish，Keywords 裸词式 | Years 0–2026（年份框） | 上限 200（S03b 为 159） | 2559 |
-| ACM Digital Library | All（Full-Text Collection） | 2016-01-01—2026-10-31 | 全量 | 1601 |
-| IEEE Xplore | All / All Metadata | 目标 2016-01-01—2026-10-31 | 全量 | 154 |
-| SpringerLink | 全站检索框 | 2016—2026（年份筛选） | 全量 | 333 |
-| ScienceDirect | Quick Search（布尔上限内简化式） | 2016-01-01—2026-10-31 | 全量 | 344 |
-| arXiv | `all` 字段 + `submittedDate` 限定 | 2016-01-01—2026-10-31（精确日） | 全量 | 44 |
-| **合计** | **6 库 × 13 组 = 78 组** | | | **5035** |
+| Google Scholar | Publish or Perish, bare-term Keywords | Years 0–2026 (year box) | capped at 200 (S03b: 159) | 2559 |
+| ACM Digital Library | All (Full-Text Collection) | 2016-01-01 – 2026-10-31 | all | 1601 |
+| IEEE Xplore | All / All Metadata | target 2016-01-01 – 2026-10-31 | all | 154 |
+| SpringerLink | site-wide search box | 2016–2026 (year filter) | all | 333 |
+| ScienceDirect | Quick Search (query simplified to fit the boolean limit) | 2016-01-01 – 2026-10-31 | all | 344 |
+| arXiv | `all` field + `submittedDate` | 2016-01-01 – 2026-10-31 (exact days) | all | 44 |
+| **Total** | **6 databases × 13 groups = 78 searches** | | | **5035** |
 
-**第二步：核对原始结果。** 从 `01_六库原始结果与截图/README.md` 进入，六库的逐组明细（检索编号、条数、原始文件、截图）都在各库 README 的对照表里。
+**Step 2 — check the raw results.** Start at `01_六库原始结果与截图/README.md`; each database README has a per-search table with the search ID, record count, result file and screenshot.
 
-**第三步：跟去重。** `02_去重结果/README.md` 说明库内、库间两级去重怎么衔接：5035 → 2939 → 2125，且 `07` 工作簿的「库间重复组 ID / 重复记录数 / 库间保留」三列能还原每一次合并。
+**Step 3 — follow the deduplication.** `02_去重结果/README.md` explains how the two deduplication levels connect (5035 → 2939 → 2125), and how the `库间重复组ID / 库间重复记录数 / 库间保留` columns of workbook `07` let you reconstruct every merge.
 
-**第四步：看初筛与分类。** `08` 工作簿的「删除原因」列是人工判定留痕（41 条），`10_最终结果.xlsx` 与 `10_论文分类.xlsx` 是 97 篇的终稿，两个文件记录 ID 完全一致。分类分布如下：
+**Step 4 — screening and classification.** In `08`, the `删除原因` column is the human screening trail (41 entries). `10_最终结果.xlsx` and `10_论文分类.xlsx` are the final 97, with identical record IDs. Label distribution:
 
-| 维度 | 取值与篇数 |
+| Dimension | Labels and counts |
 |---|---|
-| 目标模块与测试层级（PE 感知 / PD 预测 / PL 规划 / DE 决策 / SY 系统级） | PE 47（含组合）、PL 19、SY 25、未标 7 |
-| MR 生成技术（D 领域模式 / G 生成模型 / S 搜索进化 / LLM） | D 71（含 1 篇 D+LLM）、G 4、S 7、LLM 3、未标 12 |
-| MR 构造方式（第三类分类：Gen / Geo / Srch） | Gen 28、Geo 17、Srch 9、未标 43 |
-| MT 作用层级（level 1–4） | 含 level 1 的 55 篇、含 level 2 的 32 篇、含 level 3 的 10 篇、含 level 4 的 15 篇、未标 10 |
+| Target module and test level (PE perception / PD prediction / PL planning / DE decision / SY system) | PE 47 (incl. combinations), PL 19, SY 25, unlabelled 7 |
+| MR generation technique (D domain patterns / G generative / S search-based / LLM) | D 71 (incl. one D+LLM), G 4, S 7, LLM 3, unlabelled 12 |
+| MR construction (third dimension: Gen / Geo / Srch) | Gen 28, Geo 17, Srch 9, unlabelled 43 |
+| MT role level (level 1–4) | level 1 in 55 papers, level 2 in 32, level 3 in 10, level 4 in 15, unlabelled 10 |
 
-## 读表提示
+## Reading the workbooks programmatically
 
-用脚本读这些工作簿时，有三点会让行数算错：
+Three layout details will otherwise throw your row counts off:
 
-1. **表头不在第 1 行。** 六个库级汇总表与 07 的工作簿是「第 1–4 行标题/空行、第 5 行表头、第 6 行起记录」；`10_最终结果.xlsx` 与 `10_论文分类.xlsx` 的表头在第 4 行、记录从第 5 行起。
-2. **记录之后有大段空行。** `10_*.xlsx` 的工作表总行数远大于记录数（格式化残留），必须按「合并记录ID」列（形如 `M000001`）过滤才能得到 97 篇。
-3. **ID 列的位置不一致。** `10_*` 的 ID 在 A 列；`07` 与 `08` 的 ID 在 B 列（`08` 的 A 列是「删除原因」）。
+1. **Headers are not in row 1.** The six per-database aggregates and workbook `07` use rows 1–4 for title/blank rows, row 5 for the header, records from row 6. `10_最终结果.xlsx` and `10_论文分类.xlsx` have their header in row 4 and records from row 5.
+2. **Long runs of empty rows follow the records.** In `10_*.xlsx` the sheet dimension is far larger than the record count (leftover formatting); filter on the merge ID column (`M000001`-style) to get the 97 papers.
+3. **The ID column moves.** In `10_*` the ID is column A; in `07` and `08` it is column B (`08` puts `删除原因` in column A).
 
-## 口径与已知缺口
+## Caveats
 
-以下几点决定了这些数字「怎么读」，请勿跳过：
+These determine how the numbers should be read — please do not skip them.
 
-1. **GS 的 2559 是「实际保存条数（未去重）」，不是「2016-01-01—2026-10-31 区间命中数」。** 检索窗口为 Years 0–2026，包内 2559 条里有 658 条早于 2016、79 条年份为空、303 条只标 2026（旁路核验表见根目录 CSV）。按 2026-11-30 的决策：按原始包口径交付，不重跑、不逐条剔除、不删除任何原始行。
-2. **Google Scholar 没有页面命中总数。** PoP 只输出保存条数（200 / 159），因此日志的「页面显示命中数」列对 GS 留空，不得用 200 反推。
-3. **三个日期口径尚未拍板**：以哪个日期为准、arXiv 的 `submitted` 是否算发表日、拟刊期与占位日如何判。这三条影响 GS 2026 的 303 行，也影响 ScienceDirect 的 7 条超期记录。
-4. **ACM S02 存在站点索引波动。** 采集期间页面在 575 ↔ 574 之间波动，最终 12 页抓取 574 条，扣 5 条页边界重复、9 条超期后正式保存 560 条；569 条唯一记录与 574 之间的差额客观存在，不能宣称「574 条全部保存」。
-5. **IEEE 的年份控件最低只能选到 2018**，2016–2017 的覆盖无法在站点侧确认；S04、S05、E00 三组的 CSV 是从结果页整理而来，不是 IEEE 原生导出。
-6. **零命中与空文件都保留**：ScienceDirect C05（具身智能体）0 命中、无结果文件；arXiv S03b / S04 / S05 同样 0 命中，保留表头为空的结果文件与 0 条 XML 响应。
-7. **去重与初筛是一致性口径**：库内、库间去重均按归一化题名（小写、去标点、压空格）判同，不合并版本关系（arXiv 预印本与正式版按两条记录计），版本判断留到初筛的「删除原因」列。
+1. **The Google Scholar figure 2559 is "records actually saved (not deduplicated)", not "hits within 2016-01-01 – 2026-10-31".** The year box was set to Years 0–2026, so the 2559 include 658 records older than 2016, 79 with an empty year, and 303 labelled only 2026 (see the row-level verification CSV at the root). Per the 2026-11-30 decision the package is delivered as-is: no re-run, no row-by-row exclusion, no deletion.
+2. **Google Scholar has no page-level hit count.** PoP only reports saved records (200 / 159), so the "page hits" column stays empty for GS; do not back-fill it with 200.
+3. **Three date conventions are still undecided**: which date field governs, whether arXiv `submitted` counts as publication, and how online-first or placeholder dates are treated. This affects the 303 GS records labelled 2026 and the 7 late ScienceDirect records.
+4. **ACM S02 shows live-index fluctuation.** The result count oscillated between 575 and 574 during collection; 12 pages were captured (574 records), minus 5 page-boundary duplicates and 9 records past the cut-off, leaving 560 saved. The gap between the 569 unique records and the 574 shown cannot be recovered from the saved pages, so the package must not claim "all 574 saved".
+5. **IEEE's year control bottoms out at 2018**, so coverage of 2016–2017 cannot be confirmed on the site. For S04, S05 and E00 the CSV was assembled from the result pages and is not a native IEEE export.
+6. **Zero-hit searches are kept, including empty files**: ScienceDirect C05 (embodied agents) returned 0 hits and has no result file; arXiv S03b, S04 and S05 also returned 0, with header-only CSVs and empty XML responses retained.
+7. **Deduplication uses normalised titles only** (lower-cased, punctuation stripped, whitespace collapsed) and does not merge versions: an arXiv preprint and its published version count as two records, with version judgement deferred to the `删除原因` column of the screening sheet.
 
-## 引用
+## Citation
 
-若在论文中引用本证据包，请说明检索截止日（2026-10-31）、六库范围与逐阶段计数；包内每个阶段的入口文件与工作表名称已在上文给出，便于审稿人复核。
+If you cite this package, please state the cut-off date (2026-10-31), the six-database scope and the per-stage counts; the entry file and sheet name for every stage are given above, so a reviewer can reproduce each figure.

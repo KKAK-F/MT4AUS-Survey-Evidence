@@ -1,51 +1,53 @@
 # 02 ACM Digital Library
 
-ACM 这一库共 **13 组、1601 条**正式结果。检索字段为 `All`（ACM Full-Text Collection），站点年份筛选 `AfterYear=2016 & BeforeYear=2026`，再逐条按 `Published` 精确到 2026-10-31。检索式统一为 `("metamorphic testing" OR "metamorphic relation") AND (该组主题词)`。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-## 文件清单
+ACM contributes **13 searches, 1601 records**. The field was `All` (ACM Full-Text Collection) with the site's year filter `AfterYear=2016 & BeforeYear=2026`, followed by a per-record check against `Published` for the 2026-10-31 cut-off. The query is `("metamorphic testing" OR "metamorphic relation") AND (topic terms)`.
 
-| 文件 | 说明 |
+## Files
+
+| File | Description |
 |---|---|
-| `ACM_C01_…` … `ACM_S05_…`（13 个 CSV） | 逐组结果，9 列：`source_page, rank, type_date, title, authors, publication, doi, url, abstract` |
-| `ACM_S02_处理说明_2026-11-30.md` | S02 的收尾处理说明：12 页原始文本如何合并成 560 条，含计数链与页边界重复明细 |
-| `screenshots/` | 13 张结果页截图（一组一张） |
+| `ACM_C01_…` … `ACM_S05_…` (13 CSVs) | Per-search results, 9 columns: `source_page, rank, type_date, title, authors, publication, doi, url, abstract` |
+| `ACM_S02_处理说明_2026-11-30.md` | How S02 was finalised: how 12 pages of raw text became 560 records, including the count chain and the page-boundary duplicates |
+| `screenshots/` | 13 result-page screenshots |
 
-## 逐组对照
+## Per-search details
 
-| 编号 | 主题 | 检索式主题词（节选） | 页面命中 | 正式保存 |
+| ID | Topic | Topic terms (excerpt) | Page hits | Saved |
 |---|---|---|---:|---:|
-| C01 | 自动驾驶 | `"autonomous driving" OR "automated driving" OR "self-driving" OR "autonomous vehicle"` | 256 | 255 |
-| C02 | 无人机 | `UAV OR UAVs OR drone OR drones OR "unmanned aerial vehicle"(s) …` | 130 | 126 |
-| C03 | 无人地面系统 | `UGV OR UGVs OR "unmanned ground vehicle"(s) OR "mobile robot"(s) …` | 48 | 48 |
-| C04 | 自主水下系统 | `AUV OR AUVs OR "autonomous underwater vehicle"(s) …` | 11 | 11 |
-| C05 | 具身智能体 | `"embodied agent"(s) OR "embodied AI" OR "vision-language-action" OR "robotic manipulation"` | 27 | 27 |
-| C06 | 无人系统与集群 | `"unmanned system"(s) OR "autonomous system"(s) OR "robot swarm"(s) OR "swarm robotics"` | 114 | 113 |
-| S01 | 规划与预测 | `"task planning" OR "path planning" OR "trajectory planning" OR "motion planning" OR "trajectory prediction"` | 73 | 73 |
-| S02 | 导航与定位 | `navigation OR SLAM OR localization OR localisation OR "route planning"` | 574 | **560** |
-| S03a | 视觉感知(1) | `"image classification" OR "object detection" OR "object recognition" OR "semantic segmentation" OR "lane detection"` | 196 | 195 |
-| S03b | 视觉感知(2) | `"traffic sign recognition" OR "traffic-sign recognition" OR "traffic light recognition" OR "traffic-light recognition"` | 11 | 11 |
-| S04 | 激光雷达与融合 | `LiDAR OR "point cloud"(s) OR "sensor fusion" OR "multi-sensor fusion" OR "multisensor fusion"` | 99 | 98 |
-| S05 | 控制与端到端 | `"motion control" OR "vehicle control" OR "robot control" OR "flight control" OR "end-to-end driving"` | 62 | 62 |
-| E00 | 方法补漏 | `"metamorphic exploration" OR "metamorphic monitoring" OR "metamorphic fuzzing" OR "metamorphic model-based testing"` | 22 | 22 |
-| | **合计** | | **1623** | **1601** |
+| C01 | Autonomous driving | `"autonomous driving" OR "automated driving" OR "self-driving" OR "autonomous vehicle"` | 256 | 255 |
+| C02 | UAV | `UAV OR UAVs OR drone OR drones OR "unmanned aerial vehicle"(s) …` | 130 | 126 |
+| C03 | Unmanned ground systems | `UGV OR UGVs OR "unmanned ground vehicle"(s) OR "mobile robot"(s) …` | 48 | 48 |
+| C04 | Autonomous underwater systems | `AUV OR AUVs OR "autonomous underwater vehicle"(s) …` | 11 | 11 |
+| C05 | Embodied agents | `"embodied agent"(s) OR "embodied AI" OR "vision-language-action" OR "robotic manipulation"` | 27 | 27 |
+| C06 | Unmanned systems and swarms | `"unmanned system"(s) OR "autonomous system"(s) OR "robot swarm"(s) OR "swarm robotics"` | 114 | 113 |
+| S01 | Planning and prediction | `"task planning" OR "path planning" OR "trajectory planning" OR "motion planning" OR "trajectory prediction"` | 73 | 73 |
+| S02 | Navigation and localisation | `navigation OR SLAM OR localization OR localisation OR "route planning"` | 574 | **560** |
+| S03a | Perception (1) | `"image classification" OR "object detection" OR "object recognition" OR "semantic segmentation" OR "lane detection"` | 196 | 195 |
+| S03b | Perception (2) | `"traffic sign recognition" OR "traffic-sign recognition" OR "traffic light recognition" OR "traffic-light recognition"` | 11 | 11 |
+| S04 | LiDAR and fusion | `LiDAR OR "point cloud"(s) OR "sensor fusion" OR "multi-sensor fusion" OR "multisensor fusion"` | 99 | 98 |
+| S05 | Control and end-to-end | `"motion control" OR "vehicle control" OR "robot control" OR "flight control" OR "end-to-end driving"` | 62 | 62 |
+| E00 | Method variants | `"metamorphic exploration" OR "metamorphic monitoring" OR "metamorphic fuzzing" OR "metamorphic model-based testing"` | 22 | 22 |
+| | **Total** | | **1623** | **1601** |
 
-1623 − 1601 = 22 条差异，全部是「晚于 2026-10-31」的排除：C01 1 条、C02 4 条（2026 年 11 月记录单独归档）、C06 1 条（2026 年 11 月会议录）、S03a 1 条、S04 1 条，加上 S02 的 9 条超期。
+The 22-record difference (1623 − 1601) is entirely records published after 2026-10-31: C01 1, C02 4 (November 2026 records logged separately), C06 1 (a November 2026 proceedings), S03a 1, S04 1, plus 9 late records in S02.
 
-## 分两批完成的痕迹
+## Two collection batches
 
-- 前 8 组（C01–C06、S01、S03a）共 **848 条**，2026-11-26—11-29 完成，输入是结果页导出的结构化文本。
-- 后 5 组（S02、S03b、S04、S05、E00）共 **753 条**，2026-11-30 收尾：其中 S02 从 12 页站点原始文本合并，S03b / S04 / S05 / E00 从结果页 HTML 快照解析。
-- 所有 CSV 都是**结果页的结构化整理**，不是 ACM 原生引文导出（ACM Basic 无批量导出权限），`rank` 与 `source_page` 两列保留了页面位置，便于回查截图。
+- The first 8 searches (C01–C06, S01, S03a) gave **848 records**, collected 2026-11-26 to 11-29 from structured exports of the result pages.
+- The last 5 (S02, S03b, S04, S05, E00) gave **753 records** on 2026-11-30: S02 merged from 12 pages of site text, while S03b, S04, S05 and E00 were parsed from saved result-page HTML.
+- Every CSV is a **structured transcription of a result page**, not a native ACM citation export (Basic access has no bulk export), so the `rank` and `source_page` columns preserve on-page position for cross-checking against the screenshots.
 
-## S02 要特别说明的地方
+## What needs explaining in S02
 
-`ACM_S02_处理说明_2026-11-30.md` 记录了完整计数链：页面显示 575 / 574（采集期间索引波动）→ 12 页抓取 574 → 扣 5 条**页边界重复**（相邻页各抓一次，如 rank 399/401 的 TestGPT-Server）→ 569 条唯一 → 扣 9 条晚于截止日 → **560 条正式保存**。
+`ACM_S02_处理说明_2026-11-30.md` records the full chain: 575 / 574 on the page (index fluctuation during collection) → 574 captured across 12 pages → minus 5 **page-boundary duplicates** (captured on two adjacent pages, e.g. TestGPT-Server at rank 399/401) → 569 unique → minus 9 past the cut-off → **560 saved**.
 
-两点不要误读：
+Two points not to misread:
 
-1. 那 5 条重复是分页位移造成的**抓取技术性重复**，不是文献学意义上的重复，因此本阶段（约定「暂不做库内去重」）也要先扣掉。
-2. 569 与 574 之间的差额客观存在、无法从已保存页面文本补回，交付表述只能是「站点实时索引波动，保存 569 条唯一记录」，不能说「574 / 575 条全部保存」。
+1. Those 5 duplicates are pagination artefacts, not bibliographic duplicates, so they are removed even at this stage, where within-database deduplication was otherwise deferred.
+2. The gap between 569 unique records and the 574 shown cannot be recovered from the saved text. The only defensible statement is "the live index fluctuated; 569 unique records were saved" — never "all 574 / 575 saved".
 
-## 下一步
+## Next
 
-库内去重见 `../../02_去重结果/02_ACM_汇总_去重.xlsx`：1601 → 632，减掉的 969 条主要是同一篇论文在多个主题组里重复出现（13 组的主题词彼此有交集）。该工作簿保留原始列、只保留判重后的唯一行，未附判重键列，判重口径说明见 `02_去重结果/README.md`。
+Within-database deduplication: `../../02_去重结果/02_ACM_汇总_去重.xlsx`, 1601 → 632. The 969 removals are mostly the same paper appearing in several topic groups, since the 13 groups' terms overlap. That workbook keeps the original columns and only the surviving rows, with no dedup-key column; the dedup criteria are described in `02_去重结果/README.md`.

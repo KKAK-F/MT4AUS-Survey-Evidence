@@ -1,11 +1,13 @@
-# 06 arXiv · 查询证据截图（screenshots）
+# 06 arXiv — query-evidence screenshots (screenshots)
 
-14 张：13 个检索组的查询结果页，其中 C01 有 2 张（同一检索式的两次截取）。文件名的日期段即检索时使用的 `submittedDate` 范围。
+> 中文版：[README.zh-CN.md](README.zh-CN.md)
 
-| 编号 | 截图文件 | 条数 |
+14 files: the query result page for 13 searches, with C01 captured twice. The date range in each filename is the `submittedDate` window used for that query.
+
+| ID | Screenshot | Records |
 |---|---|---:|
 | C01 | `arXiv_C01_自动驾驶_总结果_2016-01-01至2026-10-31_2026-11-26.png` | 19 |
-| C01 | `arXiv_C01_自动驾驶_总结果_2026-11-26.png` | 19（同名早期版本） |
+| C01 | `arXiv_C01_自动驾驶_总结果_2026-11-26.png` | 19 (earlier capture of the same query) |
 | C02 | `arXiv_C02_无人机_总结果_2016-01-01至2026-10-31_2026-11-28.png` | 7 |
 | C03 | `arXiv_C03_无人地面系统_总结果_2016-01-01至2026-10-31_2026-11-28.png` | 2 |
 | C04 | `arXiv_C04_自主水下系统_总结果_2016-01-01至2026-10-31_2026-11-28.png` | 1 |
@@ -18,12 +20,12 @@
 | S04 | `arXiv_S04_激光雷达与融合_总结果_2016-01-01至2026-10-31_2026-11-28.png` | **0** |
 | S05 | `arXiv_S05_控制与端到端_总结果_2016-01-01至2026-10-31_2026-11-28.png` | **0** |
 
-## 这些截图的价值
+## Why these matter
 
-- **证明时间窗是精确日范围。** arXiv 的界面会把 `submittedDate:[201601010000 TO 202610312359]` 显示为「2016-01-01 至 2026-10-31」，截图能直接看到检索式与这个日期区间，这是本库可以宣称「严格时间窗」的依据（其他五库都不能）。
-- **证明零命中是真的零命中。** S03b、S04、S05 三张截图页面显示 `Sorry, your query returned no results`，配合零条 XML 与只有表头的 CSV，三者互相印证。
-- **C01 的两张是同式两次截取**，条数一致（19），保留双份只为留痕，不构成两套口径。
+- **They prove the window is day-exact.** The arXiv UI renders `submittedDate:[201601010000 TO 202610312359]` as "2016-01-01 to 2026-10-31", visible together with the query string. This is the basis for claiming an exact time window for this database — something the other five cannot support.
+- **They prove the zero-hit searches really are zero.** The S03b, S04 and S05 pages show `Sorry, your query returned no results`, which corroborates the header-only CSVs and the empty XML responses three ways.
+- **The two C01 files are the same query captured twice**, both with 19 records; they are kept for provenance only and do not create a second set of figures.
 
-## 注意
+## Note
 
-截图为查询证据，不作为逐条数据源；逐条记录以 `../` 下的 CSV 与 Export API 的 XML 为准。
+Screenshots are query evidence, not a record-level source; record data comes from the CSVs in `../` and from the Export-API XML.
