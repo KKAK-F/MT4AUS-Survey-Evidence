@@ -1,14 +1,14 @@
 # 06 · Full-text review and classification
 
-[中文](README.zh-CN.md) · [Snowballing](../05_snowballing/) · [Repository overview](../README.md)
+[中文](README.zh-CN.md) · [Snowballing](../05_snowballing/README.md) · [Repository overview](../README.md)
 
-The [included studies](included-studies.xlsx) and [classification workbook](study-classification.xlsx) list **106 distinct titles in identical order**. Both use row 4 for headers. Count populated titles in column F from row 5 onward.
+[full_text_and_note.xlsx](full_text_and_note.xlsx) documents the full-text review of the **137 candidate papers** selected during [title and keyword screening in Stage 04](../04_title-and-keyword/title-and-keyword-screening.xlsx). For each paper excluded after full-text review, the first column (column A, `Exclusion Reason`) records the reason for exclusion.
+
+[included-studies.xlsx](included-studies.xlsx) and [study-classification.xlsx](study-classification.xlsx) contain the same **106 distinct titles** in the same order. Both worksheets have headers in row 4. Count nonblank `Title` values in column F from row 5 onward to verify the total.
 
 | Rows | Source | How to match | Count |
 |---|---|---|---:|
-| 5–102 | Google Scholar (56) and IEEE Xplore (42) | Merged ID in column A | 98 |
-| 103–110 | Snowballing | `snowrolling` in column D and title in F | 8 |
+| 5–102 | Google Scholar (56) and IEEE Xplore (42) | `Merged Record ID` in column A | 98 |
+| 103–110 | Snowballing | `snowrolling` in column D (`Source File`) and `Title` in column F | 8 |
 
-Columns H–K of the classification workbook cover target module and testing level, metamorphic relation generation technique, construction method and the role of metamorphic testing. The [codebook](classification-codebook.txt) defines the module, technique and role labels. It leaves the construction abbreviations `Gen`, `Geo` and `Srch` undefined.
-
-This folder contains selection outcomes and coding. The package contains no paper PDFs, separate full-text exclusion log or quality scores.
+Columns H–K of `study-classification.xlsx` are `Target Moduels and Testing levels`, `MR Generation Technique`, `Generation Method` and `MT Role`, respectively. The [codebook](classification-codebook.txt) explains the module, technique and role labels.

@@ -1,8 +1,8 @@
 # 02 · Within-database deduplication
 
-[中文](README.zh-CN.md) · [Previous: database search](../01_database-search/) · [Next: cross-database deduplication](../03_cross-database/)
+[中文](README.zh-CN.md) · [Previous step – database search](../01_database-search/README.md) · [Next step – cross-database deduplication](../03_cross-database/README.md)
 
-A paper can appear in several of the 13 query groups for one database. This stage compares normalized titles within each database. Case, punctuation and spacing are normalized. No separate DOI or publication-version check is recorded here.
+A paper can appear in several query groups within a database. At this stage, titles are compared within each database after normalizing case, punctuation and spacing. The workbooks do not record separate checks for DOIs or publication versions.
 
 | Database | Saved | Removed | Retained |
 |---|---:|---:|---:|
@@ -14,4 +14,4 @@ A paper can appear in several of the 13 query groups for one database. This stag
 | [arXiv](06_arXiv_deduplicated.xlsx) | 44 | 13 | 31 |
 | **Total** | **5,035** | **2,096** | **2,939** |
 
-The `汇总数据` sheets have headers in row 5 and records from row 6. Each workbook contains the retained rows. To review a duplicate, compare its title across the [raw exports](../01_database-search/) using `检索批次` (query ID) and `来源文件` (original filename). The [filename map](../filename-map.csv) resolves original names to current paths.
+On the `Summary Data` worksheet, row 5 contains the headers and retained records start in row 6. To check a duplicate, use `Query Batch` and `Source File` to locate the [original exports](../01_database-search/README.md) and compare titles across groups. The [filename map](../filename-map.csv) matches original filenames to their current paths.

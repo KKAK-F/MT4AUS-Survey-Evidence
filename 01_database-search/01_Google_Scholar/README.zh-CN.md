@@ -9,7 +9,7 @@ Google Scholar 这一库用 **Harzing's Publish or Perish 8.20.5889.9811（Windo
 | 文件 / 目录 | 说明 |
 |---|---|
 | [C01_autonomous-driving.csv](C01_autonomous-driving.csv) … [E00_supplementary-methods.csv](E00_supplementary-methods.csv)（13 个） | 各组 PoP 原生导出，26 列：`Cites, Authors, Title, Year, Source, Publisher, ArticleURL, CitesURL, GSRank, QueryDate, Type, DOI, ISSN, CitationURL, Volume, Issue, StartPage, EndPage, ECC, CitesPerYear, CitesPerAuthor, AuthorCount, Age, Abstract, FullTextURL, RelatedURL` |
-| `pop_export/` | 13 个 `.pxa` 会话文件（PoP 原生检索存档，可在 PoP 内重新打开）与打包的 [pop_export.zip](pop_export.zip) |
+| `pop_export/` | 13 个 `.pxa` 会话文件（PoP 原生检索存档，可在 PoP 内重新打开）与打包的 `pop_export.zip` |
 | `screenshots/` | 13 张 PoP 界面截图 + 截图索引与检索词提取说明 |
 
 ## 逐组对照

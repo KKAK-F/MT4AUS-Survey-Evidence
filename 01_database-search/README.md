@@ -1,55 +1,49 @@
-# 01 Raw results and screenshots, six databases
+# 01 Search results and screenshots from six databases
 
-> 中文版：[README.zh-CN.md](README.zh-CN.md)
+> [简体中文](README.zh-CN.md)
 
-This folder holds the **full set of raw hits from the search stage**: 13 topic groups × 6 databases = 78 searches, 5035 records, none deduplicated or screened. Each filename includes a search ID (C01–C06, S01, S02, S03a, S03b, S04, S05 or E00). Match this ID to the `检索批次` column in the aggregate workbook.
+This folder contains **all raw search results**. The 13 query groups across six databases produced 78 searches and 5,035 records before deduplication or screening. The IDs in the filenames (C01–C06, S01, S02, S03a, S03b, S04, S05 and E00) correspond to the `Query Batch` column in the summary workbooks.
 
-## Layout
+## Folder structure
 
-- Six database subfolders (`01_Google_Scholar` … `06_arXiv`)
+- Six database folders (`01_Google_Scholar` through `06_arXiv`)
+  - Each contains result files for individual queries and a `screenshots/` folder for results pages. Google Scholar also has a `pop_export/` folder with native Publish or Perish `.pxa` session files.
+- Six database summary workbooks, from [01_Google_Scholar_raw-records.xlsx](01_Google_Scholar_raw-records.xlsx) to [06_arXiv_raw-records.xlsx](06_arXiv_raw-records.xlsx)
 
-    - Per-search result files plus `screenshots/`; Google Scholar also has `pop_export/` (native Publish or Perish `.pxa` sessions).
+## Summary workbook layout
 
-- Six per-database aggregate workbooks ([01_Google_Scholar_raw-records.xlsx](01_Google_Scholar_raw-records.xlsx) … [06_arXiv_raw-records.xlsx](06_arXiv_raw-records.xlsx))
+All six workbooks use the same layout.
 
-    - The 13 groups of a database stacked into a single sheet, for whole-database browsing and machine reading.
-
-## Structure of the aggregate workbooks
-
-All six share one layout, which matters if you script against them:
-
-| Rows | Content |
+| Row | Contents |
 |---|---|
-| 1 | empty |
-| 2 | title (e.g. "Google Scholar 检索结果汇总") |
-| 3 | "汇总数据" |
-| 4 | empty |
-| 5 | header |
-| 6+ | records, ordered by search ID |
+| 1 | Blank |
+| 2 | Title, for example `Google Scholar Search Results Summary` |
+| 3 | `Summary Data` |
+| 4 | Blank |
+| 5 | Column headers |
+| 6 onward | Records sorted by query ID, with one worksheet per database |
 
-So record count = total rows − 5. Per database: Google Scholar 2559, ACM 1601, IEEE 154, SpringerLink 333, ScienceDirect 344, arXiv 44.
+Subtract five from the total row count to get the number of records. Google Scholar has 2,559, ACM 1,601, IEEE 154, SpringerLink 333, ScienceDirect 344 and arXiv 44.
 
-## Databases at a glance
+## Database comparison
 
-| Subfolder | Records | Field in force | File form | Screenshots |
+| Folder | Records | Search field used | Result files | Screenshots |
 |---|---:|---|---|---:|
-| `01_Google_Scholar` | 2559 | PoP Keywords (bare terms) | 13 native PoP CSVs + 13 `.pxa` sessions | 13 |
-| `02_ACM` | 1601 | All (Full-Text Collection) | 13 structured CSVs | 13 |
-| `03_IEEE` | 154 | All / All Metadata | 13 CSVs (28 columns native, 3 groups page-assembled) | 15 |
-| `04_SpringerLink` | 333 | site-wide search box | 13 CSVs + 17 result-page HTML snapshots | 13 |
-| `05_ScienceDirect` | 344 | Quick Search | 12 CSVs + 12 native RIS files | 13 |
-| `06_arXiv` | 44 | `all` + `submittedDate` | 13 CSVs + 12 Export-API XML responses | 14 |
+| `01_Google_Scholar` | 2,559 | PoP Keywords (unquoted term) | 13 native PoP CSV exports and 13 `.pxa` sessions | 13 |
+| `02_ACM` | 1,601 | All (Full-Text Collection) | 13 CSV files compiled from search results | 13 |
+| `03_IEEE` | 154 | All / All Metadata | 13 native or page-derived CSV files (28 columns) | 15 |
+| `04_SpringerLink` | 333 | Site-wide search box | 13 compiled CSV files and 17 HTML snapshots of results pages | 13 |
+| `05_ScienceDirect` | 344 | Quick Search | 12 CSV files and 12 native RIS exports | 13 |
+| `06_arXiv` | 44 | `all` and `submittedDate` | 13 CSV files and 12 XML responses from the Export API | 14 |
 
-One of the 78 searches produced no result file: ScienceDirect C05 (embodied agents), 0 hits. Hence 77 result sets (CSV / RIS / XML of the same search count as one result set; screenshots are separate).
+Only one of the 78 searches produced no result file. ScienceDirect C05 (embodied agents) returned zero hits. Counting each database and query combination once gives **77 result sets**. CSV, RIS and XML files for the same search represent different formats of the same results. Screenshots are counted separately.
 
 ## Suggested reading order
 
-1. Read the database READMEs (`01_Google_Scholar`, `02_ACM`, … `06_arXiv`) first — they carry per-search counts, query excerpts and filename mappings.
-2. Then read each `screenshots/` README to see how the file counts relate to the counts shown on the result pages.
-3. Use `0X_xxx_raw-records.xlsx` for whole-database summaries and the raw files in the subfolders for per-search data. The aggregates only stack rows; no field values are altered.
+1. Start with the README in each database folder, from `01_Google_Scholar` and `02_ACM` through `06_arXiv`, for counts by group, query summaries and filenames.
+2. Read the README under `screenshots/` for each database to compare saved counts with the counts displayed on the results pages.
+3. Use `0X_xxx_raw-records.xlsx` for a whole database or the original result files in its subfolder for individual queries. The summary workbooks concatenate the records without changing field values.
 
-## Note
+## Interpreting the counts
 
-- Every number here is a **raw, undeduplicated hit**. Do not mix these with the row counts in `../02_within-database/`.
-- Google Scholar records are "records actually saved" (PoP cap of 200, 159 for S03b), not the hit total the site reported.
-- Files and screenshots may differ for technical reasons (pagination drift, live index fluctuation); each database README documents these, and no gap has been silently smoothed over.
+- All figures here count **hits before deduplication**. Keep them separate from the row counts in `../02_within-database/`.

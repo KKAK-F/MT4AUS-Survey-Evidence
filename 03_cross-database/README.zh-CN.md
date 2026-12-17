@@ -2,7 +2,7 @@
 
 [English](README.md) · [库内去重](../02_within-database/README.zh-CN.md) · [题名与关键词初筛](../04_title-and-keyword/README.zh-CN.md)
 
-[跨库合并表](cross-database-deduplication.xlsx)按组保留记录，**共 2,125 组**。`汇总数据` 第 5 行是表头，从第 6 行起统计 B 列非空编号，跳过空行。
+[cross-database-deduplication.xlsx](cross-database-deduplication.xlsx) 按组保留记录，**共 2,125 组**。`Summary Data` 第 5 行是表头，从第 6 行起统计 B 列非空 `Merged Record ID`，跳过空行。
 
 | 每组来源记录数 | 组数 | 来源编号数 | 合并重复数 |
 |---:|---:|---:|---:|
@@ -11,6 +11,5 @@
 | 3 | 27 | 81 | 54 |
 | **合计** | **2,125** | **2,373** | **248** |
 
-`库间去重键` 是归一化题名，`库间重复组ID` 标识分组，`库间重复记录数` 给出组内来源条数。U 列 `合并记录ID清单` 列出各来源编号。例如，`G000001` 组合并了 `M000001` 和 `M001999`。
+`Cross-DB Dedup Key` 是归一化题名，`Cross-DB Duplicate Group ID` 标识分组，`Cross-DB Duplicate Record Count` 给出组内来源条数。U 列 `Merged Record ID List` 列出各来源编号。例如，`G000001` 组合并了 `M000001` 和 `M001999`。
 
-上一步共有 2,939 条记录，其中 566 条未体现在来源统计中。Google Scholar 的来源编号为 1,369 个，库内去重后为 1,934 条，相差 565 条。SpringerLink 的来源编号为 106 个，库内去重后为 107 条，相差 1 条。其余四库数量一致。现有材料没有记录差异原因。

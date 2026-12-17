@@ -2,13 +2,13 @@
 
 > English version: [README.md](README.md)
 
-SpringerLink 这一库共 **13 组、333 条**。检索走全站检索框，检索式为 `("metamorphic testing" OR "metamorphic relation") AND ("autonomous vehicle" OR "autonomous driving" OR …一致的前缀块… ) AND (该组主题词)`，年份筛选 2016—2026（站点只能按年筛，不能精确到 10 月 31 日，2026 年记录逐条按页面日期或 Crossref 核验）。
+SpringerLink 这一库共 **13 组、333 条**。检索走全站检索框，检索式为 `("metamorphic testing" OR "metamorphic relation") AND ("autonomous vehicle" OR "autonomous driving" OR …一致的前缀块… ) AND (该组主题词)`，年份筛选 2016—2026。
 
 ## 文件清单
 
 | 文件 | 说明 |
 |---|---|
-| 13 个 CSV | 11 列中文整理表：`数据库, 检索编号, 结果序号, 论文标题, 作者, 发表日期或年份, DOI, 原始链接, 结果页码, 摘要片段, 原始页面文件` |
+| 13 个 CSV | 11 列中文整理表：[04_SpringerLink_raw-records.xlsx](../04_SpringerLink_raw-records.xlsx) 中对应的 F–P 列为 `Database, Query ID, Result No., Title, Authors, Publication Date / Year, DOI, Original URL, Result Page, Abstract Snippet, Original Page File` |
 | 17 个 `xx_raw-page_NN.html` | 结果页 HTML 快照，覆盖 C01（5 页）、C02（2 页）、C03、C04、C05、S01、S02（4 页）、S04（2 页） |
 | `screenshots/` | 13 张结果页截图（一组一张） |
 
@@ -31,12 +31,6 @@ SpringerLink 这一库共 **13 组、333 条**。检索走全站检索框，检�
 | E00 | 方法补漏 | 10 | **原生导出** | — |
 | | **合计** | **333** | 6 组原生导出（170 条）+ 7 组整理（163 条） | 17 |
 
-## 这一库的特点
-
-1. **中英双轨。** 6 个组给了站点原生导出（列名与站点一致），7 个组是结果页整理表（列名统一为中文 11 列）。两种形态都存在，做批量解析时要按组的文件名区分：含「原生导出」的是原生，含「已获取」或「检索结果」的是整理。
-2. **2026 年记录全部逐条核验过日期**，无一超期：C02 4 条、C03 1 条、C04 1 条、C05 1 条、C06 6 条、S01 3 条、S02 16 条、S03a 11 条、S03b 2 条、S04 3 条、S05 9 条、E00 1 条（C01 的 2026 记录在整理时已排除 2026-11-01 及以后）。
-3. **HTML 快照不完全等于记录数。** 快照按页保存，只有部分组留了页快照；其中 [S02_raw-page_02.html](S02_raw-page_02.html) 至 [S02_raw-page_04.html](S02_raw-page_04.html) 三个文件仅约 3 KB（未加载完整的占位响应），S02 的 68 条以原生导出与总结果页截图为准。
-4. **本库无超期记录**，所以 333 = 页面命中 = 保存数，没有「命中 vs 保留」的差额。
 
 ## 下一步
 

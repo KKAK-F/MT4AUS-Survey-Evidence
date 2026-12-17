@@ -1,13 +1,13 @@
-# 06 arXiv — query-evidence screenshots (screenshots)
+# 06 arXiv · Search results screenshots
 
-> 中文版：[README.zh-CN.md](README.zh-CN.md)
+> [简体中文](README.zh-CN.md)
 
-14 files: the query result page for 13 searches, with C01 captured twice. The date range in each filename is the `submittedDate` window used for that query.
+The 14 screenshots show results pages for 13 query groups. Two screenshots capture the same C01 query.
 
 | ID | Screenshot | Records |
 |---|---|---:|
 | C01 | [arXiv_C01_autonomous-driving_result-count_2016-01-01_to_2026-10-31_2026-11-26.png](arXiv_C01_autonomous-driving_result-count_2016-01-01_to_2026-10-31_2026-11-26.png) | 19 |
-| C01 | [arXiv_C01_autonomous-driving_result-count_2026-11-26.png](arXiv_C01_autonomous-driving_result-count_2026-11-26.png) | 19 (earlier capture of the same query) |
+| C01 | [arXiv_C01_autonomous-driving_result-count_2026-11-26.png](arXiv_C01_autonomous-driving_result-count_2026-11-26.png) | 19 (earlier version with the same name) |
 | C02 | [arXiv_C02_UAV_result-count_2016-01-01_to_2026-10-31_2026-11-28.png](arXiv_C02_UAV_result-count_2016-01-01_to_2026-10-31_2026-11-28.png) | 7 |
 | C03 | [arXiv_C03_unmanned-ground-systems_result-count_2016-01-01_to_2026-10-31_2026-11-28.png](arXiv_C03_unmanned-ground-systems_result-count_2016-01-01_to_2026-10-31_2026-11-28.png) | 2 |
 | C04 | [arXiv_C04_autonomous-underwater-systems_result-count_2016-01-01_to_2026-10-31_2026-11-28.png](arXiv_C04_autonomous-underwater-systems_result-count_2016-01-01_to_2026-10-31_2026-11-28.png) | 1 |
@@ -19,13 +19,3 @@
 | S03b | [arXiv_S03b_traffic-sign-recognition_result-count_2016-01-01_to_2026-10-31_2026-11-28.png](arXiv_S03b_traffic-sign-recognition_result-count_2016-01-01_to_2026-10-31_2026-11-28.png) | **0** |
 | S04 | [arXiv_S04_lidar-and-sensor-fusion_result-count_2016-01-01_to_2026-10-31_2026-11-28.png](arXiv_S04_lidar-and-sensor-fusion_result-count_2016-01-01_to_2026-10-31_2026-11-28.png) | **0** |
 | S05 | [arXiv_S05_control-and-end-to-end_result-count_2016-01-01_to_2026-10-31_2026-11-28.png](arXiv_S05_control-and-end-to-end_result-count_2016-01-01_to_2026-10-31_2026-11-28.png) | **0** |
-
-## Why these matter
-
-- **They prove the window is day-exact.** The arXiv UI renders `submittedDate:[201601010000 TO 202610312359]` as "2016-01-01 to 2026-10-31", visible together with the query string. This is the basis for claiming an exact time window for this database — something the other five cannot support.
-- **They prove the zero-hit searches really are zero.** The S03b, S04 and S05 pages show `Sorry, your query returned no results`, which corroborates the header-only CSVs and the empty XML responses three ways.
-- **The two C01 files are the same query captured twice**, both with 19 records; they are kept for provenance only and do not create a second set of figures.
-
-## Note
-
-Screenshots are query evidence, not a record-level source; record data comes from the CSVs in `../` and from the Export-API XML.

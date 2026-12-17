@@ -1,9 +1,9 @@
 # 04 · Title and keyword screening
 
-[中文](README.zh-CN.md) · [Cross-database records](../03_cross-database/) · [Snowballing](../05_snowballing/)
+[中文](README.zh-CN.md) · [Cross-database records](../03_cross-database/README.md) · [Snowballing](../05_snowballing/README.md)
 
-The [screening workbook](title-and-keyword-screening.xlsx) contains **137 candidates** selected by title, keywords and publication type. All 137 IDs appear in the cross-database workbook. The other 1,988 records have no individual decision in this sheet.
+[title-and-keyword-screening.xlsx](title-and-keyword-screening.xlsx) lists **137 candidates** selected by title, keywords and document type. Every ID appears in [cross-database-deduplication.xlsx](../03_cross-database/cross-database-deduplication.xlsx). The screening workbook contains no individual decisions for the other 1,988 records.
 
-In `汇总数据`, row 5 contains the headers. Column B gives the merged ID, G the original title, H the Chinese translation and I the keywords. Column A (`删除原因`) contains a note on 41 rows and is blank on 96.
+On `Summary Data`, row 5 contains the headers. Column A is `Merged Record ID`, F is `Title`, G is `Title Chinese Translation` and H is `Keywords`. In [full_text_and_note.xlsx](../06_full-text/full_text_and_note.xlsx), column A (`Exclusion Reason`) contains 41 notes and 96 blank cells.
 
-The [final list](../06_full-text/included-studies.xlsx) contains all 96 unannotated records plus `M000009` and `M000093`. Filtering only for blank notes would omit those two studies.
+[included-studies.xlsx](../06_full-text/included-studies.xlsx) contains all 96 records with blank notes, plus two records with notes, `M000009` and `M000093`. Filtering for blank notes alone would miss these two studies.

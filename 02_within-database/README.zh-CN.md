@@ -14,4 +14,4 @@
 | [arXiv](06_arXiv_deduplicated.xlsx) | 44 | 13 | 31 |
 | **合计** | **5,035** | **2,096** | **2,939** |
 
-`汇总数据` 工作表第 5 行为表头，第 6 行起为保留记录。如需核对某条重复记录，可按 `检索批次` 和 `来源文件` 回查[原始导出](../01_database-search/README.zh-CN.md)，比对各组题名。[文件名对照表](../filename-map.csv)可将来源文件原名对应到当前路径。
+`Summary Data` 工作表第 5 行为表头，第 6 行起为保留记录。如需核对某条重复记录，可按 `Query Batch` 和 `Source File` 回查[原始导出](../01_database-search/README.zh-CN.md)，比对各组题名。[文件名对照表](../filename-map.csv)可将来源文件原名对应到当前路径。

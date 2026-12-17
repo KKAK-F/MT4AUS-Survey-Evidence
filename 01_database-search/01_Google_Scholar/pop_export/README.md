@@ -1,24 +1,21 @@
-# 01 Google Scholar — Publish or Perish session archive (pop_export)
+# 01 Google Scholar · Publish or Perish session archive (pop_export)
 
-> 中文版：[README.zh-CN.md](README.zh-CN.md)
+> [简体中文](README.zh-CN.md)
 
-This folder holds the **tool-level archive** of the Google Scholar searches: 13 `.pxa` files, i.e. Publish or Perish `My searches` session exports, plus the packaged `pop_export.zip`.
+This folder contains the **original Google Scholar search sessions** exported from `My searches` in Harzing's Publish or Perish. It includes 13 `.pxa` files and the `pop_export.zip` archive.
 
 ## Contents
 
-| File | Description |
+| Files | Description |
 |---|---|
-| [C01_autonomous-driving.pxa](C01_autonomous-driving.pxa) … [E00_supplementary-methods.pxa](E00_supplementary-methods.pxa) (13) | Each group's full session: query, `Years 0 – 2026`, `Maximum results 200`, citation metrics and result list; reopening it in PoP restores the panel |
-| `pop_export.zip` | The same 13 files, packaged for transfer |
+| [C01_autonomous-driving.pxa](C01_autonomous-driving.pxa) … [E00_supplementary-methods.pxa](E00_supplementary-methods.pxa) (13 files) | Each file stores a complete search session with the query, `Years 0 – 2026`, `Maximum results 200`, citation metrics and results. Open it in PoP to restore the search interface. |
 
-Each `.pxa` corresponds one-to-one with a CSV of the same stem in `../`.
+Each `.pxa` file shares its base name with a corresponding CSV file, such as [C01_autonomous-driving.csv](../C01_autonomous-driving.csv).
 
-## Purpose and limits
+## Purpose and scope
 
-- **Purpose:** first-layer evidence of reproducibility. If a reviewer asks what was actually run and what came back at the time, the `.pxa` restores that state, and `screenshots/` holds a static snapshot of the same state.
-- **Not a data source.** All counts come from the CSVs; the list inside a `.pxa` is not used for tallying.
-- **No Google Scholar `About N results` count is included** — PoP does not capture it, which is why that column is empty in the search log.
+- **Reproducing a search.** The session file is the primary record of the search settings. It restores the panel as it appeared during the search. The images in `screenshots/` show the same settings in a static view.
 
 ## Opening a session
 
-In PoP, `My searches` → load the `.pxa` to see the Keywords box, the year box, the saved count and citation metrics. To check a query only, [GS_PoP-query-transcription_2026-12-07.md](../screenshots/GS_PoP-query-transcription_2026-12-07.md) is faster.
+In PoP, open `My searches` and load the corresponding `.pxa` file to view the Keywords field, year range, number of saved results and citation metrics.

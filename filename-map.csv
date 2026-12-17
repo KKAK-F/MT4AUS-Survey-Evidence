@@ -21,7 +21,6 @@
 01_六库原始结果与截图/01_Google_Scholar/pop_export/S03b_交通标志识别.pxa,01_database-search/01_Google_Scholar/pop_export/S03b_traffic-sign-recognition.pxa
 01_六库原始结果与截图/01_Google_Scholar/pop_export/S04_传感器.pxa,01_database-search/01_Google_Scholar/pop_export/S04_sensors.pxa
 01_六库原始结果与截图/01_Google_Scholar/pop_export/S05_运动控制.pxa,01_database-search/01_Google_Scholar/pop_export/S05_motion-control.pxa
-01_六库原始结果与截图/01_Google_Scholar/pop_export.zip,01_database-search/01_Google_Scholar/pop_export.zip
 01_六库原始结果与截图/01_Google_Scholar/README.md,01_database-search/01_Google_Scholar/README.md
 01_六库原始结果与截图/01_Google_Scholar/README.zh-CN.md,01_database-search/01_Google_Scholar/README.zh-CN.md
 01_六库原始结果与截图/01_Google_Scholar/S01_规划任务.csv,01_database-search/01_Google_Scholar/S01_planning-tasks.csv
@@ -37,8 +36,6 @@
 01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_C05_具身智能体_PoP界面证据_2026-11-30.png,01_database-search/01_Google_Scholar/screenshots/GS_C05_embodied-agents_PoP-interface_2026-11-30.png
 01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_C06_无人系统与集群_PoP界面证据_2026-11-30.png,01_database-search/01_Google_Scholar/screenshots/GS_C06_unmanned-systems-and-swarms_PoP-interface_2026-11-30.png
 01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_E00_方法补漏_PoP界面证据_a_2026-11-30.png,01_database-search/01_Google_Scholar/screenshots/GS_E00_supplementary-methods_PoP-interface_a_2026-11-30.png
-01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_PoP检索词提取_2026-12-07.md,01_database-search/01_Google_Scholar/screenshots/GS_PoP-query-transcription_2026-12-07.md
-01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_PoP界面截图_索引_2026-11-30.md,01_database-search/01_Google_Scholar/screenshots/GS_PoP-screenshot-index_2026-11-30.md
 01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_S01_规划任务_PoP界面证据_2026-11-30.png,01_database-search/01_Google_Scholar/screenshots/GS_S01_planning-tasks_PoP-interface_2026-11-30.png
 01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_S02_导航定位_PoP界面证据_2026-11-30.png,01_database-search/01_Google_Scholar/screenshots/GS_S02_navigation-and-localization_PoP-interface_2026-11-30.png
 01_六库原始结果与截图/01_Google_Scholar/screenshots/GS_S03a_感知识别_PoP界面证据_2026-11-30.png,01_database-search/01_Google_Scholar/screenshots/GS_S03a_perception-and-recognition_PoP-interface_2026-11-30.png
@@ -56,7 +53,6 @@
 01_六库原始结果与截图/02_ACM/ACM_C06_无人系统与集群_正式结果_截至2026-10-31_2026-11-29.csv,01_database-search/02_ACM/ACM_C06_unmanned-systems-and-swarms_final-results_through-2026-10-31_2026-11-29.csv
 01_六库原始结果与截图/02_ACM/ACM_E00_方法补漏_正式结果22条_截至2026-10-31_2026-11-30.csv,01_database-search/02_ACM/ACM_E00_supplementary-methods_final-results_22-records_through-2026-10-31_2026-11-30.csv
 01_六库原始结果与截图/02_ACM/ACM_S01_规划与预测_正式结果_截至2026-10-31_2026-11-29.csv,01_database-search/02_ACM/ACM_S01_planning-and-prediction_final-results_through-2026-10-31_2026-11-29.csv
-01_六库原始结果与截图/02_ACM/ACM_S02_处理说明_2026-11-30.md,01_database-search/02_ACM/ACM_S02_processing-notes_2026-11-30.md
 01_六库原始结果与截图/02_ACM/ACM_S02_导航与定位_正式结果560条_截至2026-10-31_2026-11-30.csv,01_database-search/02_ACM/ACM_S02_navigation-and-localization_final-results_560-records_through-2026-10-31_2026-11-30.csv
 01_六库原始结果与截图/02_ACM/ACM_S03a_视觉感知_正式结果_截至2026-10-31_2026-11-29.csv,01_database-search/02_ACM/ACM_S03a_visual-perception_final-results_through-2026-10-31_2026-11-29.csv
 01_六库原始结果与截图/02_ACM/ACM_S03b_视觉感知(2)_正式结果11条_截至2026-10-31_2026-11-30.csv,01_database-search/02_ACM/ACM_S03b_visual-perception-2_final-results_11-records_through-2026-10-31_2026-11-30.csv
@@ -202,7 +198,6 @@
 01_六库原始结果与截图/05_ScienceDirect/screenshots/ScienceDirect_S03b_交通标志信号识别_总结果_2026-11-28.png,01_database-search/05_ScienceDirect/screenshots/ScienceDirect_S03b_traffic-sign-and-signal-recognition_result-count_2026-11-28.png
 01_六库原始结果与截图/05_ScienceDirect/screenshots/ScienceDirect_S04_激光雷达与融合_总结果_2026-11-28.png,01_database-search/05_ScienceDirect/screenshots/ScienceDirect_S04_lidar-and-sensor-fusion_result-count_2026-11-28.png
 01_六库原始结果与截图/05_ScienceDirect/screenshots/ScienceDirect_S05_控制与端到端_总结果_2026-11-28.png,01_database-search/05_ScienceDirect/screenshots/ScienceDirect_S05_control-and-end-to-end_result-count_2026-11-28.png
-01_六库原始结果与截图/05_ScienceDirect/screenshots/SD_结果页截图_索引_2026-11-30.md,01_database-search/05_ScienceDirect/screenshots/SD_screenshot-index_2026-11-30.md
 01_六库原始结果与截图/05_ScienceDirect_汇总.xlsx,01_database-search/05_ScienceDirect_raw-records.xlsx
 01_六库原始结果与截图/06_arXiv/arXiv_C01_自动驾驶_原始结果_2016-01-01至2026-10-31_2026-11-26.csv,01_database-search/06_arXiv/arXiv_C01_autonomous-driving_raw-results_2016-01-01_to_2026-10-31_2026-11-26.csv
 01_六库原始结果与截图/06_arXiv/arXiv_C02_无人机_原始结果_2016-01-01至2026-10-31_2026-11-28.csv,01_database-search/06_arXiv/arXiv_C02_UAV_raw-results_2016-01-01_to_2026-10-31_2026-11-28.csv
@@ -264,3 +259,14 @@
 10_最终结果.xlsx,06_full-text/included-studies.xlsx
 10_论文分类.xlsx,06_full-text/study-classification.xlsx
 论文分类.txt,06_full-text/classification-codebook.txt
+03_cross-database/README.md,03_cross-database/README.md
+03_cross-database/README.zh-CN.md,03_cross-database/README.zh-CN.md
+04_title-and-keyword/README.md,04_title-and-keyword/README.md
+04_title-and-keyword/README.zh-CN.md,04_title-and-keyword/README.zh-CN.md
+05_snowballing/README.md,05_snowballing/README.md
+05_snowballing/README.zh-CN.md,05_snowballing/README.zh-CN.md
+06_full-text/README.md,06_full-text/README.md
+06_full-text/README.zh-CN.md,06_full-text/README.zh-CN.md
+06_full-text/full_text_and_note.xlsx,06_full-text/full_text_and_note.xlsx
+README.md,README.md
+README.zh-CN.md,README.zh-CN.md
