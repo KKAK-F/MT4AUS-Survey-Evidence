@@ -1,102 +1,45 @@
-# MT4AUS Search Delivery — Evidence Package
+# MT4AUS Survey Evidence
 
-> 中文版：[README.zh-CN.md](README.zh-CN.md)
+English · [简体中文](README.zh-CN.md)
 
-This repository is the literature-search and screening evidence package for a survey on **metamorphic testing (MT) for autonomous and unmanned systems (AUS)**. The material is organized along the pipeline — six-database search → within-database deduplication → cross-database deduplication → title screening → classification — and can be read on its own: every path below points inside the package, and every number in the count chain can be recomputed from the files here.
+This repository documents the literature search and study selection for a survey of **metamorphic testing for autonomous and unmanned systems**. The six databases yielded **5,035 saved records**. The [final study list](06_full-text/included-studies.xlsx) and [classification workbook](06_full-text/study-classification.xlsx) contain the same **106 distinct titles**.
 
-- Search cut-off: **2026-10-31**
-- Package date: 2026-11-30 (the snowballing sheet was updated on 2026-12-10)
-- Scope: the complete raw search results, plus the deduplication, screening and classification stages. Quality assessment and quantitative analysis are not included.
+## Search and selection
 
-## Count chain
+| Stage | Evidence | What the files show |
+|---|---|---|
+| 01 · [Database search](01_database-search/) | Exports, screenshots and six aggregate workbooks | 13 query groups per database, 78 searches, 5,035 saved records |
+| 02 · [Within-database deduplication](02_within-database/) | One workbook per database | 2,939 records remain after removing 2,096 duplicates within databases |
+| 03 · [Cross-database deduplication](03_cross-database/) | [Merged records](03_cross-database/cross-database-deduplication.xlsx) | 2,125 retained groups. The provenance fields account for 2,373 source IDs |
+| 04 · [Title and keyword screening](04_title-and-keyword/) | [Screening decisions](04_title-and-keyword/title-and-keyword-screening.xlsx) | 137 candidates, including 41 with a review note and 96 with a blank note |
+| 05 · [Snowballing](05_snowballing/) | [Candidate list](05_snowballing/snowballing-candidates.xlsx) | 7 listed candidates. The final list contains 8 titles from this source |
+| 06 · [Full-text review and classification](06_full-text/) | [Included studies](06_full-text/included-studies.xlsx) · [Classification](06_full-text/study-classification.xlsx) · [Codebook](06_full-text/classification-codebook.txt) | 98 database records and 8 snowballing records |
 
-| Stage | Records | Entry file |
-|---|---:|---|
-| Raw hits, six databases (not deduplicated) | 5035 | `01_六库原始结果与截图/` (77 result sets; ScienceDirect C05 returned zero hits) |
-| Within-database deduplication | 2939 | `02_去重结果/01`–`06` |
-| Cross-database deduplication | 2125 | `02_去重结果/07_六库库间去重_汇总.xlsx` |
-| Title / keyword / type screening | 137 candidates; 41 marked for removal, 96 retained | `02_去重结果/08_题目关键词初筛_测试与AUS相关.xlsx` |
-| Snowballing candidates | 8 | `02_去重结果/09_snowrolling.xlsx` |
-| Final set, fully classified | 97 | `10_最终结果.xlsx`, `10_论文分类.xlsx` |
+## Search coverage
 
-Breakdown:
+The target cut-off was **31 October 2026**. The counts refer to saved records. Each database guide documents the search fields, filters and query groups. File dates can reflect collection after the cut-off.
 
-- Raw 5035 = Google Scholar 2559 + ACM 1601 + IEEE Xplore 154 + SpringerLink 333 + ScienceDirect 344 + arXiv 44
-- Within-database 2939 = GS 1934 + ACM 632 + IEEE 81 + SpringerLink 107 + ScienceDirect 154 + arXiv 31 (2096 removed)
-- Cross-database deduplication merges a further 814 → 2125
-- Final 97 by source: Google Scholar 55 + IEEE Xplore 42
+| Database and search guide | Saved | After within-database deduplication | Search method |
+|---|---:|---:|---|
+| [Google Scholar](01_database-search/01_Google_Scholar/) | 2,559 | 1,934 | Publish or Perish, up to 200 results per query, years 0–2026 |
+| [ACM Digital Library](01_database-search/02_ACM/) | 1,601 | 632 | Full-Text Collection, publication date check |
+| [IEEE Xplore](01_database-search/03_IEEE/) | 154 | 81 | All / All Metadata, year selector starts at 2018 |
+| [SpringerLink](01_database-search/04_SpringerLink/) | 333 | 107 | Site-wide search, year filter 2016–2026 |
+| [ScienceDirect](01_database-search/05_ScienceDirect/) | 344 | 154 | Quick Search, including 7 records beyond the cut-off |
+| [arXiv](01_database-search/06_arXiv/) | 44 | 31 | All fields, submission dates from 1 January 2016 through 31 October 2026 |
+| **Total** | **5,035** | **2,939** | |
 
-## Layout
+## How to trace a study
 
-- `01_六库原始结果与截图` — raw hits per database
+1. Open the final list and look up the title in column F. For a database record, use the ID in column A to find the matching row in column B of the screening and cross-database workbooks.
+2. In the cross-database workbook, inspect `合并来源数据库` (databases), `合并来源文件` (source files) and `合并记录ID清单` (source IDs). Search [the filename map](filename-map.csv) for an original filename to find its current English path. The workbooks preserve the original field names and source references.
+3. For example, `M000001` belongs to group `G000001`. Its source list points to Google Scholar and ACM. Use query `C01` in each database folder to compare the exports and screenshots.
+4. For rows marked `snowrolling` in column D, use the title to match records. These rows have no database ID. Counting IDs alone omits eight studies.
 
-    - Result files and result-page screenshots for each of the six databases, neither deduplicated nor screened; one subfolder per database, plus one aggregated workbook per database.
+## Limits of the evidence
 
-- `02_去重结果` — deduplication and screening
+- **Cross-database coverage.** The [group breakdown](03_cross-database/README.md) documents 248 merges. The available provenance leaves 566 of the 2,939 upstream records unaccounted for. The files do not establish why they are absent.
+- **Screening decisions.** The screening workbook covers the 137 shortlisted candidates. The final list includes all 96 rows with a blank `删除原因` field and two annotated rows, `M000009` and `M000093`.
+- **Snowballing.** The [candidate comparison](05_snowballing/README.md) identifies the additional title in the final workbooks. The package has no separate full-text exclusion log or quality scores.
 
-    - `01`–`06`: within-database deduplication, one workbook per database; the row count is that database's unique-record count.
-    - `07_六库库间去重_汇总.xlsx`: the 2125 unique records after cross-database merging, with duplicate-group IDs, group sizes, a keep flag and merge provenance.
-    - `08_题目关键词初筛_测试与AUS相关.xlsx`: the 137 candidates drawn from the 2125, each with a removal reason, a Chinese title translation and keywords.
-    - `09_snowrolling.xlsx`: 8 papers present in the 2026-09-22 manual list but missing from the screening sheet, kept as the seed set for forward/backward snowballing.
-
-Process files at the root:
-
-| File | Description |
-|---|---|
-| `00_交付说明.md` / `.html` | One-page delivery note: how each database was searched, how far the work got, open gaps. It was written at the end of the search stage (its "search stage only" scope predates deduplication, screening and classification); for later stages rely on `02_去重结果/README.md` and this file |
-| `00_检索日志.xlsx` | Four sheets: `命中汇总` (six databases + total), `逐检索详情` (78 searches × 17 columns), `检索式与范围` (78 searches × 13 columns, with the actual query strings and the file each one produced), `原始记录` (5035 records × 15 columns) |
-| `00_GS_2026_原始记录日期核验表_行级303条.csv` | Row-level date verification of the 303 Google Scholar records labelled 2026 (28 columns); 21 rows (17 titles) resulted in "cannot verify" |
-| `10_最终结果.xlsx` | The 97 final papers (173 columns, retaining each database's native fields so any record can be traced back) |
-| `10_论文分类.xlsx` | The same 97 papers with four classification dimensions |
-| `论文分类readme.txt` | Label codebook (PE/PD/PL/DE/SY, D/G/S/LLM, level 1–4) |
-
-## Reading guide
-
-**Step 1 — the search protocol.** Open `00_检索日志.xlsx` and read `命中汇总`: one row per database with field, time window, page hits and saved records. `检索式与范围` then gives, per search, the query as actually submitted, the field used and the file it produced. The generic query is `("metamorphic testing" OR "metamorphic relation") AND (topic terms)`, and 13 topic groups × 6 databases = 78 searches.
-
-| Database | Field / method | Time window | Records per search | Saved |
-|---|---|---|---|---:|
-| Google Scholar | Publish or Perish, bare-term Keywords | Years 0–2026 (year box) | capped at 200 (S03b: 159) | 2559 |
-| ACM Digital Library | All (Full-Text Collection) | 2016-01-01 – 2026-10-31 | all | 1601 |
-| IEEE Xplore | All / All Metadata | target 2016-01-01 – 2026-10-31 | all | 154 |
-| SpringerLink | site-wide search box | 2016–2026 (year filter) | all | 333 |
-| ScienceDirect | Quick Search (query simplified to fit the boolean limit) | 2016-01-01 – 2026-10-31 | all | 344 |
-| arXiv | `all` field + `submittedDate` | 2016-01-01 – 2026-10-31 (exact days) | all | 44 |
-| **Total** | **6 databases × 13 groups = 78 searches** | | | **5035** |
-
-**Step 2 — check the raw results.** Start at `01_六库原始结果与截图/README.md`; each database README has a per-search table with the search ID, record count, result file and screenshot.
-
-**Step 3 — follow the deduplication.** `02_去重结果/README.md` explains how the two deduplication levels connect (5035 → 2939 → 2125), and how the `库间重复组ID / 库间重复记录数 / 库间保留` columns of workbook `07` let you reconstruct every merge.
-
-**Step 4 — screening and classification.** In `08`, the `删除原因` column is the human screening trail (41 entries). `10_最终结果.xlsx` and `10_论文分类.xlsx` are the final 97, with identical record IDs. Label distribution:
-
-| Dimension | Labels and counts |
-|---|---|
-| Target module and test level (PE perception / PD prediction / PL planning / DE decision / SY system) | PE 47 (incl. combinations), PL 19, SY 25, unlabelled 7 |
-| MR generation technique (D domain patterns / G generative / S search-based / LLM) | D 71 (incl. one D+LLM), G 4, S 7, LLM 3, unlabelled 12 |
-| MR construction (third dimension: Gen / Geo / Srch) | Gen 28, Geo 17, Srch 9, unlabelled 43 |
-| MT role level (level 1–4) | level 1 in 55 papers, level 2 in 32, level 3 in 10, level 4 in 15, unlabelled 10 |
-
-## Reading the workbooks programmatically
-
-Three layout details will otherwise throw your row counts off:
-
-1. **Headers are not in row 1.** The six per-database aggregates and workbook `07` use rows 1–4 for title/blank rows, row 5 for the header, records from row 6. `10_最终结果.xlsx` and `10_论文分类.xlsx` have their header in row 4 and records from row 5.
-2. **Long runs of empty rows follow the records.** In `10_*.xlsx` the sheet dimension is far larger than the record count (leftover formatting); filter on the merge ID column (`M000001`-style) to get the 97 papers.
-3. **The ID column moves.** In `10_*` the ID is column A; in `07` and `08` it is column B (`08` puts `删除原因` in column A).
-
-## Caveats
-
-These determine how the numbers should be read — please do not skip them.
-
-1. **The Google Scholar figure 2559 is "records actually saved (not deduplicated)", not "hits within 2016-01-01 – 2026-10-31".** The year box was set to Years 0–2026, so the 2559 include 658 records older than 2016, 79 with an empty year, and 303 labelled only 2026 (see the row-level verification CSV at the root). Per the 2026-11-30 decision the package is delivered as-is: no re-run, no row-by-row exclusion, no deletion.
-2. **Google Scholar has no page-level hit count.** PoP only reports saved records (200 / 159), so the "page hits" column stays empty for GS; do not back-fill it with 200.
-3. **Three date conventions are still undecided**: which date field governs, whether arXiv `submitted` counts as publication, and how online-first or placeholder dates are treated. This affects the 303 GS records labelled 2026 and the 7 late ScienceDirect records.
-4. **ACM S02 shows live-index fluctuation.** The result count oscillated between 575 and 574 during collection; 12 pages were captured (574 records), minus 5 page-boundary duplicates and 9 records past the cut-off, leaving 560 saved. The gap between the 569 unique records and the 574 shown cannot be recovered from the saved pages, so the package must not claim "all 574 saved".
-5. **IEEE's year control bottoms out at 2018**, so coverage of 2016–2017 cannot be confirmed on the site. For S04, S05 and E00 the CSV was assembled from the result pages and is not a native IEEE export.
-6. **Zero-hit searches are kept, including empty files**: ScienceDirect C05 (embodied agents) returned 0 hits and has no result file; arXiv S03b, S04 and S05 also returned 0, with header-only CSVs and empty XML responses retained.
-7. **Deduplication uses normalised titles only** (lower-cased, punctuation stripped, whitespace collapsed) and does not merge versions: an arXiv preprint and its published version count as two records, with version judgement deferred to the `删除原因` column of the screening sheet.
-
-## Citation
-
-If you cite this package, please state the cut-off date (2026-10-31), the six-database scope and the per-stage counts; the entry file and sheet name for every stage are given above, so a reviewer can reproduce each figure.
+When citing these data, include the [repository](https://github.com/KKAK-F/MT4AUS-Survey-Evidence), the revision used and the relevant stage so readers can reproduce the counts.
